@@ -1,5 +1,5 @@
 proxies:
-  - name: '🇫🇮 Finland · 1HPV'
+  - name: '🇵🇱 Poland · S310'
     type: vless
     server: '176.114.83.135'
     port: 443
@@ -49,6 +49,18 @@ proxies:
       - 'http/1.1'
     client-fingerprint: 'chrome'
 
+  - name: '🇫🇮 Finland · WGST'
+    type: vless
+    server: '81.163.22.114'
+    port: 443
+    uuid: '00000000-0000-0001-0000-000000000000'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'chrome'
+    packet-encoding: 'xudp'
+
   - name: '🇮🇳 India · 8TJE'
     type: vless
     server: '185.67.126.88'
@@ -60,16 +72,6 @@ proxies:
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
-  - name: '🇨🇦 Canada · X6KB'
-    type: vless
-    server: '66.163.113.197'
-    port: 443
-    uuid: '03fcc618-b93d-6796-6aed-8a38c975d581'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-
   - name: '🇦🇺 Australia · SYTY'
     type: vless
     server: '82.117.225.12'
@@ -79,6 +81,21 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'chrome'
+
+  - name: '🇳🇱 Netherlands · 3D3H'
+    type: vless
+    server: '50.7.221.229'
+    port: 443
+    uuid: '10de59bb-e960-4324-86fd-4c4ca6af7050'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    alpn:
+      - 'h2'
+      - 'http/1.1'
     client-fingerprint: 'chrome'
 
   - name: '🇳🇱 Netherlands · GV10'
@@ -92,36 +109,74 @@ proxies:
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
-  - name: '🇳🇱 Netherlands · SX0P'
+  - name: '🇳🇱 Netherlands · CWP0'
     type: vless
-    server: '50.7.122.245'
+    server: 'LEfts.toyotacamry2026.ir'
+    port: 34600
+    uuid: 'e9c35371-6e20-4f3f-9592-5f303134ea24'
+    encryption: 'mlkem768x25519plus.native.0rtt.LwOwcGQ24p-ne8tLA6DELzP9NwYoufq6IVfli_kb5CQ'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'chrome'
+
+  - name: '🇩🇪 Germany · G46K'
+    type: vless
+    server: 'joints.spacecdn.ir'
+    port: 34400
+    uuid: 'e9c35371-6e20-4f3f-9592-5f303134ea24'
+    encryption: 'mlkem768x25519plus.native.0rtt.7uOyrccvTH3o41kiN6Rqh7gb3jyvBhcLGhaXL2e1K3o'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'chrome'
+
+  - name: '🇫🇷 France · 7P2F'
+    type: vless
+    server: 'lefts.toyotacamry2026.ir'
+    port: 34500
+    uuid: 'e9c35371-6e20-4f3f-9592-5f303134ea24'
+    flow: 'xtls-rprx-vision'
+    encryption: 'mlkem768x25519plus.native.0rtt.cVOYah3poZuDK8l60YfZ90VTraz6YuRwgWlOvUBxPTI'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'chrome'
+
+  - name: '🇳🇱 Netherlands · REFG'
+    type: vless
+    server: 'tr92.zelmiko.ir'
+    port: 1928
+    uuid: 'e9c35371-6e20-4f3f-9592-5f303134ea24'
+    flow: 'xtls-rprx-vision'
+    encryption: 'mlkem768x25519plus.native.0rtt.gB7_1-uA58uAJCnJBGsjIbb143pyetaqMjs83B4vhho'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'chrome'
+
+  - name: '🇩🇪 Germany · GR5C'
+    type: vless
+    server: '168.113.187.116'
     port: 443
-    uuid: 'df58251a-2c27-417d-9727-b7bf63ce50c4'
+    uuid: 'ecf65acd-ea72-0002-be5f-cd23afb2722f'
     flow: 'xtls-rprx-vision'
     udp: true
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     alpn:
-      - 'h2'
       - 'http/1.1'
     client-fingerprint: 'firefox'
+    packet-encoding: 'xudp'
 
-  - name: '🇳🇱 Netherlands · KZZ3'
+  - name: '🇫🇮 Finland · 5JNR'
     type: vless
-    server: '50.7.221.229'
-    port: 443
-    uuid: 'df90d10f-50c5-4cfd-bca2-ad8c3eb3829f'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    client-fingerprint: 'firefox'
-
-  - name: '🇫🇮 Finland · CB2C'
-    type: vless
-    server: '165.231.157.163'
+    server: '165.231.157.164'
     port: 8443
     uuid: 'f121ffc8-f6dc-4728-a871-a05e3f9cf8c5'
     flow: 'xtls-rprx-vision'
@@ -143,9 +198,9 @@ proxies:
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     client-fingerprint: 'firefox'
 
-  - name: '🇪🇪 Estonia · MGA7'
+  - name: '🇪🇪 Estonia · X577'
     type: vless
-    server: '165.231.157.186'
+    server: '165.231.157.187'
     port: 8443
     uuid: 'f121ffc8-f6dc-4728-a871-a05e3f9cf8c5'
     flow: 'xtls-rprx-vision'
@@ -155,7 +210,31 @@ proxies:
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     client-fingerprint: 'firefox'
 
-  - name: '🇩🇪 Germany · ECY5'
+  - name: '🇳🇱 Netherlands · 9W7Z'
+    type: vless
+    server: '196.240.125.18'
+    port: 8443
+    uuid: 'f121ffc8-f6dc-4728-a871-a05e3f9cf8c5'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'firefox'
+
+  - name: '🇳🇱 Netherlands · RS10'
+    type: vless
+    server: '196.240.125.226'
+    port: 8443
+    uuid: 'f121ffc8-f6dc-4728-a871-a05e3f9cf8c5'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'firefox'
+
+  - name: '🇩🇪 Germany · HJ0D'
     type: vless
     server: '5.35.89.180'
     port: 443
@@ -167,7 +246,7 @@ proxies:
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     client-fingerprint: 'firefox'
 
-  - name: '🇮🇷 Iran · MFQ5'
+  - name: '🇮🇷 Iran · DPKP'
     type: vless
     server: '5.35.89.180'
     port: 443
@@ -177,19 +256,21 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    client-fingerprint: 'firefox'
+    alpn:
+      - 'h2'
+      - 'http/1.1'
+    client-fingerprint: 'safari'
 
-  - name: '🇨🇭 Switzerland · 98ZF'
+  - name: '🇷🇺 Russia · ZGZE'
     type: vless
-    server: '45.12.237.79'
+    server: '5.35.89.180'
     port: 443
-    uuid: 'fb721937-6284-4892-9cbd-c3ba2cb66b4a'
+    uuid: 'fb721937-6284-0007-9cbd-c3ba2cb66b4a'
     flow: 'xtls-rprx-vision'
     udp: true
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    client-fingerprint: 'firefox'
 
   - name: '🇩🇪 Germany · GY50'
     type: vless
@@ -203,100 +284,16 @@ proxies:
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
-  - name: '🇨🇦 Canada · N8CF'
+  - name: '🇩🇪 Germany · XSGF'
     type: vless
-    server: '23.27.11.86'
-    port: 443
-    uuid: 'e8a346c2-e14c-4f82-876f-367dc19ee541'
-    flow: 'xtls-rprx-vision'
+    server: 'leviko-fi9113.shopingggg.ir'
+    port: 8009
+    uuid: 'd5d738da-85e7-5ed0-fad0-491488c77ccf'
     udp: true
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     client-fingerprint: 'chrome'
-    packet-encoding: 'xudp'
-
-  - name: '🇵🇱 Poland · HQGH'
-    type: vless
-    server: 'leviko-pl3691.shopingggg.ir'
-    port: 443
-    uuid: '352a250d-080b-47b5-b7db-f9f8fa31c551'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-
-  - name: '🇳🇱 Netherlands · JVPB'
-    type: vless
-    server: 'free-server.techsonic.dev'
-    port: 443
-    uuid: '398d124d-ed77-498e-acb6-be4a2c5d182a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: '🇵🇱 Poland · RT2A'
-    type: vless
-    server: '136.148.83.69'
-    port: 443
-    uuid: '666821a2-5c3d-0001-a56f-5a3a562d7324'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: '🇫🇮 Finland · GY0F'
-    type: vless
-    server: '136.148.83.69'
-    port: 443
-    uuid: '7dff1be7-b930-0001-a8ad-dc7850168215'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: '🇪🇪 Estonia · CAKX'
-    type: vless
-    server: '196.198.111.181'
-    port: 8443
-    uuid: 'f121ffc8-f6dc-4728-a871-a05e3f9cf8c5'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: '🇵🇱 Poland · TP7Y'
-    type: vless
-    server: 'oral.angelmh.cv'
-    port: 12443
-    uuid: '60637790-bcdc-4b2e-bdba-1843c5b4ca2f'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    alpn:
-      - 'h2'
-      - 'http/1.1'
-
-  - name: '🇺🇸 United States · 7H5K'
-    type: vless
-    server: 'oral.angelmh.cv'
-    port: 8443
-    uuid: '60637790-bcdc-4b2e-bdba-1843c5b4ca2f'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    alpn:
-      - 'h2'
-      - 'http/1.1'
 
   - name: '🇳🇱 Netherlands · 3A3F'
     type: vless
@@ -310,64 +307,39 @@ proxies:
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
-  - name: '🇩🇪 Germany · 9111'
+  - name: '🇵🇱 Poland · MQ7E'
     type: vless
-    server: 'leviko-fi9113.shopingggg.ir'
-    port: 8009
-    uuid: 'd5d738da-85e7-5ed0-fad0-491488c77ccf'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: '🇪🇪 Estonia · 1QBZ'
-    type: vless
-    server: '165.231.157.178'
-    port: 8443
-    uuid: 'f121ffc8-f6dc-4728-a871-a05e3f9cf8c5'
+    server: 'leviko-pl3691.shopingggg.ir'
+    port: 443
+    uuid: '352a250d-080b-47b5-b7db-f9f8fa31c551'
     flow: 'xtls-rprx-vision'
     udp: true
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    client-fingerprint: 'firefox'
 
-  - name: '🇫🇮 Finland · JKK0'
+  - name: '🇫🇮 Finland · QT89'
     type: vless
-    server: '136.148.83.70'
+    server: '89.167.80.209'
     port: 443
-    uuid: '00000000-0000-0001-0000-000000000000'
+    uuid: '87bd811a-09d0-4eb8-a391-2d3b739ab4c3'
     udp: true
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    client-fingerprint: 'qq'
 
-  - name: '🇸🇪 Sweden · PYHQ'
+  - name: '🇯🇵 Japan · MA71'
     type: vless
-    server: '84.32.217.165'
+    server: '85.234.83.253'
     port: 443
-    uuid: '114ffca4-c2e6-4eea-8110-52bd041955b3'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: '🇸🇬 Singapore · 6S47'
-    type: vless
-    server: 'free.server.darknetlk.com'
-    port: 443
-    uuid: '076799f8-d922-4bf1-805d-e758e6eb925f'
+    uuid: '03fcc618-b93d-6796-6aed-8a38c975d581'
     udp: true
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
-  - name: '🇭🇰 Hong Kong SAR China · 0EPD'
+  - name: '🇭🇰 Hong Kong SAR China · KR75'
     type: vless
     server: '91.199.84.134'
     port: 443
@@ -377,20 +349,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
 
-  - name: '🇩🇪 Germany · PMKF'
+  - name: '🇺🇸 United States · SXKY'
     type: vless
-    server: '168.113.187.116'
-    port: 443
-    uuid: 'ecf65acd-ea72-0002-be5f-cd23afb2722f'
-    flow: 'xtls-rprx-vision'
+    server: 'oral.angelmh.cv'
+    port: 8443
+    uuid: '60637790-bcdc-4b2e-bdba-1843c5b4ca2f'
     udp: true
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     alpn:
+      - 'h2'
       - 'http/1.1'
-    client-fingerprint: 'firefox'
-    packet-encoding: 'xudp'
 
   - name: '🇫🇮 Finland · X67D'
     type: vless
@@ -415,11 +385,11 @@ proxies:
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     client-fingerprint: 'firefox'
 
-  - name: '🇫🇮 Finland · EYAS'
+  - name: '🇬🇧 United Kingdom · R722'
     type: vless
-    server: '176.114.83.142'
-    port: 443
-    uuid: '00000000-0000-0001-0000-000000000000'
+    server: 'node-uk.connectsuite.org'
+    port: 8443
+    uuid: 'c08f0056-7a6d-4931-813b-aaa3cdd00aed'
     udp: true
     tls: true
     skip-cert-verify: true
@@ -428,27 +398,6 @@ proxies:
       - 'h2'
       - 'http/1.1'
     client-fingerprint: 'chrome'
-
-  - name: '🇯🇵 Japan · H5KH'
-    type: vless
-    server: '85.234.83.253'
-    port: 443
-    uuid: '03fcc618-b93d-6796-6aed-8a38c975d581'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-
-  - name: '🇫🇮 Finland · GANX'
-    type: vless
-    server: '136.148.83.71'
-    port: 443
-    uuid: '00000000-0000-0001-0000-000000000000'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    client-fingerprint: 'qq'
 
   - name: '🇳🇱 Netherlands · A305'
     type: vless
@@ -462,25 +411,11 @@ proxies:
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     client-fingerprint: 'firefox'
 
-  - name: '🇳🇱 Netherlands · T3XE'
+  - name: '🇩🇪 Germany · YSBB'
     type: vless
-    server: 'nl.alpheratzz.org'
-    port: 8443
-    uuid: 'f121ffc8-f6dc-4728-a871-a05e3f9cf8c5'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    alpn:
-      - 'h2'
-    client-fingerprint: 'firefox'
-
-  - name: '🇳🇱 Netherlands · HK35'
-    type: vless
-    server: '196.240.125.12'
-    port: 8443
-    uuid: 'f121ffc8-f6dc-4728-a871-a05e3f9cf8c5'
+    server: '191.217.215.186'
+    port: 2053
+    uuid: 'fbe22815-0718-4eae-816f-e91c67d15b54'
     flow: 'xtls-rprx-vision'
     udp: true
     tls: true
@@ -488,11 +423,12 @@ proxies:
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
-  - name: '🇫🇮 Finland · 5J00'
+  - name: '🇩🇪 Germany · GXNP'
     type: vless
-    server: '81.163.22.114'
-    port: 443
-    uuid: '00000000-0000-0001-0000-000000000000'
+    server: 'demsn.welnax.ir'
+    port: 9443
+    uuid: '7a46821a-fbd6-36e8-6a92-31b25d114920'
+    flow: 'xtls-rprx-vision'
     udp: true
     tls: true
     skip-cert-verify: true
@@ -501,6 +437,29 @@ proxies:
       - 'h2'
       - 'http/1.1'
     client-fingerprint: 'chrome'
+
+  - name: '🇪🇪 Estonia · MGA7'
+    type: vless
+    server: '165.231.157.186'
+    port: 8443
+    uuid: 'f121ffc8-f6dc-4728-a871-a05e3f9cf8c5'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'firefox'
+
+  - name: '🇫🇮 Finland · J4RP'
+    type: vless
+    server: '136.148.83.69'
+    port: 443
+    uuid: '666821a2-5c3d-0001-a56f-5a3a562d7324'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'firefox'
 
   - name: '🇳🇱 Netherlands · W4TC'
     type: vless
@@ -516,6 +475,18 @@ proxies:
       - 'h2'
     client-fingerprint: 'firefox'
 
+  - name: '🇨🇭 Switzerland · 98ZF'
+    type: vless
+    server: '45.12.237.79'
+    port: 443
+    uuid: 'fb721937-6284-4892-9cbd-c3ba2cb66b4a'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'firefox'
+
   - name: '🇵🇱 Poland · KCH2'
     type: vless
     server: '45.194.66.177'
@@ -529,27 +500,40 @@ proxies:
     client-fingerprint: 'firefox'
     packet-encoding: 'xudp'
 
-  - name: '🇫🇮 Finland · 5AEE'
+  - name: '🇳🇱 Netherlands · ZY7W'
     type: vless
-    server: '185.189.195.19'
-    port: 443
-    uuid: '00000000-0000-0001-0000-000000000000'
+    server: 'nl.alpheratzz.org'
+    port: 8443
+    uuid: 'f121ffc8-f6dc-4728-a871-a05e3f9cf8c5'
+    flow: 'xtls-rprx-vision'
     udp: true
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    alpn:
+      - 'h2'
     client-fingerprint: 'firefox'
 
-  - name: '🇵🇱 Poland · 3AAA'
+  - name: '🇨🇦 Canada · X6KB'
     type: vless
-    server: '136.148.83.71'
+    server: '66.163.113.197'
+    port: 443
+    uuid: '03fcc618-b93d-6796-6aed-8a38c975d581'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+
+  - name: '🇫🇮 Finland · 80DA'
+    type: vless
+    server: '136.148.83.70'
     port: 443
     uuid: '00000000-0000-0001-0000-000000000000'
     udp: true
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    client-fingerprint: 'chrome'
+    client-fingerprint: 'qq'
 
   - name: '🇸🇬 Singapore · 6S4C'
     type: vless
@@ -562,7 +546,7 @@ proxies:
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
-  - name: '🇸🇬 Singapore · 5XCG'
+  - name: '🇸🇬 Singapore · SBNT'
     type: vless
     server: 'highspeed.sahanwickramasinghe.com'
     port: 443
@@ -573,52 +557,43 @@ proxies:
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
-  - name: '🇩🇪 Germany · 80K3'
+  - name: '🇫🇮 Finland · XVD5'
     type: vless
-    server: 'demsn.welnax.ir'
-    port: 9443
-    uuid: '7a46821a-fbd6-36e8-6a92-31b25d114920'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    alpn:
-      - 'h2'
-      - 'http/1.1'
-    client-fingerprint: 'chrome'
-
-  - name: '🇵🇱 Poland · P906'
-    type: vless
-    server: '176.114.83.142'
+    server: '136.148.83.71'
     port: 443
     uuid: '00000000-0000-0001-0000-000000000000'
     udp: true
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    alpn:
-      - 'h2'
-      - 'http/1.1'
-    client-fingerprint: 'firefox'
-
-  - name: '🇬🇧 United Kingdom · 32NY'
-    type: vless
-    server: 'node-uk.connectsuite.org'
-    port: 8443
-    uuid: 'c08f0056-7a6d-4931-813b-aaa3cdd00aed'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    alpn:
-      - 'h2'
-      - 'http/1.1'
-    client-fingerprint: 'chrome'
+    client-fingerprint: 'qq'
 
   - name: '🇪🇪 Estonia · GHDE'
     type: vless
     server: '196.198.111.182'
+    port: 8443
+    uuid: 'f121ffc8-f6dc-4728-a871-a05e3f9cf8c5'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'firefox'
+
+  - name: '🇳🇱 Netherlands · 7SG6'
+    type: vless
+    server: '136.148.83.71'
+    port: 443
+    uuid: '00000000-0000-0001-0000-000000000000'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'chrome'
+
+  - name: '🇪🇪 Estonia · AD9G'
+    type: vless
+    server: '165.231.157.178'
     port: 8443
     uuid: 'f121ffc8-f6dc-4728-a871-a05e3f9cf8c5'
     flow: 'xtls-rprx-vision'
@@ -638,18 +613,6 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     client-fingerprint: 'chrome'
-
-  - name: '🇩🇪 Germany · 463Z'
-    type: vless
-    server: '191.217.215.186'
-    port: 2053
-    uuid: 'fbe22815-0718-4eae-816f-e91c67d15b54'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    client-fingerprint: 'firefox'
 
   - name: '🇪🇪 Estonia · 6TAV'
     type: vless
@@ -674,9 +637,9 @@ proxies:
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
-  - name: '🇳🇱 Netherlands · VPCF'
+  - name: '🇪🇪 Estonia · CAKX'
     type: vless
-    server: '196.240.125.245'
+    server: '196.198.111.181'
     port: 8443
     uuid: 'f121ffc8-f6dc-4728-a871-a05e3f9cf8c5'
     flow: 'xtls-rprx-vision'
@@ -684,9 +647,18 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    alpn:
-      - 'h2'
     client-fingerprint: 'chrome'
+
+  - name: '🇫🇮 Finland · FT36'
+    type: vless
+    server: '185.189.195.19'
+    port: 443
+    uuid: '00000000-0000-0001-0000-000000000000'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'firefox'
 
   - name: '🇪🇪 Estonia · EPMV'
     type: vless
@@ -735,15 +707,31 @@ proxies:
       - 'h2'
     client-fingerprint: 'chrome'
 
-  - name: '🇺🇸 United States · 9XG4'
+  - name: '🇳🇱 Netherlands · 5GGS'
     type: vless
-    server: '216.106.185.158'
-    port: 443
-    uuid: '03fcc618-b93d-6796-6aed-8a38c975d581'
+    server: '196.240.125.245'
+    port: 8443
+    uuid: 'f121ffc8-f6dc-4728-a871-a05e3f9cf8c5'
+    flow: 'xtls-rprx-vision'
     udp: true
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    alpn:
+      - 'h2'
+    client-fingerprint: 'firefox'
+
+  - name: '🇫🇮 Finland · CB2C'
+    type: vless
+    server: '165.231.157.163'
+    port: 8443
+    uuid: 'f121ffc8-f6dc-4728-a871-a05e3f9cf8c5'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'firefox'
 
   - name: '🇩🇪 Germany · JER3'
     type: vless
@@ -756,16 +744,38 @@ proxies:
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
-  - name: '🇫🇮 Finland · 3TG1'
+  - name: '🇳🇱 Netherlands · HYN9'
     type: vless
     server: '136.148.83.69'
     port: 443
-    uuid: '666821a2-5c3d-0001-a56f-5a3a562d7324'
+    uuid: '7dff1be7-b930-0001-a8ad-dc7850168215'
     udp: true
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
-    client-fingerprint: 'qq'
+    client-fingerprint: 'chrome'
+
+  - name: '🇺🇸 United States · 1JXK'
+    type: vless
+    server: '216.106.185.158'
+    port: 443
+    uuid: '03fcc618-b93d-6796-6aed-8a38c975d581'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+
+  - name: '🇸🇪 Sweden · PYSA'
+    type: vless
+    server: '84.32.217.165'
+    port: 443
+    uuid: '114ffca4-c2e6-4eea-8110-52bd041955b3'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'chrome'
 
   - name: '🇫🇮 Finland · 4T3B'
     type: vless
@@ -778,6 +788,52 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
     client-fingerprint: 'firefox'
+
+  - name: '🇳🇱 Netherlands · ZTKS'
+    type: vless
+    server: 'free-server.techsonic.dev'
+    port: 443
+    uuid: '398d124d-ed77-498e-acb6-be4a2c5d182a'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'chrome'
+
+  - name: '🇳🇱 Netherlands · 77FZ'
+    type: vless
+    server: '50.7.221.236'
+    port: 443
+    uuid: 'b6acbb72-4d89-4a2f-bb02-ac998197b575'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'firefox'
+
+  - name: '🇳🇱 Netherlands · E15F'
+    type: vless
+    server: '196.240.125.12'
+    port: 8443
+    uuid: 'f121ffc8-f6dc-4728-a871-a05e3f9cf8c5'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'chrome'
+
+  - name: '🇸🇬 Singapore · 6S47'
+    type: vless
+    server: 'free.server.darknetlk.com'
+    port: 443
+    uuid: '076799f8-d922-4bf1-805d-e758e6eb925f'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,cloudflareinsights.com,cloudflareclient.com,google.com,gstatic.com,googleapis.com,appsflyer.com'
+    client-fingerprint: 'chrome'
 
   - name: '🇫🇮 Finland · 9Q75'
     type: vless
@@ -811,71 +867,76 @@ proxy-groups:
     interval: 60
     tolerance: 50
     proxies:
-      - '🇫🇮 Finland · 1HPV'
+      - '🇵🇱 Poland · S310'
       - '🇵🇱 Poland · V7SM'
       - '🇫🇮 Finland · 4Q1E'
       - '🇫🇮 Finland · 9V5E'
+      - '🇫🇮 Finland · WGST'
       - '🇮🇳 India · 8TJE'
-      - '🇨🇦 Canada · X6KB'
       - '🇦🇺 Australia · SYTY'
+      - '🇳🇱 Netherlands · 3D3H'
       - '🇳🇱 Netherlands · GV10'
-      - '🇳🇱 Netherlands · SX0P'
-      - '🇳🇱 Netherlands · KZZ3'
-      - '🇫🇮 Finland · CB2C'
+      - '🇳🇱 Netherlands · CWP0'
+      - '🇩🇪 Germany · G46K'
+      - '🇫🇷 France · 7P2F'
+      - '🇳🇱 Netherlands · REFG'
+      - '🇩🇪 Germany · GR5C'
+      - '🇫🇮 Finland · 5JNR'
       - '🇪🇪 Estonia · 0RKE'
-      - '🇪🇪 Estonia · MGA7'
-      - '🇩🇪 Germany · ECY5'
-      - '🇮🇷 Iran · MFQ5'
-      - '🇨🇭 Switzerland · 98ZF'
+      - '🇪🇪 Estonia · X577'
+      - '🇳🇱 Netherlands · 9W7Z'
+      - '🇳🇱 Netherlands · RS10'
+      - '🇩🇪 Germany · HJ0D'
+      - '🇮🇷 Iran · DPKP'
+      - '🇷🇺 Russia · ZGZE'
       - '🇩🇪 Germany · GY50'
-      - '🇨🇦 Canada · N8CF'
-      - '🇵🇱 Poland · HQGH'
-      - '🇳🇱 Netherlands · JVPB'
-      - '🇵🇱 Poland · RT2A'
-      - '🇫🇮 Finland · GY0F'
-      - '🇪🇪 Estonia · CAKX'
-      - '🇵🇱 Poland · TP7Y'
-      - '🇺🇸 United States · 7H5K'
+      - '🇩🇪 Germany · XSGF'
       - '🇳🇱 Netherlands · 3A3F'
-      - '🇩🇪 Germany · 9111'
-      - '🇪🇪 Estonia · 1QBZ'
-      - '🇫🇮 Finland · JKK0'
-      - '🇸🇪 Sweden · PYHQ'
-      - '🇸🇬 Singapore · 6S47'
-      - '🇭🇰 Hong Kong SAR China · 0EPD'
-      - '🇩🇪 Germany · PMKF'
+      - '🇵🇱 Poland · MQ7E'
+      - '🇫🇮 Finland · QT89'
+      - '🇯🇵 Japan · MA71'
+      - '🇭🇰 Hong Kong SAR China · KR75'
+      - '🇺🇸 United States · SXKY'
       - '🇫🇮 Finland · X67D'
       - '🇪🇪 Estonia · AXFH'
-      - '🇫🇮 Finland · EYAS'
-      - '🇯🇵 Japan · H5KH'
-      - '🇫🇮 Finland · GANX'
+      - '🇬🇧 United Kingdom · R722'
       - '🇳🇱 Netherlands · A305'
-      - '🇳🇱 Netherlands · T3XE'
-      - '🇳🇱 Netherlands · HK35'
-      - '🇫🇮 Finland · 5J00'
+      - '🇩🇪 Germany · YSBB'
+      - '🇩🇪 Germany · GXNP'
+      - '🇪🇪 Estonia · MGA7'
+      - '🇫🇮 Finland · J4RP'
       - '🇳🇱 Netherlands · W4TC'
+      - '🇨🇭 Switzerland · 98ZF'
       - '🇵🇱 Poland · KCH2'
-      - '🇫🇮 Finland · 5AEE'
-      - '🇵🇱 Poland · 3AAA'
+      - '🇳🇱 Netherlands · ZY7W'
+      - '🇨🇦 Canada · X6KB'
+      - '🇫🇮 Finland · 80DA'
       - '🇸🇬 Singapore · 6S4C'
-      - '🇸🇬 Singapore · 5XCG'
-      - '🇩🇪 Germany · 80K3'
-      - '🇵🇱 Poland · P906'
-      - '🇬🇧 United Kingdom · 32NY'
+      - '🇸🇬 Singapore · SBNT'
+      - '🇫🇮 Finland · XVD5'
       - '🇪🇪 Estonia · GHDE'
+      - '🇳🇱 Netherlands · 7SG6'
+      - '🇪🇪 Estonia · AD9G'
       - '🇫🇮 Finland · KJKW'
-      - '🇩🇪 Germany · 463Z'
       - '🇪🇪 Estonia · 6TAV'
       - '🇩🇪 Germany · KYM3'
-      - '🇳🇱 Netherlands · VPCF'
+      - '🇪🇪 Estonia · CAKX'
+      - '🇫🇮 Finland · FT36'
       - '🇪🇪 Estonia · EPMV'
       - '🇩🇪 Germany · Q7DZ'
       - '🇫🇷 France · GG80'
       - '🇫🇮 Finland · JGAS'
-      - '🇺🇸 United States · 9XG4'
+      - '🇳🇱 Netherlands · 5GGS'
+      - '🇫🇮 Finland · CB2C'
       - '🇩🇪 Germany · JER3'
-      - '🇫🇮 Finland · 3TG1'
+      - '🇳🇱 Netherlands · HYN9'
+      - '🇺🇸 United States · 1JXK'
+      - '🇸🇪 Sweden · PYSA'
       - '🇫🇮 Finland · 4T3B'
+      - '🇳🇱 Netherlands · ZTKS'
+      - '🇳🇱 Netherlands · 77FZ'
+      - '🇳🇱 Netherlands · E15F'
+      - '🇸🇬 Singapore · 6S47'
       - '🇫🇮 Finland · 9Q75'
       - '🇪🇪 Estonia · Z9G5'
 
