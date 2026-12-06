@@ -1286,7 +1286,6 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
     reality-opts:
       public-key: 'vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY'
       short-id: '446efed1ff571486'
@@ -8432,7 +8431,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'qq'
+    client-fingerprint: 'chrome'
     ws-opts:
       path: '/700gvl'
       headers:
