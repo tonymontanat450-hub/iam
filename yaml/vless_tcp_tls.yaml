@@ -154,16 +154,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'CA 🇨🇦 | @Raydikalx | FAD8BF'
-    type: vless
-    server: '66.163.113.197'
-    port: 443
-    uuid: '03fcc618-b93d-6796-6aed-8a38c975d581'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'chrome'
 
   - name: 'CA 🇨🇦 | @Raydikalx | A4626B'
     type: vless
@@ -301,6 +292,18 @@ proxies:
     alpn:
       - 'h2'
       - 'http/1.1'
+    client-fingerprint: 'chrome'
+
+  - name: 'DE 🇩🇪 | @Raydikalx | 0EC334'
+    type: vless
+    server: 'static.104.108.98.91.clients.your-server.de'
+    port: 443
+    uuid: '18106ee2-4ca5-416d-a122-a3ab6217abf9'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
   - name: 'Global 🌐 | @Raydikalx | 5E6FF5'
@@ -529,6 +532,18 @@ proxies:
   - name: 'DE 🇩🇪 | @Raydikalx | 0F4780'
     type: vless
     server: '187.7.206.179'
+    port: 443
+    uuid: '352a250d-080b-47b5-b7db-f9f8fa31c551'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'chrome'
+
+  - name: 'PL 🇵🇱 | @Raydikalx | 33B491'
+    type: vless
+    server: '45.194.66.177'
     port: 443
     uuid: '352a250d-080b-47b5-b7db-f9f8fa31c551'
     flow: 'xtls-rprx-vision'
@@ -1118,7 +1133,7 @@ proxies:
       - 'http/1.1'
     client-fingerprint: 'chrome'
 
-  - name: 'FI 🇫🇮 | @Raydikalx | FD9620'
+  - name: 'LV 🇱🇻 | @Raydikalx | FD9620'
     type: vless
     server: 'fl.sorixset.ir'
     port: 443
@@ -1151,7 +1166,7 @@ proxies:
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
-  - name: 'NL 🇳🇱 | @Raydikalx | 092FF3'
+  - name: 'DE 🇩🇪 | @Raydikalx | 092FF3'
     type: vless
     server: 'cdn7-39.vk-cdnvideo.com'
     port: 8443
@@ -1352,6 +1367,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'chrome'
 
   - name: 'DE 🇩🇪 | @Raydikalx | 9515BA'
     type: vless
@@ -1574,7 +1590,7 @@ proxies:
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'edge'
 
-  - name: 'FI 🇫🇮 | @Raydikalx | 287A08'
+  - name: 'FI 🇫🇮 | @Raydikalx | 6B94CD'
     type: vless
     server: 'static.237.152.62.46.clients.your-server.de'
     port: 8009
@@ -1583,6 +1599,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'chrome'
 
   - name: 'FI 🇫🇮 | @Raydikalx | F4A449'
     type: vless
@@ -2193,7 +2210,6 @@ proxy-groups:
       - 'IR 🇮🇷 | @Raydikalx | A487A5'
       - 'US 🇺🇸 | @Raydikalx | 69A3BC'
       - 'DE 🇩🇪 | @Raydikalx | 744497'
-      - 'CA 🇨🇦 | @Raydikalx | FAD8BF'
       - 'CA 🇨🇦 | @Raydikalx | A4626B'
       - 'AU 🇦🇺 | @Raydikalx | 43E005'
       - 'HK 🇭🇰 | @Raydikalx | 8B94E7'
@@ -2205,6 +2221,7 @@ proxy-groups:
       - 'IR 🇮🇷 | @Raydikalx | 83BD64'
       - 'TR 🇹🇷 | @Raydikalx | 2C76E3'
       - 'TR 🇹🇷 | @Raydikalx | CD7235'
+      - 'DE 🇩🇪 | @Raydikalx | 0EC334'
       - 'Global 🌐 | @Raydikalx | 5E6FF5'
       - 'US 🇺🇸 | @Raydikalx | 23792B'
       - 'TR 🇹🇷 | @Raydikalx | C83D24'
@@ -2224,6 +2241,7 @@ proxy-groups:
       - 'NL 🇳🇱 | @Raydikalx | 7C7E2B'
       - 'NL 🇳🇱 | @Raydikalx | D34766'
       - 'DE 🇩🇪 | @Raydikalx | 0F4780'
+      - 'PL 🇵🇱 | @Raydikalx | 33B491'
       - 'DE 🇩🇪 | @Raydikalx | 781F06'
       - 'IT 🇮🇹 | @Raydikalx | 35852B'
       - 'RU 🇷🇺 | @Raydikalx | CE54DB'
@@ -2269,10 +2287,10 @@ proxy-groups:
       - 'DE 🇩🇪 | @Raydikalx | F9A3B1'
       - 'DE 🇩🇪 | @Raydikalx | 487DCC'
       - 'DE 🇩🇪 | @Raydikalx | 1E228A'
-      - 'FI 🇫🇮 | @Raydikalx | FD9620'
+      - 'LV 🇱🇻 | @Raydikalx | FD9620'
       - 'DE 🇩🇪 | @Raydikalx | 35F5BD'
       - 'DE 🇩🇪 | @Raydikalx | 1414B0'
-      - 'NL 🇳🇱 | @Raydikalx | 092FF3'
+      - 'DE 🇩🇪 | @Raydikalx | 092FF3'
       - 'DE 🇩🇪 | @Raydikalx | 5C3824'
       - 'DE 🇩🇪 | @Raydikalx | CA4E27'
       - 'DE 🇩🇪 | @Raydikalx | 8DCEDC'
@@ -2305,7 +2323,7 @@ proxy-groups:
       - 'IR 🇮🇷 | @Raydikalx | FFFB94'
       - 'Global 🌐 | @Raydikalx | E771C9'
       - 'FI 🇫🇮 | @Raydikalx | 3D116C'
-      - 'FI 🇫🇮 | @Raydikalx | 287A08'
+      - 'FI 🇫🇮 | @Raydikalx | 6B94CD'
       - 'FI 🇫🇮 | @Raydikalx | F4A449'
       - 'RU 🇷🇺 | @Raydikalx | 56916E'
       - 'DE 🇩🇪 | @Raydikalx | D89DC4'
