@@ -1,4 +1,39 @@
 proxies:
+  - name: 'RU 🇷🇺 | @Raydikalx | 431DE8'
+    type: vless
+    server: '136.148.83.70'
+    port: 443
+    uuid: '00000000-0000-0001-0000-000000000000'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'qq'
+
+  - name: 'RU 🇷🇺 | @Raydikalx | 364037'
+    type: vless
+    server: '136.148.83.71'
+    port: 443
+    uuid: '00000000-0000-0001-0000-000000000000'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'RU 🇷🇺 | @Raydikalx | 4C65F6'
+    type: vless
+    server: '212.41.28.104'
+    port: 443
+    uuid: '00000000-0000-0001-0000-000000000000'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    alpn:
+      - 'h2'
+      - 'http/1.1'
+    client-fingerprint: 'chrome'
+
   - name: 'DE 🇩🇪 | @Raydikalx | 07E811'
     type: vless
     server: '167.233.183.188'
@@ -11,18 +46,6 @@ proxies:
     alpn:
       - 'h2'
       - 'http/1.1'
-    client-fingerprint: 'chrome'
-
-  - name: 'RU 🇷🇺 | @Raydikalx | 997DC5'
-    type: vless
-    server: '165.231.157.126'
-    port: 8443
-    uuid: '0173d52e-8e1b-4681-831e-11529677b72f'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
   - name: 'EE 🇪🇪 | @Raydikalx | BCF642'
@@ -76,6 +99,57 @@ proxies:
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 69A3BC'
+    type: vless
+    server: '216.106.185.158'
+    port: 443
+    uuid: '03fcc618-b93d-6796-6aed-8a38c975d581'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'DE 🇩🇪 | @Raydikalx | 744497'
+    type: vless
+    server: '216.106.187.170'
+    port: 443
+    uuid: '03fcc618-b93d-6796-6aed-8a38c975d581'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'chrome'
+
+  - name: 'CA 🇨🇦 | @Raydikalx | A4626B'
+    type: vless
+    server: '66.163.113.9'
+    port: 443
+    uuid: '03fcc618-b93d-6796-6aed-8a38c975d581'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'AU 🇦🇺 | @Raydikalx | 43E005'
+    type: vless
+    server: '82.117.225.12'
+    port: 443
+    uuid: '03fcc618-b93d-6796-6aed-8a38c975d581'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'HK 🇭🇰 | @Raydikalx | 8B94E7'
+    type: vless
+    server: '91.199.84.134'
+    port: 443
+    uuid: '03fcc618-b93d-6796-6aed-8a38c975d581'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'NL 🇳🇱 | @Raydikalx | D7167D'
     type: vless
     server: '171.22.183.167'
@@ -103,6 +177,78 @@ proxies:
     alpn:
       - 'h2'
       - 'http/1.1'
+    client-fingerprint: 'chrome'
+
+  - name: 'IR 🇮🇷 | @Raydikalx | 28A92E'
+    type: vless
+    server: 'b.xag.digital'
+    port: 22941
+    uuid: '11afcead-4a5f-46ce-8ceb-4456c707dedd'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    alpn:
+      - 'h2'
+      - 'http/1.1'
+      - 'h3'
+    client-fingerprint: 'chrome'
+
+  - name: 'IR 🇮🇷 | @Raydikalx | E1CD31'
+    type: vless
+    server: 'b.xag.digital'
+    port: 32265
+    uuid: '11afcead-4a5f-46ce-8ceb-4456c707dedd'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    alpn:
+      - 'h2'
+      - 'http/1.1'
+      - 'h3'
+    client-fingerprint: 'chrome'
+
+  - name: 'IR 🇮🇷 | @Raydikalx | 5BAAB8'
+    type: vless
+    server: 'b.xag.digital'
+    port: 4435
+    uuid: '11afcead-4a5f-46ce-8ceb-4456c707dedd'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    alpn:
+      - 'h2'
+      - 'http/1.1'
+      - 'h3'
+    client-fingerprint: 'chrome'
+
+  - name: 'IR 🇮🇷 | @Raydikalx | 2D0984'
+    type: vless
+    server: 'b.xag.digital'
+    port: 57635
+    uuid: '11afcead-4a5f-46ce-8ceb-4456c707dedd'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    alpn:
+      - 'h2'
+      - 'http/1.1'
+      - 'h3'
+    client-fingerprint: 'chrome'
+
+  - name: 'DE 🇩🇪 | @Raydikalx | 33D2F9'
+    type: vless
+    server: '185.248.143.193'
+    port: 443
+    uuid: '1424f95b-c05f-43c8-b43c-6eb6c8f87066'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
   - name: 'SE 🇸🇪 | @Raydikalx | A731D5'
@@ -199,6 +345,17 @@ proxies:
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
+  - name: 'DE 🇩🇪 | @Raydikalx | 3A797F'
+    type: vless
+    server: 'free.alphasubnet.ir'
+    port: 46517
+    uuid: '20b206e2-ecd8-4f4d-8c98-3f2f482c9cc0'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'chrome'
+
   - name: 'US 🇺🇸 | @Raydikalx | 23792B'
     type: vless
     server: '198.46.152.61'
@@ -208,19 +365,6 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'TR 🇹🇷 | @Raydikalx | C83D24'
-    type: vless
-    server: '153.56.245.41'
-    port: 443
-    uuid: '218ebf83-0a00-40c8-9fa2-0abb9fb7ea0e'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    alpn:
-      - 'h2'
-    client-fingerprint: 'chrome'
 
   - name: 'PL 🇵🇱 | @Raydikalx | BFE5FE'
     type: vless
@@ -286,6 +430,19 @@ proxies:
       - 'http/1.1'
     client-fingerprint: 'chrome'
 
+  - name: 'US 🇺🇸 | @Raydikalx | A875BF'
+    type: vless
+    server: 'url.valuenethealth.ir'
+    port: 443
+    uuid: '2d8a9bbe-e3a0-642f-ef53-4dede527b315'
+    encryption: 'mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    alpn:
+      - 'h2'
+
   - name: 'RU 🇷🇺 | @Raydikalx | EA02DD'
     type: vless
     server: '93.77.188.102'
@@ -345,18 +502,6 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'NL 🇳🇱 | @Raydikalx | 7C7E2B'
-    type: vless
-    server: '130.78.30.145'
-    port: 443
-    uuid: '352a250d-080b-47b5-b7db-f9f8fa31c551'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
   - name: 'NL 🇳🇱 | @Raydikalx | D34766'
     type: vless
     server: '130.78.30.147'
@@ -372,6 +517,18 @@ proxies:
   - name: 'DE 🇩🇪 | @Raydikalx | 0F4780'
     type: vless
     server: '187.7.206.179'
+    port: 443
+    uuid: '352a250d-080b-47b5-b7db-f9f8fa31c551'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'chrome'
+
+  - name: 'PL 🇵🇱 | @Raydikalx | D3D4BE'
+    type: vless
+    server: '45.194.66.177'
     port: 443
     uuid: '352a250d-080b-47b5-b7db-f9f8fa31c551'
     flow: 'xtls-rprx-vision'
@@ -441,18 +598,6 @@ proxies:
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
-  - name: 'Global 🌐 | @Raydikalx | EC052D'
-    type: vless
-    server: 'signup.spacecdn.ir'
-    port: 56066
-    uuid: '460bb99e-5c26-4fce-a86a-d904d965b391'
-    encryption: 'mlkem768x25519plus.native.0rtt.QqINAHsy4TALEd8eYzSpnZNF0W8o5IA0C4kEO3sWySc'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
   - name: 'SE 🇸🇪 | @Raydikalx | 33C32B'
     type: vless
     server: '56.228.1.76'
@@ -495,6 +640,16 @@ proxies:
       - 'http/1.1'
     client-fingerprint: 'chrome'
 
+  - name: 'RU 🇷🇺 | @Raydikalx | 616692'
+    type: vless
+    server: '168.113.253.178'
+    port: 443
+    uuid: '58708e38-dd5a-0001-902d-93621ee2bd83'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | A35392'
     type: vless
     server: '162.217.248.241'
@@ -531,6 +686,20 @@ proxies:
     port: 443
     uuid: '5999a497-a2da-41d0-92cb-5b758082f83c'
     flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    alpn:
+      - 'h2'
+      - 'http/1.1'
+    client-fingerprint: 'chrome'
+
+  - name: 'PL 🇵🇱 | @Raydikalx | DF2E25'
+    type: vless
+    server: 'cloudflare.finland.isfpc.ir'
+    port: 8516
+    uuid: '5f957d32-9acb-4093-ac35-6c886ea9367c'
     udp: true
     tls: true
     skip-cert-verify: true
@@ -578,6 +747,17 @@ proxies:
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
+  - name: 'RU 🇷🇺 | @Raydikalx | B2A3C6'
+    type: vless
+    server: '136.148.83.69'
+    port: 443
+    uuid: '666821a2-5c3d-0001-a56f-5a3a562d7324'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'chrome'
+
   - name: 'TR 🇹🇷 | @Raydikalx | DCA879'
     type: vless
     server: 'so8.fereshtehagonahnemikonnad.ir'
@@ -588,6 +768,20 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
+
+  - name: 'DE 🇩🇪 | @Raydikalx | 2A80DF'
+    type: vless
+    server: 'de-apix.locallynet.org'
+    port: 4443
+    uuid: '68a67906-5b37-4779-a6cc-58a1655f18b4'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    alpn:
+      - 'h2'
+      - 'http/1.1'
 
   - name: 'NL 🇳🇱 | @Raydikalx | F17E03'
     type: vless
@@ -626,6 +820,57 @@ proxies:
       - 'h2'
       - 'http/1.1'
     client-fingerprint: 'chrome'
+
+  - name: 'DE 🇩🇪 | @Raydikalx | 05AD80'
+    type: vless
+    server: '111.235.151.68'
+    port: 9443
+    uuid: '7a46821a-fbd6-36e8-6a92-31b25d114920'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    alpn:
+      - 'h2'
+      - 'http/1.1'
+    client-fingerprint: 'chrome'
+
+  - name: 'ES 🇪🇸 | @Raydikalx | 840DC8'
+    type: vless
+    server: 'demsn.welnax.ir'
+    port: 9443
+    uuid: '7a46821a-fbd6-36e8-6a92-31b25d114920'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    alpn:
+      - 'h2'
+      - 'http/1.1'
+    client-fingerprint: 'chrome'
+
+  - name: 'RU 🇷🇺 | @Raydikalx | CE464B'
+    type: vless
+    server: '92.63.189.39'
+    port: 8443
+    uuid: '7aa77858-f235-0003-9434-7ab060848b17'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'RU 🇷🇺 | @Raydikalx | 063638'
+    type: vless
+    server: '136.148.83.69'
+    port: 443
+    uuid: '7dff1be7-b930-0001-a8ad-dc7850168215'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
   - name: 'RU 🇷🇺 | @Raydikalx | 1879A2'
     type: vless
@@ -810,11 +1055,11 @@ proxies:
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
-  - name: 'DE 🇩🇪 | @Raydikalx | FB5C72'
+  - name: 'DE 🇩🇪 | @Raydikalx | 8DCEDC'
     type: vless
-    server: 'static.65.102.98.91.clients.your-server.de'
+    server: 'static.89.109.98.91.clients.your-server.de'
     port: 443
-    uuid: '93e81c90-4691-4020-85d1-1f04706f0da3'
+    uuid: '93e81c90-4691-4003-85d1-1f04706f0da3'
     flow: 'xtls-rprx-vision'
     udp: true
     tls: true
@@ -858,7 +1103,7 @@ proxies:
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 87E229'
+  - name: 'US 🇺🇸 | @Raydikalx | A2F5E0'
     type: vless
     server: '167.17.74.191'
     port: 443
@@ -867,9 +1112,22 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    alpn:
+      - 'h2'
     client-fingerprint: 'firefox'
 
-  - name: 'DE 🇩🇪 | @Raydikalx | 887893'
+  - name: 'US 🇺🇸 | @Raydikalx | 2D5283'
+    type: vless
+    server: 'us.4subnodes.com'
+    port: 443
+    uuid: 'a4e33dc8-a0e0-49e5-99a8-59994e2e4653'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'firefox'
+
+  - name: 'DE 🇩🇪 | @Raydikalx | A1141C'
     type: vless
     server: 'free.alphasubnet.ir'
     port: 46517
@@ -878,10 +1136,23 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'chrome'
 
   - name: 'KZ 🇰🇿 | @Raydikalx | 9E14A3'
     type: vless
     server: '196.198.111.197'
+    port: 8443
+    uuid: 'adef9c8a-7d40-45c6-86a5-83aa26990e25'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'chrome'
+
+  - name: 'KZ 🇰🇿 | @Raydikalx | 000400'
+    type: vless
+    server: '196.198.111.198'
     port: 8443
     uuid: 'adef9c8a-7d40-45c6-86a5-83aa26990e25'
     flow: 'xtls-rprx-vision'
@@ -901,6 +1172,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'chrome'
 
   - name: 'KZ 🇰🇿 | @Raydikalx | 126AC6'
     type: vless
@@ -926,9 +1198,9 @@ proxies:
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
-  - name: 'KZ 🇰🇿 | @Raydikalx | 40F883'
+  - name: 'KZ 🇰🇿 | @Raydikalx | BAE136'
     type: vless
-    server: '196.198.111.229'
+    server: '196.198.111.237'
     port: 8443
     uuid: 'adef9c8a-7d40-45c6-86a5-83aa26990e25'
     flow: 'xtls-rprx-vision'
@@ -936,6 +1208,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'chrome'
 
   - name: 'KZ 🇰🇿 | @Raydikalx | 499514'
     type: vless
@@ -949,6 +1222,17 @@ proxies:
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
+  - name: 'RU 🇷🇺 | @Raydikalx | 8ACD18'
+    type: vless
+    server: 'nl.alpheratzz.org'
+    port: 8443
+    uuid: 'adef9c8a-7d40-45c6-86a5-83aa26990e25'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'KZ 🇰🇿 | @Raydikalx | 226726'
     type: vless
     server: 'one.alpheratzz.org'
@@ -959,6 +1243,22 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'chrome'
+
+  - name: 'NL 🇳🇱 | @Raydikalx | 32104A'
+    type: vless
+    server: 'lu1.hyperlinklt.com'
+    port: 11219
+    uuid: 'b6e2d64d-eb01-cca7-438c-64e1b3bf4c1a'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    alpn:
+      - 'h2'
+      - 'http/1.1'
+    client-fingerprint: 'chrome'
 
   - name: 'DE 🇩🇪 | @Raydikalx | 9515BA'
     type: vless
@@ -993,6 +1293,30 @@ proxies:
     alpn:
       - 'h2'
       - 'http/1.1'
+
+  - name: 'DE 🇩🇪 | @Raydikalx | 9A2D90'
+    type: vless
+    server: '91.107.255.79'
+    port: 443
+    uuid: 'bd43a9d1-a427-4359-845e-644e41f726b2'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'chrome'
+
+  - name: 'DE 🇩🇪 | @Raydikalx | 548C97'
+    type: vless
+    server: '91.98.106.220'
+    port: 443
+    uuid: 'bf8a56f8-f38b-4d7a-8a68-3332fa8a2223'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'chrome'
 
   - name: 'DE 🇩🇪 | @Raydikalx | 09D7D2'
     type: vless
@@ -1087,6 +1411,21 @@ proxies:
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
+  - name: 'US 🇺🇸 | @Raydikalx | F3BB9F'
+    type: vless
+    server: '38.55.158.126'
+    port: 443
+    uuid: 'cc9cf2b7-f1b8-4c0e-828d-bc27b70d2238'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    alpn:
+      - 'h2'
+      - 'http/1.1'
+    client-fingerprint: 'chrome'
+
   - name: 'PL 🇵🇱 | @Raydikalx | 5813A9'
     type: vless
     server: '144.31.5.3'
@@ -1142,6 +1481,27 @@ proxies:
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
+  - name: 'FI 🇫🇮 | @Raydikalx | 3D116C'
+    type: vless
+    server: '46.62.152.237'
+    port: 8009
+    uuid: 'd5d738da-85e7-5ed0-fad0-491488c77ccf'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'edge'
+
+  - name: 'FI 🇫🇮 | @Raydikalx | 6B94CD'
+    type: vless
+    server: 'static.237.152.62.46.clients.your-server.de'
+    port: 8009
+    uuid: 'd5d738da-85e7-5ed0-fad0-491488c77ccf'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'FI 🇫🇮 | @Raydikalx | F4A449'
     type: vless
     server: 'mail1.besttotaldns.com'
@@ -1157,6 +1517,18 @@ proxies:
       - 'http/1.1'
     client-fingerprint: 'chrome'
 
+  - name: 'DE 🇩🇪 | @Raydikalx | D4B8B3'
+    type: vless
+    server: '91.98.101.120'
+    port: 2087
+    uuid: 'dd307b12-0291-0007-a8f7-59569a381e52'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'chrome'
+
   - name: 'DE 🇩🇪 | @Raydikalx | 55891E'
     type: vless
     server: 'static.120.101.98.91.clients.your-server.de'
@@ -1169,6 +1541,19 @@ proxies:
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
+  - name: 'US 🇺🇸 | @Raydikalx | DE70B2'
+    type: vless
+    server: 'url.valuenethealth.ir'
+    port: 443
+    uuid: 'e1d26d48-1485-f0af-3289-c4b4eeead539'
+    encryption: 'mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    alpn:
+      - 'h2'
+
   - name: 'DE 🇩🇪 | @Raydikalx | 6D3F23'
     type: vless
     server: 'static.115.223.75.5.clients.your-server.de.SavFasF.Ir'
@@ -1180,6 +1565,19 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 35F2F0'
+    type: vless
+    server: 'url.valuenethealth.ir'
+    port: 443
+    uuid: 'e2503076-9efb-dc26-58ab-015174650b25'
+    encryption: 'mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    alpn:
+      - 'h2'
 
   - name: 'IR 🇮🇷 | @Raydikalx | 348810'
     type: vless
@@ -1202,6 +1600,21 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    client-fingerprint: 'chrome'
+
+  - name: 'RU 🇷🇺 | @Raydikalx | 9EC19A'
+    type: vless
+    server: '94.26.249.216'
+    port: 52006
+    uuid: 'e76dc9ca-b09f-07d0-bd4f-316ee0dce041'
+    flow: 'xtls-rprx-vision'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    alpn:
+      - 'h2'
+      - 'http/1.1'
     client-fingerprint: 'chrome'
 
   - name: 'FI 🇫🇮 | @Raydikalx | BAB809'
@@ -1265,6 +1678,20 @@ proxies:
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     alpn:
       - 'h2'
+    client-fingerprint: 'chrome'
+
+  - name: 'IR 🇮🇷 | @Raydikalx | 702F39'
+    type: vless
+    server: 'v5p.sabermusic.ir'
+    port: 443
+    uuid: 'eaeb9077-b90c-45e3-a52c-da847f5f86d7'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    alpn:
+      - 'h2'
+      - 'http/1.1'
     client-fingerprint: 'chrome'
 
   - name: 'US 🇺🇸 | @Raydikalx | D2224E'
@@ -1464,20 +1891,6 @@ proxies:
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
-  - name: 'RU 🇷🇺 | @Raydikalx | 3EB6D5'
-    type: vless
-    server: '196.240.125.20'
-    port: 8443
-    uuid: 'fedcf544-dc4f-4160-affc-d6aa35fc7e58'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    alpn:
-      - 'h2'
-    client-fingerprint: 'chrome'
-
   - name: 'RU 🇷🇺 | @Raydikalx | E09134'
     type: vless
     server: '196.240.125.227'
@@ -1491,18 +1904,6 @@ proxies:
     alpn:
       - 'h2'
     client-fingerprint: 'firefox'
-
-  - name: 'RU 🇷🇺 | @Raydikalx | C2875C'
-    type: vless
-    server: '196.240.125.22'
-    port: 8443
-    uuid: 'fedcf544-dc4f-4160-affc-d6aa35fc7e58'
-    flow: 'xtls-rprx-vision'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
 
   - name: 'RU 🇷🇺 | @Raydikalx | 6E6FFC'
     type: vless
@@ -1565,14 +1966,26 @@ proxy-groups:
     interval: 60
     tolerance: 50
     proxies:
+      - 'RU 🇷🇺 | @Raydikalx | 431DE8'
+      - 'RU 🇷🇺 | @Raydikalx | 364037'
+      - 'RU 🇷🇺 | @Raydikalx | 4C65F6'
       - 'DE 🇩🇪 | @Raydikalx | 07E811'
-      - 'RU 🇷🇺 | @Raydikalx | 997DC5'
       - 'EE 🇪🇪 | @Raydikalx | BCF642'
       - 'KZ 🇰🇿 | @Raydikalx | 0CDE28'
       - 'Global 🌐 | @Raydikalx | 9058F4'
       - 'IR 🇮🇷 | @Raydikalx | A487A5'
+      - 'US 🇺🇸 | @Raydikalx | 69A3BC'
+      - 'DE 🇩🇪 | @Raydikalx | 744497'
+      - 'CA 🇨🇦 | @Raydikalx | A4626B'
+      - 'AU 🇦🇺 | @Raydikalx | 43E005'
+      - 'HK 🇭🇰 | @Raydikalx | 8B94E7'
       - 'NL 🇳🇱 | @Raydikalx | D7167D'
       - 'DE 🇩🇪 | @Raydikalx | 98ECBA'
+      - 'IR 🇮🇷 | @Raydikalx | 28A92E'
+      - 'IR 🇮🇷 | @Raydikalx | E1CD31'
+      - 'IR 🇮🇷 | @Raydikalx | 5BAAB8'
+      - 'IR 🇮🇷 | @Raydikalx | 2D0984'
+      - 'DE 🇩🇪 | @Raydikalx | 33D2F9'
       - 'SE 🇸🇪 | @Raydikalx | A731D5'
       - 'TR 🇹🇷 | @Raydikalx | 2C76E3'
       - 'DE 🇩🇪 | @Raydikalx | 8DE127'
@@ -1580,40 +1993,48 @@ proxy-groups:
       - 'IR 🇮🇷 | @Raydikalx | 6BC18B'
       - 'DE 🇩🇪 | @Raydikalx | 0EC334'
       - 'Global 🌐 | @Raydikalx | 5E6FF5'
+      - 'DE 🇩🇪 | @Raydikalx | 3A797F'
       - 'US 🇺🇸 | @Raydikalx | 23792B'
-      - 'TR 🇹🇷 | @Raydikalx | C83D24'
       - 'PL 🇵🇱 | @Raydikalx | BFE5FE'
       - 'DE 🇩🇪 | @Raydikalx | C16039'
       - 'NL 🇳🇱 | @Raydikalx | 5D8D32'
       - 'FI 🇫🇮 | @Raydikalx | 869E1C'
       - 'DE 🇩🇪 | @Raydikalx | CE6140'
+      - 'US 🇺🇸 | @Raydikalx | A875BF'
       - 'RU 🇷🇺 | @Raydikalx | EA02DD'
       - 'IR 🇮🇷 | @Raydikalx | E3DE4B'
       - 'NL 🇳🇱 | @Raydikalx | 5697F5'
       - 'NL 🇳🇱 | @Raydikalx | 825A48'
       - 'US 🇺🇸 | @Raydikalx | F29D86'
-      - 'NL 🇳🇱 | @Raydikalx | 7C7E2B'
       - 'NL 🇳🇱 | @Raydikalx | D34766'
       - 'DE 🇩🇪 | @Raydikalx | 0F4780'
+      - 'PL 🇵🇱 | @Raydikalx | D3D4BE'
       - 'IT 🇮🇹 | @Raydikalx | AD5AE5'
       - 'RU 🇷🇺 | @Raydikalx | CE54DB'
       - 'DE 🇩🇪 | @Raydikalx | CD4F29'
       - 'NL 🇳🇱 | @Raydikalx | 2503A2'
       - 'FI 🇫🇮 | @Raydikalx | AA64C8'
-      - 'Global 🌐 | @Raydikalx | EC052D'
       - 'SE 🇸🇪 | @Raydikalx | 33C32B'
       - 'FR 🇫🇷 | @Raydikalx | 86B09D'
       - 'DE 🇩🇪 | @Raydikalx | 0F9D67'
+      - 'RU 🇷🇺 | @Raydikalx | 616692'
       - 'US 🇺🇸 | @Raydikalx | A35392'
       - 'FR 🇫🇷 | @Raydikalx | C51631'
       - 'FR 🇫🇷 | @Raydikalx | FAEFDF'
+      - 'PL 🇵🇱 | @Raydikalx | DF2E25'
       - 'Global 🌐 | @Raydikalx | 8A780B'
       - 'Global 🌐 | @Raydikalx | C5AE24'
       - 'RU 🇷🇺 | @Raydikalx | 773CA2'
+      - 'RU 🇷🇺 | @Raydikalx | B2A3C6'
       - 'TR 🇹🇷 | @Raydikalx | DCA879'
+      - 'DE 🇩🇪 | @Raydikalx | 2A80DF'
       - 'NL 🇳🇱 | @Raydikalx | F17E03'
       - 'CA 🇨🇦 | @Raydikalx | C2FC67'
       - 'DE 🇩🇪 | @Raydikalx | D3AC97'
+      - 'DE 🇩🇪 | @Raydikalx | 05AD80'
+      - 'ES 🇪🇸 | @Raydikalx | 840DC8'
+      - 'RU 🇷🇺 | @Raydikalx | CE464B'
+      - 'RU 🇷🇺 | @Raydikalx | 063638'
       - 'RU 🇷🇺 | @Raydikalx | 1879A2'
       - 'AU 🇦🇺 | @Raydikalx | DF2F68'
       - 'IR 🇮🇷 | @Raydikalx | 6A2BC7'
@@ -1628,22 +2049,28 @@ proxy-groups:
       - 'DE 🇩🇪 | @Raydikalx | 092FF3'
       - 'RU 🇷🇺 | @Raydikalx | 7D1C18'
       - 'DE 🇩🇪 | @Raydikalx | 5C3824'
-      - 'DE 🇩🇪 | @Raydikalx | FB5C72'
+      - 'DE 🇩🇪 | @Raydikalx | 8DCEDC'
       - 'NL 🇳🇱 | @Raydikalx | C80223'
       - 'IR 🇮🇷 | @Raydikalx | E12F5E'
       - 'CH 🇨🇭 | @Raydikalx | A19323'
-      - 'US 🇺🇸 | @Raydikalx | 87E229'
-      - 'DE 🇩🇪 | @Raydikalx | 887893'
+      - 'US 🇺🇸 | @Raydikalx | A2F5E0'
+      - 'US 🇺🇸 | @Raydikalx | 2D5283'
+      - 'DE 🇩🇪 | @Raydikalx | A1141C'
       - 'KZ 🇰🇿 | @Raydikalx | 9E14A3'
+      - 'KZ 🇰🇿 | @Raydikalx | 000400'
       - 'KZ 🇰🇿 | @Raydikalx | 8BCB14'
       - 'KZ 🇰🇿 | @Raydikalx | 126AC6'
       - 'KZ 🇰🇿 | @Raydikalx | 23EDE7'
-      - 'KZ 🇰🇿 | @Raydikalx | 40F883'
+      - 'KZ 🇰🇿 | @Raydikalx | BAE136'
       - 'KZ 🇰🇿 | @Raydikalx | 499514'
+      - 'RU 🇷🇺 | @Raydikalx | 8ACD18'
       - 'KZ 🇰🇿 | @Raydikalx | 226726'
+      - 'NL 🇳🇱 | @Raydikalx | 32104A'
       - 'DE 🇩🇪 | @Raydikalx | 9515BA'
       - 'DE 🇩🇪 | @Raydikalx | B23472'
       - 'FR 🇫🇷 | @Raydikalx | 0CB683'
+      - 'DE 🇩🇪 | @Raydikalx | 9A2D90'
+      - 'DE 🇩🇪 | @Raydikalx | 548C97'
       - 'DE 🇩🇪 | @Raydikalx | 09D7D2'
       - 'GB 🇬🇧 | @Raydikalx | A15CE8'
       - 'Global 🌐 | @Raydikalx | CE445B'
@@ -1651,20 +2078,28 @@ proxy-groups:
       - 'FI 🇫🇮 | @Raydikalx | 07D342'
       - 'US 🇺🇸 | @Raydikalx | 1AF2C5'
       - 'DE 🇩🇪 | @Raydikalx | E429A3'
+      - 'US 🇺🇸 | @Raydikalx | F3BB9F'
       - 'PL 🇵🇱 | @Raydikalx | 5813A9'
       - 'PL 🇵🇱 | @Raydikalx | 6AAD21'
       - 'PL 🇵🇱 | @Raydikalx | 5331F9'
       - 'Global 🌐 | @Raydikalx | E771C9'
+      - 'FI 🇫🇮 | @Raydikalx | 3D116C'
+      - 'FI 🇫🇮 | @Raydikalx | 6B94CD'
       - 'FI 🇫🇮 | @Raydikalx | F4A449'
+      - 'DE 🇩🇪 | @Raydikalx | D4B8B3'
       - 'DE 🇩🇪 | @Raydikalx | 55891E'
+      - 'US 🇺🇸 | @Raydikalx | DE70B2'
       - 'DE 🇩🇪 | @Raydikalx | 6D3F23'
+      - 'US 🇺🇸 | @Raydikalx | 35F2F0'
       - 'IR 🇮🇷 | @Raydikalx | 348810'
       - 'DE 🇩🇪 | @Raydikalx | 90C3E9'
+      - 'RU 🇷🇺 | @Raydikalx | 9EC19A'
       - 'FI 🇫🇮 | @Raydikalx | BAB809'
       - 'FI 🇫🇮 | @Raydikalx | 0D9E44'
       - 'FR 🇫🇷 | @Raydikalx | 7FA53F'
       - 'FR 🇫🇷 | @Raydikalx | 11ADCC'
       - 'FR 🇫🇷 | @Raydikalx | 163D6B'
+      - 'IR 🇮🇷 | @Raydikalx | 702F39'
       - 'US 🇺🇸 | @Raydikalx | D2224E'
       - 'US 🇺🇸 | @Raydikalx | 4D6110'
       - 'DE 🇩🇪 | @Raydikalx | 7AE0D9'
@@ -1681,9 +2116,7 @@ proxy-groups:
       - 'EE 🇪🇪 | @Raydikalx | 9F8DE4'
       - 'DE 🇩🇪 | @Raydikalx | A572DB'
       - 'Global 🌐 | @Raydikalx | 0AAE40'
-      - 'RU 🇷🇺 | @Raydikalx | 3EB6D5'
       - 'RU 🇷🇺 | @Raydikalx | E09134'
-      - 'RU 🇷🇺 | @Raydikalx | C2875C'
       - 'RU 🇷🇺 | @Raydikalx | 6E6FFC'
       - 'RU 🇷🇺 | @Raydikalx | 3DCDA2'
       - 'RU 🇷🇺 | @Raydikalx | 29125F'
