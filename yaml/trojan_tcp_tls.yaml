@@ -1,520 +1,250 @@
 proxies:
-  - name: 'SG 🇸🇬 | @Raydikalx | D156D8'
+  - name: '🇿🇦 South Africa · QZPJ'
     type: trojan
-    server: '149.28.130.108'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
+    server: '152.175.12.244'
+    port: 55619
+    password: '02bc16fa-86f3-4f12-8d83-132264bfd20d'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 223C95'
+  - name: '🇦🇪 United Arab Emirates · VXXG'
     type: trojan
-    server: '167.88.61.175'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'US 🇺🇸 | @Raydikalx | E55E18'
-    type: trojan
-    server: '167.88.61.20'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
+    server: '152.175.12.244'
+    port: 55619
+    password: '0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | BD39DD'
+  - name: '🇹🇷 Turkey · 4F26'
     type: trojan
-    server: '169.197.140.214'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
+    server: '152.175.12.244'
+    port: 55619
+    password: '2c9c8720-b76c-4249-a4dc-612732d6a469'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 0D4A22'
+  - name: '🇳🇴 Norway · 4HZV'
     type: trojan
-    server: '169.197.140.218'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
+    server: '152.175.12.244'
+    port: 55619
+    password: '4e9ba37c-f557-4f30-9603-7be27810b617'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 9E1F5F'
+  - name: '🇳🇬 Nigeria · QX6H'
     type: trojan
-    server: '169.197.140.245'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
+    server: '152.175.12.244'
+    port: 55619
+    password: '51e239a4-cd00-4a0a-b4db-d9ba72786f2a'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 62617D'
+  - name: '🇪🇸 Spain · QQ2X'
     type: trojan
-    server: '170.101.101.112'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 6E20D3'
-    type: trojan
-    server: '170.101.101.19'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
+    server: '152.175.12.244'
+    port: 55619
+    password: '64b75894-2dce-489d-8ccf-bf32eb5c1225'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | E8963D'
+  - name: '🇳🇱 Netherlands · 28VM'
     type: trojan
-    server: '170.101.101.237'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
+    server: '152.175.12.244'
+    port: 55619
+    password: '8593e577-fcb1-482d-8f36-33ce460f6ed9'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 3DB93D'
+  - name: '🇧🇪 Belgium · 0YPG'
     type: trojan
-    server: '170.101.101.53'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'DE 🇩🇪 | @Raydikalx | 2288F7'
-    type: trojan
-    server: '193.108.119.15'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
+    server: '152.175.12.244'
+    port: 55619
+    password: '9f179b1c-efeb-4b25-8a60-c8f7d777c8f6'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'CH 🇨🇭 | @Raydikalx | 8433E8'
+  - name: '🇦🇺 Australia · 92BW'
     type: trojan
-    server: '208.69.78.158'
+    server: '87.121.33.113'
     port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
+    password: 'UX82473651'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | FB18EA'
+  - name: '🇦🇺 Australia · CFNW'
     type: trojan
-    server: '216.106.186.46'
+    server: 'glad-mallard.otter826.click'
     port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
+    password: 'UX82473651'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇸🇬 Singapore · 0ZXT'
+    type: trojan
+    server: '43.156.36.253'
+    port: 443
+    password: 'WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
-  - name: 'CA 🇨🇦 | @Raydikalx | A9E2DE'
+  - name: '🇫🇷 France · 412R'
     type: trojan
-    server: '216.152.147.152'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
+    server: '152.175.12.244'
+    port: 55619
+    password: 'ca51d8ac-3ad4-4266-b038-bfc478c068d5'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'CA 🇨🇦 | @Raydikalx | BD1919'
+  - name: '🇬🇧 United Kingdom · MKBS'
     type: trojan
-    server: '216.152.147.201'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'CA 🇨🇦 | @Raydikalx | CBBAAB'
-    type: trojan
-    server: '216.152.147.48'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
+    server: '157.254.38.210'
+    port: 20003
+    password: 'ca71cf46-cebd-42f1-8c1f-42f60dac6246'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'CA 🇨🇦 | @Raydikalx | 735E00'
+  - name: '🇬🇧 United Kingdom · P5SJ'
     type: trojan
-    server: '216.152.147.74'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'CA 🇨🇦 | @Raydikalx | B73860'
-    type: trojan
-    server: '216.152.147.79'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
+    server: '152.175.12.244'
+    port: 55619
+    password: 'e2f2d48f-de70-4854-a877-61accde2ede8'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'CA 🇨🇦 | @Raydikalx | 11B948'
+  - name: '🇦🇺 Australia · KCQ3'
     type: trojan
-    server: '216.152.147.85'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'CA 🇨🇦 | @Raydikalx | FB5613'
-    type: trojan
-    server: '216.152.147.89'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
+    server: '152.175.12.244'
+    port: 55619
+    password: 'e9e6f86b-d4fe-4f3a-9d4a-d2cf7e0febc1'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 5BA270'
+  - name: '🇩🇪 Germany · 2KJ0'
     type: trojan
-    server: '216.152.155.158'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 672864'
-    type: trojan
-    server: '216.152.155.176'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 47927B'
-    type: trojan
-    server: '216.152.155.23'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 16ACF4'
-    type: trojan
-    server: '216.152.155.50'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 8AA8A5'
-    type: trojan
-    server: '216.152.155.54'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | BDAD90'
-    type: trojan
-    server: '216.152.155.59'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | EAAF0E'
-    type: trojan
-    server: '216.152.156.159'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | DC936D'
-    type: trojan
-    server: '216.152.156.212'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | A75581'
-    type: trojan
-    server: '216.152.156.49'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | F3140E'
-    type: trojan
-    server: '216.152.156.81'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'CL 🇨🇱 | @Raydikalx | 1C085E'
-    type: trojan
-    server: '64.176.7.205'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 4E295C'
-    type: trojan
-    server: '66.163.112.121'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 19F681'
-    type: trojan
-    server: '66.163.112.13'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 73E29E'
-    type: trojan
-    server: '66.163.112.142'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | E9654D'
-    type: trojan
-    server: '66.163.112.242'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 785433'
-    type: trojan
-    server: '66.163.112.31'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'ES 🇪🇸 | @Raydikalx | F12CA1'
-    type: trojan
-    server: '66.163.118.203'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'ES 🇪🇸 | @Raydikalx | F48624'
-    type: trojan
-    server: '66.163.118.40'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 651D8C'
-    type: trojan
-    server: '66.163.122.113'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 77C617'
-    type: trojan
-    server: '66.163.122.25'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | AD8601'
-    type: trojan
-    server: '66.163.122.26'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 120146'
-    type: trojan
-    server: '66.163.122.30'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 412587'
-    type: trojan
-    server: '66.163.122.46'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'NL 🇳🇱 | @Raydikalx | AE2C85'
-    type: trojan
-    server: '66.163.127.107'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'NL 🇳🇱 | @Raydikalx | B8902A'
-    type: trojan
-    server: '66.163.127.154'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'NL 🇳🇱 | @Raydikalx | 4C40A9'
-    type: trojan
-    server: '66.163.127.155'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'NL 🇳🇱 | @Raydikalx | 3D936F'
-    type: trojan
-    server: '66.163.127.215'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'NL 🇳🇱 | @Raydikalx | A34B18'
-    type: trojan
-    server: '66.163.127.225'
-    port: 443
-    password: '0ab6c98dae3b48e8b9c4a776b6c9c19a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'DE 🇩🇪 | @Raydikalx | BCE55C'
-    type: trojan
-    server: '46.203.233.127'
-    port: 8446
-    password: '1DL8uAkZpEB01DbVWN-J-cHgJR8Ju3Gc'
+    server: 'lm10.ehsanazizi-speed-server.com'
+    port: 2127
+    password: 'zvRKizLDqZZZ+BIwkIua50o+BQ3w2OLzk1tXIaGTjwk='
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     alpn:
+      - 'h2'
       - 'http/1.1'
     client-fingerprint: 'chrome'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 280D3F'
+  - name: '🇸🇪 Sweden · PCW7'
     type: trojan
-    server: '216.106.186.66'
-    port: 443
-    password: '242a3d8eee5e4ed1a6bfa4141d549a25'
+    server: '152.175.12.244'
+    port: 55619
+    password: '3eb7c0bc-7e98-4eb2-bcda-a083b977c843'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'MY 🇲🇾 | @Raydikalx | 7E8D78'
+  - name: '🇭🇰 Hong Kong SAR China · 3TSA'
+    type: trojan
+    server: 'peaceful-lamprey.otter826.click'
+    port: 443
+    password: 'UX82473651'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇬🇧 United Kingdom · WFF5'
+    type: trojan
+    server: '217.217.222.230'
+    port: 20003
+    password: 'ca71cf46-cebd-42f1-8c1f-42f60dac6246'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇫🇮 Finland · VD62'
+    type: trojan
+    server: '6684c82b33301f686684c82b33301f686684c82b33301f68.valfena.ir'
+    port: 4075
+    password: 'mI7wiFfe88IJluAcsjrTeA'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇸🇬 Singapore · 2G91'
+    type: trojan
+    server: '45.135.228.80'
+    port: 443
+    password: 'UX82473651'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇯🇵 Japan · 8JVE'
+    type: trojan
+    server: 'logical-kodiak.otter826.click'
+    port: 443
+    password: 'UX82473651'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇮🇹 Italy · W16C'
+    type: trojan
+    server: '152.175.12.244'
+    port: 55619
+    password: 'eadc39f6-48cf-4f35-b786-7d8606bb01a8'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇦🇺 Australia · F22J'
+    type: trojan
+    server: '87.121.33.34'
+    port: 443
+    password: 'UX82473651'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇲🇾 Malaysia · 4B78'
     type: trojan
     server: '47.250.84.25'
     port: 443
@@ -524,345 +254,183 @@ proxies:
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 6FFFAA'
+  - name: '🇬🇧 United Kingdom · NFFP'
     type: trojan
-    server: '12.217.32.106'
-    port: 443
-    password: '5DBEA857D0AAD6AF2D056DC38500E67E'
+    server: 'sclass-c2.catcat321.com'
+    port: 20003
+    password: 'ca71cf46-cebd-42f1-8c1f-42f60dac6246'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'TH 🇹🇭 | @Raydikalx | 324DD7'
+  - name: '🇮🇳 India · REFC'
     type: trojan
-    server: '38.60.233.126'
-    port: 33079
-    password: '5t6i121em5lkmsmk'
+    server: '152.175.12.244'
+    port: 55619
+    password: '02e79dc6-40ed-41f6-b810-1c59980da3fe'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇦🇺 Australia · GNP1'
+    type: trojan
+    server: '87.121.33.206'
+    port: 443
+    password: 'UX82473651'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇦🇺 Australia · E2EF'
+    type: trojan
+    server: 'inviting-serval.otter826.click'
+    port: 443
+    password: 'UX82473651'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇦🇺 Australia · DJJG'
+    type: trojan
+    server: 'liked-doe.otter826.click'
+    port: 443
+    password: 'UX82473651'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇵🇱 Poland · VTGN'
+    type: trojan
+    server: '152.175.12.244'
+    port: 55619
+    password: '9a08e96f-d240-4464-aa11-9303fe9af3bf'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇺🇸 United States · XW9Y'
+    type: trojan
+    server: '186.241.106.5'
+    port: 443
+    password: 'qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇯🇵 Japan · RRTN'
+    type: trojan
+    server: '94.177.131.173'
+    port: 443
+    password: 'UX82473651'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
-  - name: 'HK 🇭🇰 | @Raydikalx | B18C64'
+  - name: '🇺🇸 United States · N1GD'
     type: trojan
-    server: '95.40.110.184'
-    port: 50887
-    password: '6ec301428255a78a1d826988d86cc87e'
+    server: '107.174.218.92'
+    port: 8443
+    password: 'dHv013vydkcElOjBP24jhj'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'HK 🇭🇰 | @Raydikalx | D3E5A8'
+  - name: '🇸🇬 Singapore · PYTZ9'
     type: trojan
-    server: '95.40.43.135'
-    port: 50887
-    password: '6ec301428255a78a1d826988d86cc87e'
+    server: '34.142.148.208'
+    port: 443
+    password: '123456'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇺🇦 Ukraine · 6BA8'
+    type: trojan
+    server: '152.175.12.244'
+    port: 55619
+    password: 'e9f9014a-5c7e-4110-92bf-3823df3d1398'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇭🇰 Hong Kong SAR China · 0AT3'
+    type: trojan
+    server: '185.14.47.138'
+    port: 443
+    password: 'UX82473651'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇬🇧 United Kingdom · 3H1E'
+    type: trojan
+    server: '45.129.228.124'
+    port: 20003
+    password: 'ca71cf46-cebd-42f1-8c1f-42f60dac6246'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇯🇵 Japan · CDD3'
+    type: trojan
+    server: '193.123.160.109'
+    port: 8443
+    password: 'F3NzMNuYnG7akU2mSlBY'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇸🇬 Singapore · N229'
+    type: trojan
+    server: '86.38.247.109'
+    port: 2087
+    password: 'sshs8_6481354771'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: '🇹🇼 Taiwan · FQ0W'
+    type: trojan
+    server: 'iikk.j7qe.47mb.a.rros.cc'
+    port: 9444
+    password: 'V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
     client-fingerprint: 'chrome'
 
-  - name: 'TR 🇹🇷 | @Raydikalx | CE2761'
+  - name: '🇬🇧 United Kingdom · SV0X'
     type: trojan
-    server: '193.124.46.65'
-    port: 443
-    password: '8bS8vVC5CQ2GsckhMh8IT1jv'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'DE 🇩🇪 | @Raydikalx | 7E64E9'
-    type: trojan
-    server: 't21.emnode.top'
-    port: 8773
-    password: 'afb659e0-ffab-471e-b682-696f8c5b3c47'
+    server: '144.48.80.235'
+    port: 20003
+    password: 'ca71cf46-cebd-42f1-8c1f-42f60dac6246'
     udp: true
     tls: true
     skip-cert-verify: true
     sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'DE 🇩🇪 | @Raydikalx | 4B47A5'
+  - name: '🇺🇸 United States · 870H'
     type: trojan
-    server: 't29.emnode.top'
-    port: 3232
-    password: 'afb659e0-ffab-471e-b682-696f8c5b3c47'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'DE 🇩🇪 | @Raydikalx | 938B7F'
-    type: trojan
-    server: '87.121.218.169'
-    port: 443
-    password: 'bptHV5U91mWneB61rRKhCQ8f'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'US 🇺🇸 | @Raydikalx | BE23E5'
-    type: trojan
-    server: '172.235.63.252'
-    port: 443
-    password: 'bX_lNHWoW6ywq82mI=KUr 8i__VSp0Hs_E'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'DE 🇩🇪 | @Raydikalx | 354AF4'
-    type: trojan
-    server: '31.76.10.180'
-    port: 36508
-    password: 'cMCQxnflDO'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'JP 🇯🇵 | @Raydikalx | E66FC3'
-    type: trojan
-    server: 'ddrr1.tube-cat.com'
-    port: 24977
-    password: 'd7563108-615c-4338-a7bd-77f359869a4a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'JP 🇯🇵 | @Raydikalx | FF28B1'
-    type: trojan
-    server: 'ddrr1.tube-cat.com'
-    port: 32896
-    password: 'd7563108-615c-4338-a7bd-77f359869a4a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'JP 🇯🇵 | @Raydikalx | 3531A6'
-    type: trojan
-    server: 'ddrr2.tube-cat.com'
-    port: 48425
-    password: 'd7563108-615c-4338-a7bd-77f359869a4a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 391105'
-    type: trojan
-    server: 'sclass-b1.catcat321.com'
-    port: 20051
-    password: 'd7563108-615c-4338-a7bd-77f359869a4a'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 49B65F'
-    type: trojan
-    server: 'blog.findlocaljobnetworkandbuildcommunityconnections.com'
-    port: 443
-    password: 'dba20dcb635e430fa4d3bfc303a149d2'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'DE 🇩🇪 | @Raydikalx | 179189'
-    type: trojan
-    server: '18.199.218.181'
-    port: 16154
-    password: 'djHTZmNXIVnA'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'MO 🇲🇴 | @Raydikalx | FED416'
-    type: trojan
-    server: '45.64.22.41'
-    port: 443
-    password: 'f2117e99-9b6e-47fd-b0a9-634a0b15b998'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'HK 🇭🇰 | @Raydikalx | 6B895D'
-    type: trojan
-    server: '219.76.13.180'
-    port: 443
-    password: 'F3CSSRxD8uljgF73IAn34C3aE9wSqAzZDp5ZOCpxDBRacNYelOYayKTe826Xy0'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'SE 🇸🇪 | @Raydikalx | 7F07F4'
-    type: trojan
-    server: '95.143.196.97'
-    port: 443
-    password: 'FkQH0Q5EFneySv20Qj3yoArD2GSb2XZF'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    alpn:
-      - 'h2'
-      - 'http/1.1'
-    client-fingerprint: 'chrome'
-
-  - name: 'JP 🇯🇵 | @Raydikalx | FB4F2F'
-    type: trojan
-    server: 'jpk.wentibuxiaobuda.xyz'
-    port: 9443
-    password: 'gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'DE 🇩🇪 | @Raydikalx | FC4C22'
-    type: trojan
-    server: '91.233.8.25'
-    port: 443
-    password: 'I1vtf6pjYsAu-nFnraWAMjKTy90AHitdAz'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'FI 🇫🇮 | @Raydikalx | 0CD100'
-    type: trojan
-    server: '65.109.215.50'
-    port: 54673
-    password: 'Ldbgt4IUYv0S 5cFrG4vcWEbvdf8RgPGmoIXhnnOEh4='
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'MO 🇲🇴 | @Raydikalx | 23AB92'
-    type: trojan
-    server: '45.64.22.55'
-    port: 443
-    password: 'NqYpxKxB8A5jnDaISe834lAOaTwEOYzCeSD7CSZyFa0C3ypcR2F9XD3ug36lZR'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'Global 🌐 | @Raydikalx | 83DA8F'
-    type: trojan
-    server: 'sonau.yaremonta.loc.cc'
+    server: '154.23.160.126'
     port: 8444
-    password: 'og85o9QeVVvtMD2sxPjO'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'DE 🇩🇪 | @Raydikalx | 8783EE'
-    type: trojan
-    server: 'alireza.karamoz1.ir'
-    port: 443
-    password: 'poimnap'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    alpn:
-      - 'h2'
-      - 'http/1.1'
-    client-fingerprint: 'chrome'
-
-  - name: 'JP 🇯🇵 | @Raydikalx | 66D149'
-    type: trojan
-    server: '13.192.168.51'
-    port: 443
-    password: 'PQ05174892'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'DE 🇩🇪 | @Raydikalx | F1727D'
-    type: trojan
-    server: '172.238.120.124'
-    port: 443
-    password: 'r-_YbwF.j0TtHVewoFIppramjAnmSfqYzJ'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'DE 🇩🇪 | @Raydikalx | 3FA33A'
-    type: trojan
-    server: '172.236.220.10'
-    port: 443
-    password: 's_WEN9lMmufG qDIsn-4C7JOVAnDdbS3Ui'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    client-fingerprint: 'chrome'
-
-  - name: 'FI 🇫🇮 | @Raydikalx | 622426'
-    type: trojan
-    server: 'fi.zhabulik.ru'
-    port: 443
-    password: 'WFer-5gN21nfHbVB2N8s71Z74EPUfzVj'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    alpn:
-      - 'h2'
-      - 'http/1.1'
-    client-fingerprint: 'chrome'
-
-  - name: 'SG 🇸🇬 | @Raydikalx | 739FC7'
-    type: trojan
-    server: '43.156.36.253'
-    port: 443
-    password: 'WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'SG 🇸🇬 | @Raydikalx | 14A7AF'
-    type: trojan
-    server: '173.234.15.84'
-    port: 48994
-    password: 'Z5lvhmLqSc'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    sni: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'SG 🇸🇬 | @Raydikalx | A9EB45'
-    type: trojan
-    server: 'matrix.phonicsindia.mobi'
-    port: 48994
-    password: 'Z5lvhmLqSc'
+    password: '7791bb300c8e7840b29e95b062148425'
     udp: true
     tls: true
     skip-cert-verify: true
@@ -877,89 +445,49 @@ proxy-groups:
     interval: 60
     tolerance: 50
     proxies:
-      - 'SG 🇸🇬 | @Raydikalx | D156D8'
-      - 'US 🇺🇸 | @Raydikalx | 223C95'
-      - 'US 🇺🇸 | @Raydikalx | E55E18'
-      - 'US 🇺🇸 | @Raydikalx | BD39DD'
-      - 'US 🇺🇸 | @Raydikalx | 0D4A22'
-      - 'US 🇺🇸 | @Raydikalx | 9E1F5F'
-      - 'US 🇺🇸 | @Raydikalx | 62617D'
-      - 'US 🇺🇸 | @Raydikalx | 6E20D3'
-      - 'US 🇺🇸 | @Raydikalx | E8963D'
-      - 'US 🇺🇸 | @Raydikalx | 3DB93D'
-      - 'DE 🇩🇪 | @Raydikalx | 2288F7'
-      - 'CH 🇨🇭 | @Raydikalx | 8433E8'
-      - 'US 🇺🇸 | @Raydikalx | FB18EA'
-      - 'CA 🇨🇦 | @Raydikalx | A9E2DE'
-      - 'CA 🇨🇦 | @Raydikalx | BD1919'
-      - 'CA 🇨🇦 | @Raydikalx | CBBAAB'
-      - 'CA 🇨🇦 | @Raydikalx | 735E00'
-      - 'CA 🇨🇦 | @Raydikalx | B73860'
-      - 'CA 🇨🇦 | @Raydikalx | 11B948'
-      - 'CA 🇨🇦 | @Raydikalx | FB5613'
-      - 'US 🇺🇸 | @Raydikalx | 5BA270'
-      - 'US 🇺🇸 | @Raydikalx | 672864'
-      - 'US 🇺🇸 | @Raydikalx | 47927B'
-      - 'US 🇺🇸 | @Raydikalx | 16ACF4'
-      - 'US 🇺🇸 | @Raydikalx | 8AA8A5'
-      - 'US 🇺🇸 | @Raydikalx | BDAD90'
-      - 'US 🇺🇸 | @Raydikalx | EAAF0E'
-      - 'US 🇺🇸 | @Raydikalx | DC936D'
-      - 'US 🇺🇸 | @Raydikalx | A75581'
-      - 'US 🇺🇸 | @Raydikalx | F3140E'
-      - 'CL 🇨🇱 | @Raydikalx | 1C085E'
-      - 'US 🇺🇸 | @Raydikalx | 4E295C'
-      - 'US 🇺🇸 | @Raydikalx | 19F681'
-      - 'US 🇺🇸 | @Raydikalx | 73E29E'
-      - 'US 🇺🇸 | @Raydikalx | E9654D'
-      - 'US 🇺🇸 | @Raydikalx | 785433'
-      - 'ES 🇪🇸 | @Raydikalx | F12CA1'
-      - 'ES 🇪🇸 | @Raydikalx | F48624'
-      - 'US 🇺🇸 | @Raydikalx | 651D8C'
-      - 'US 🇺🇸 | @Raydikalx | 77C617'
-      - 'US 🇺🇸 | @Raydikalx | AD8601'
-      - 'US 🇺🇸 | @Raydikalx | 120146'
-      - 'US 🇺🇸 | @Raydikalx | 412587'
-      - 'NL 🇳🇱 | @Raydikalx | AE2C85'
-      - 'NL 🇳🇱 | @Raydikalx | B8902A'
-      - 'NL 🇳🇱 | @Raydikalx | 4C40A9'
-      - 'NL 🇳🇱 | @Raydikalx | 3D936F'
-      - 'NL 🇳🇱 | @Raydikalx | A34B18'
-      - 'DE 🇩🇪 | @Raydikalx | BCE55C'
-      - 'US 🇺🇸 | @Raydikalx | 280D3F'
-      - 'MY 🇲🇾 | @Raydikalx | 7E8D78'
-      - 'US 🇺🇸 | @Raydikalx | 6FFFAA'
-      - 'TH 🇹🇭 | @Raydikalx | 324DD7'
-      - 'HK 🇭🇰 | @Raydikalx | B18C64'
-      - 'HK 🇭🇰 | @Raydikalx | D3E5A8'
-      - 'TR 🇹🇷 | @Raydikalx | CE2761'
-      - 'DE 🇩🇪 | @Raydikalx | 7E64E9'
-      - 'DE 🇩🇪 | @Raydikalx | 4B47A5'
-      - 'DE 🇩🇪 | @Raydikalx | 938B7F'
-      - 'US 🇺🇸 | @Raydikalx | BE23E5'
-      - 'DE 🇩🇪 | @Raydikalx | 354AF4'
-      - 'JP 🇯🇵 | @Raydikalx | E66FC3'
-      - 'JP 🇯🇵 | @Raydikalx | FF28B1'
-      - 'JP 🇯🇵 | @Raydikalx | 3531A6'
-      - 'US 🇺🇸 | @Raydikalx | 391105'
-      - 'US 🇺🇸 | @Raydikalx | 49B65F'
-      - 'DE 🇩🇪 | @Raydikalx | 179189'
-      - 'MO 🇲🇴 | @Raydikalx | FED416'
-      - 'HK 🇭🇰 | @Raydikalx | 6B895D'
-      - 'SE 🇸🇪 | @Raydikalx | 7F07F4'
-      - 'JP 🇯🇵 | @Raydikalx | FB4F2F'
-      - 'DE 🇩🇪 | @Raydikalx | FC4C22'
-      - 'FI 🇫🇮 | @Raydikalx | 0CD100'
-      - 'MO 🇲🇴 | @Raydikalx | 23AB92'
-      - 'Global 🌐 | @Raydikalx | 83DA8F'
-      - 'DE 🇩🇪 | @Raydikalx | 8783EE'
-      - 'JP 🇯🇵 | @Raydikalx | 66D149'
-      - 'DE 🇩🇪 | @Raydikalx | F1727D'
-      - 'DE 🇩🇪 | @Raydikalx | 3FA33A'
-      - 'FI 🇫🇮 | @Raydikalx | 622426'
-      - 'SG 🇸🇬 | @Raydikalx | 739FC7'
-      - 'SG 🇸🇬 | @Raydikalx | 14A7AF'
-      - 'SG 🇸🇬 | @Raydikalx | A9EB45'
+      - '🇿🇦 South Africa · QZPJ'
+      - '🇦🇪 United Arab Emirates · VXXG'
+      - '🇹🇷 Turkey · 4F26'
+      - '🇳🇴 Norway · 4HZV'
+      - '🇳🇬 Nigeria · QX6H'
+      - '🇪🇸 Spain · QQ2X'
+      - '🇳🇱 Netherlands · 28VM'
+      - '🇧🇪 Belgium · 0YPG'
+      - '🇦🇺 Australia · 92BW'
+      - '🇦🇺 Australia · CFNW'
+      - '🇸🇬 Singapore · 0ZXT'
+      - '🇫🇷 France · 412R'
+      - '🇬🇧 United Kingdom · MKBS'
+      - '🇬🇧 United Kingdom · P5SJ'
+      - '🇦🇺 Australia · KCQ3'
+      - '🇩🇪 Germany · 2KJ0'
+      - '🇸🇪 Sweden · PCW7'
+      - '🇭🇰 Hong Kong SAR China · 3TSA'
+      - '🇬🇧 United Kingdom · WFF5'
+      - '🇫🇮 Finland · VD62'
+      - '🇸🇬 Singapore · 2G91'
+      - '🇯🇵 Japan · 8JVE'
+      - '🇮🇹 Italy · W16C'
+      - '🇦🇺 Australia · F22J'
+      - '🇲🇾 Malaysia · 4B78'
+      - '🇬🇧 United Kingdom · NFFP'
+      - '🇮🇳 India · REFC'
+      - '🇦🇺 Australia · GNP1'
+      - '🇦🇺 Australia · E2EF'
+      - '🇦🇺 Australia · DJJG'
+      - '🇵🇱 Poland · VTGN'
+      - '🇺🇸 United States · XW9Y'
+      - '🇯🇵 Japan · RRTN'
+      - '🇺🇸 United States · N1GD'
+      - '🇸🇬 Singapore · PYTZ9'
+      - '🇺🇦 Ukraine · 6BA8'
+      - '🇭🇰 Hong Kong SAR China · 0AT3'
+      - '🇬🇧 United Kingdom · 3H1E'
+      - '🇯🇵 Japan · CDD3'
+      - '🇸🇬 Singapore · N229'
+      - '🇹🇼 Taiwan · FQ0W'
+      - '🇬🇧 United Kingdom · SV0X'
+      - '🇺🇸 United States · 870H'
 
 rules:
   - MATCH,Auto-Select
