@@ -1,740 +1,8 @@
 proxies:
-  - name: 'FI 🇫🇮 | @Raydikalx | B53E28'
-    type: vmess
-    server: '107.149.35.6'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 6095C8'
-    type: vmess
-    server: '139.64.165.125'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 66792E'
-    type: vmess
-    server: '140.150.199.18'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | C1E30C'
-    type: vmess
-    server: '149.22.94.216'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | A322E3'
-    type: vmess
-    server: '149.88.108.123'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'ES 🇪🇸 | @Raydikalx | 5D4646'
-    type: vmess
-    server: '151.247.78.24'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'SE 🇸🇪 | @Raydikalx | D678BF'
-    type: vmess
-    server: '151.247.88.35'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'IS 🇮🇸 | @Raydikalx | F3022F'
-    type: vmess
-    server: '158.173.199.8'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 28D9F3'
-    type: vmess
-    server: '162.211.120.108'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'FR 🇫🇷 | @Raydikalx | 9E179D'
-    type: vmess
-    server: '167.17.64.87'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'IL 🇮🇱 | @Raydikalx | ECDD02'
-    type: vmess
-    server: '169.150.248.97'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | BB4918'
-    type: vmess
-    server: '173.232.186.24'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 715D87'
-    type: vmess
-    server: '178.208.178.8'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'CA 🇨🇦 | @Raydikalx | A0A187'
-    type: vmess
-    server: '178.93.212.141'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'CA 🇨🇦 | @Raydikalx | 9BE8CD'
-    type: vmess
-    server: '178.93.212.60'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | F9C7C9'
-    type: vmess
-    server: '185.116.172.15'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 889FA1'
-    type: vmess
-    server: '185.215.132.6'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'PT 🇵🇹 | @Raydikalx | F55E0B'
-    type: vmess
-    server: '185.222.203.8'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 8DF7D5'
-    type: vmess
-    server: '185.230.230.15'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 77C054'
-    type: vmess
-    server: '185.230.230.8'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'GB 🇬🇧 | @Raydikalx | 89D151'
-    type: vmess
-    server: '188.191.111.18'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'GB 🇬🇧 | @Raydikalx | DC32FE'
-    type: vmess
-    server: '188.191.111.26'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'GB 🇬🇧 | @Raydikalx | 810F5D'
-    type: vmess
-    server: '188.191.111.28'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'GB 🇬🇧 | @Raydikalx | 825072'
-    type: vmess
-    server: '188.191.111.38'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'GB 🇬🇧 | @Raydikalx | EB4ACB'
-    type: vmess
-    server: '188.191.111.48'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'GB 🇬🇧 | @Raydikalx | 4B5891'
-    type: vmess
-    server: '188.191.111.56'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'SE 🇸🇪 | @Raydikalx | 7D98DF'
-    type: vmess
-    server: '194.45.47.6'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'TM 🇹🇲 | @Raydikalx | 25F266'
-    type: vmess
-    server: '212.60.154.8'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | CDE7C9'
-    type: vmess
-    server: '216.152.155.212'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 80A9F6'
-    type: vmess
-    server: '23.82.138.28'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 1D2AF2'
-    type: vmess
-    server: '31.56.102.15'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 40B1F7'
-    type: vmess
-    server: '31.56.102.6'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'DK 🇩🇰 | @Raydikalx | F61C1C'
-    type: vmess
-    server: '31.77.118.6'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | AA72E2'
-    type: vmess
-    server: '38.107.226.154'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 27D454'
-    type: vmess
-    server: '38.110.1.151'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 5BF10D'
-    type: vmess
-    server: '38.64.138.149'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | E4D80F'
-    type: vmess
-    server: '38.86.135.125'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | BE0B0D'
-    type: vmess
-    server: '38.86.135.159'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 832309'
-    type: vmess
-    server: '38.91.106.13'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 7B6C2A'
-    type: vmess
-    server: '38.91.106.143'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
   - name: 'US 🇺🇸 | @Raydikalx | 74D3D3'
     type: vmess
     server: '38.91.106.182'
     port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 305E05'
-    type: vmess
-    server: '38.99.82.25'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 57B751'
-    type: vmess
-    server: '40.27.216.78'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | D1F182'
-    type: vmess
-    server: '45.129.133.8'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'SE 🇸🇪 | @Raydikalx | 938632'
-    type: vmess
-    server: '45.159.13.6'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | F9CB55'
-    type: vmess
-    server: '45.86.51.17'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 1B6F49'
-    type: vmess
-    server: '62.169.132.208'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'SE 🇸🇪 | @Raydikalx | F07B22'
-    type: vmess
-    server: '62.93.166.169'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 1B5D27'
-    type: vmess
-    server: '67.220.95.205'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | B4309E'
-    type: vmess
-    server: '67.220.95.24'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 8F5B74'
-    type: vmess
-    server: '68.233.32.20'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | 83EFA9'
-    type: vmess
-    server: '69.33.238.33'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'GB 🇬🇧 | @Raydikalx | 3CD197'
-    type: vmess
-    server: '82.110.60.89'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'BE 🇧🇪 | @Raydikalx | 0A77A9'
-    type: vmess
-    server: '82.152.192.209'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'NO 🇳🇴 | @Raydikalx | CB494E'
-    type: vmess
-    server: '84.75.165.24'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'HU 🇭🇺 | @Raydikalx | 840A90'
-    type: vmess
-    server: '87.229.35.8'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | DA0759'
-    type: vmess
-    server: '87.249.134.163'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'LV 🇱🇻 | @Raydikalx | 64553A'
-    type: vmess
-    server: '87.82.206.6'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'EG 🇪🇬 | @Raydikalx | 481DF2'
-    type: vmess
-    server: '87.83.235.15'
-    port: 11371
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'FR 🇫🇷 | @Raydikalx | CD95B0'
-    type: vmess
-    server: '87.85.245.8'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'US 🇺🇸 | @Raydikalx | B2A90D'
-    type: vmess
-    server: '92.113.194.8'
-    port: 1270
-    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
-    alterId: 0
-    cipher: 'auto'
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'TJ 🇹🇯 | @Raydikalx | CBA114'
-    type: vmess
-    server: 'leviko-tj4084.shopingggg.ir'
-    port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -839,10 +107,22 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'FI 🇫🇮 | @Raydikalx | F9BF10'
+  - name: 'FI 🇫🇮 | @Raydikalx | 0230CA'
     type: vmess
     server: '107.149.35.17'
     port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'FI 🇫🇮 | @Raydikalx | 9D8DEE'
+    type: vmess
+    server: '107.149.35.6'
+    port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -1007,9 +287,45 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 833B95'
+    type: vmess
+    server: '139.64.164.118'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | 095E7F'
     type: vmess
     server: '139.64.164.3'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | A501A2'
+    type: vmess
+    server: '139.64.165.116'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 84CFA9'
+    type: vmess
+    server: '139.64.165.125'
     port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -1046,6 +362,18 @@ proxies:
   - name: 'US 🇺🇸 | @Raydikalx | B3EEDC'
     type: vmess
     server: '139.64.165.6'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | A8BAE3'
+    type: vmess
+    server: '140.150.199.18'
     port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -1367,6 +695,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 12A756'
+    type: vmess
+    server: '149.22.94.216'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'IE 🇮🇪 | @Raydikalx | 6802F0'
     type: vmess
     server: '149.34.243.244'
@@ -1487,6 +827,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 152E86'
+    type: vmess
+    server: '149.88.108.123'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'DK 🇩🇰 | @Raydikalx | 1DAE65'
     type: vmess
     server: '149.88.109.2'
@@ -1583,6 +935,42 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'MX 🇲🇽 | @Raydikalx | BA4532'
+    type: vmess
+    server: '151.242.20.17'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'MX 🇲🇽 | @Raydikalx | 55B0E8'
+    type: vmess
+    server: '151.242.20.24'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'MX 🇲🇽 | @Raydikalx | 85261C'
+    type: vmess
+    server: '151.242.20.33'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'MX 🇲🇽 | @Raydikalx | 8CD233'
     type: vmess
     server: '151.242.20.35'
@@ -1598,6 +986,30 @@ proxies:
   - name: 'MX 🇲🇽 | @Raydikalx | A98CB9'
     type: vmess
     server: '151.242.20.6'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'MX 🇲🇽 | @Raydikalx | 77F80C'
+    type: vmess
+    server: '151.242.20.8'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'DE 🇩🇪 | @Raydikalx | DB3A00'
+    type: vmess
+    server: '151.242.31.105'
     port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -1643,10 +1055,34 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'DE 🇩🇪 | @Raydikalx | 770F74'
+  - name: 'DE 🇩🇪 | @Raydikalx | 048A23'
+    type: vmess
+    server: '151.242.31.134'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'DE 🇩🇪 | @Raydikalx | 95CDAC'
     type: vmess
     server: '151.242.31.141'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'DE 🇩🇪 | @Raydikalx | 51D0ED'
+    type: vmess
+    server: '151.242.31.143'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -1667,7 +1103,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'DE 🇩🇪 | @Raydikalx | 9C620E'
+  - name: 'DE 🇩🇪 | @Raydikalx | DC9BF6'
     type: vmess
     server: '151.242.31.159'
     port: 11371
@@ -1703,7 +1139,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'DE 🇩🇪 | @Raydikalx | 2AD565'
+  - name: 'DE 🇩🇪 | @Raydikalx | 12C8E6'
     type: vmess
     server: '151.242.31.179'
     port: 1270
@@ -1715,7 +1151,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'DE 🇩🇪 | @Raydikalx | 48266A'
+  - name: 'DE 🇩🇪 | @Raydikalx | AA8534'
     type: vmess
     server: '151.242.31.17'
     port: 1270
@@ -1799,7 +1235,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'DE 🇩🇪 | @Raydikalx | 6CA817'
+  - name: 'DE 🇩🇪 | @Raydikalx | 961D2D'
     type: vmess
     server: '151.242.31.53'
     port: 1270
@@ -1871,7 +1307,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'DE 🇩🇪 | @Raydikalx | B28D80'
+  - name: 'DE 🇩🇪 | @Raydikalx | 9472D6'
     type: vmess
     server: '151.242.31.87'
     port: 11371
@@ -1883,7 +1319,19 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'DE 🇩🇪 | @Raydikalx | 81B985'
+  - name: 'DE 🇩🇪 | @Raydikalx | FB1FB4'
+    type: vmess
+    server: '151.242.31.89'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'DE 🇩🇪 | @Raydikalx | 60C9EF'
     type: vmess
     server: '151.242.31.96'
     port: 11371
@@ -1895,7 +1343,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'DE 🇩🇪 | @Raydikalx | CEBAF4'
+  - name: 'DE 🇩🇪 | @Raydikalx | 2EDD63'
     type: vmess
     server: '151.242.31.98'
     port: 1270
@@ -1931,7 +1379,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'IE 🇮🇪 | @Raydikalx | 931A6A'
+  - name: 'IE 🇮🇪 | @Raydikalx | B08EAD'
     type: vmess
     server: '151.245.149.17'
     port: 1270
@@ -1959,6 +1407,18 @@ proxies:
     type: vmess
     server: '151.245.168.3'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'SG 🇸🇬 | @Raydikalx | F3E126'
+    type: vmess
+    server: '151.247.107.26'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -2051,6 +1511,30 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'ES 🇪🇸 | @Raydikalx | 525BB8'
+    type: vmess
+    server: '151.247.78.24'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'ES 🇪🇸 | @Raydikalx | D4B5C9'
+    type: vmess
+    server: '151.247.78.42'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'ES 🇪🇸 | @Raydikalx | 7393F2'
     type: vmess
     server: '151.247.78.51'
@@ -2087,7 +1571,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'ES 🇪🇸 | @Raydikalx | 12DDB9'
+  - name: 'ES 🇪🇸 | @Raydikalx | EA290A'
     type: vmess
     server: '151.247.78.6'
     port: 11371
@@ -2135,6 +1619,30 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'SE 🇸🇪 | @Raydikalx | 1F0541'
+    type: vmess
+    server: '151.247.88.15'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'SE 🇸🇪 | @Raydikalx | 3451FA'
+    type: vmess
+    server: '151.247.88.17'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'SE 🇸🇪 | @Raydikalx | 20ED03'
     type: vmess
     server: '151.247.88.24'
@@ -2147,7 +1655,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'SE 🇸🇪 | @Raydikalx | 343660'
+  - name: 'SE 🇸🇪 | @Raydikalx | 4A6024'
     type: vmess
     server: '151.247.88.26'
     port: 1270
@@ -2163,6 +1671,18 @@ proxies:
     type: vmess
     server: '151.247.88.33'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'SE 🇸🇪 | @Raydikalx | 883EF5'
+    type: vmess
+    server: '151.247.88.35'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -2259,6 +1779,18 @@ proxies:
     type: vmess
     server: '151.247.88.6'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'SE 🇸🇪 | @Raydikalx | 65CE72'
+    type: vmess
+    server: '151.247.88.71'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -2387,7 +1919,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'IN 🇮🇳 | @Raydikalx | 5685A2'
+  - name: 'IN 🇮🇳 | @Raydikalx | 7B883F'
     type: vmess
     server: '155.117.141.15'
     port: 11371
@@ -2579,6 +2111,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'SG 🇸🇬 | @Raydikalx | 3A2ABF'
+    type: vmess
+    server: '158.173.142.8'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'AU 🇦🇺 | @Raydikalx | 1559DD'
     type: vmess
     server: '158.173.18.208'
@@ -2651,10 +2195,34 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'EE 🇪🇪 | @Raydikalx | 0617FC'
+    type: vmess
+    server: '158.173.197.17'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'EE 🇪🇪 | @Raydikalx | 4C612A'
     type: vmess
     server: '158.173.197.6'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'EE 🇪🇪 | @Raydikalx | 733C1C'
+    type: vmess
+    server: '158.173.197.8'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -2747,6 +2315,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'IS 🇮🇸 | @Raydikalx | 2E7B41'
+    type: vmess
+    server: '158.173.199.8'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'MM 🇲🇲 | @Raydikalx | F8248C'
     type: vmess
     server: '158.173.246.98'
@@ -2795,7 +2375,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 3BC2A1'
+  - name: 'US 🇺🇸 | @Raydikalx | DE209B'
     type: vmess
     server: '158.173.6.208'
     port: 1270
@@ -2906,6 +2486,18 @@ proxies:
   - name: 'FR 🇫🇷 | @Raydikalx | 4E2F45'
     type: vmess
     server: '162.19.82.57'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 723364'
+    type: vmess
+    server: '162.211.120.108'
     port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -3131,6 +2723,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'KH 🇰🇭 | @Raydikalx | 44FD4A'
+    type: vmess
+    server: '164.37.216.17'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'FR 🇫🇷 | @Raydikalx | 62B085'
     type: vmess
     server: '167.17.64.193'
@@ -3170,6 +2774,18 @@ proxies:
   - name: 'FR 🇫🇷 | @Raydikalx | 035FC4'
     type: vmess
     server: '167.17.64.54'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | DC21A0'
+    type: vmess
+    server: '167.17.69.15'
     port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -3395,6 +3011,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'IL 🇮🇱 | @Raydikalx | 2085B7'
+    type: vmess
+    server: '169.150.248.97'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | 4FA475'
     type: vmess
     server: '169.197.140.189'
@@ -3599,7 +3227,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'RO 🇷🇴 | @Raydikalx | 27BAA5'
+  - name: 'RO 🇷🇴 | @Raydikalx | CC7F5B'
     type: vmess
     server: '172.111.130.15'
     port: 11371
@@ -3767,6 +3395,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | EFF933'
+    type: vmess
+    server: '172.111.38.11'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | 6E2733'
     type: vmess
     server: '172.111.38.151'
@@ -3839,6 +3479,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | E13EE5'
+    type: vmess
+    server: '172.252.128.35'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | 36B4A2'
     type: vmess
     server: '172.252.128.42'
@@ -3875,7 +3527,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 98C7C0'
+  - name: 'US 🇺🇸 | @Raydikalx | FD8192'
     type: vmess
     server: '172.252.128.8'
     port: 1270
@@ -4115,6 +3767,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | C55B2C'
+    type: vmess
+    server: '173.232.182.170'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | 80DE3D'
     type: vmess
     server: '173.232.182.177'
@@ -4151,7 +3815,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | E46FCF'
+  - name: 'US 🇺🇸 | @Raydikalx | F1C91B'
     type: vmess
     server: '173.232.182.24'
     port: 11371
@@ -4211,7 +3875,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 052353'
+  - name: 'US 🇺🇸 | @Raydikalx | 98AF7D'
     type: vmess
     server: '173.232.182.44'
     port: 1270
@@ -4235,7 +3899,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | B4516B'
+  - name: 'US 🇺🇸 | @Raydikalx | 5F853B'
     type: vmess
     server: '173.232.182.53'
     port: 1270
@@ -4295,6 +3959,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | A4E93F'
+    type: vmess
+    server: '173.232.182.71'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | B9F703'
     type: vmess
     server: '173.232.182.78'
@@ -4331,6 +4007,30 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 08B2F8'
+    type: vmess
+    server: '173.232.182.89'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | EC49ED'
+    type: vmess
+    server: '173.232.182.8'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | 2FA992'
     type: vmess
     server: '173.232.182.96'
@@ -4347,6 +4047,30 @@ proxies:
     type: vmess
     server: '173.232.182.98'
     port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 059B19'
+    type: vmess
+    server: '173.232.186.24'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 0FEB8A'
+    type: vmess
+    server: '173.232.186.33'
+    port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -4383,6 +4107,18 @@ proxies:
     type: vmess
     server: '173.232.201.44'
     port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | C30A19'
+    type: vmess
+    server: '173.232.201.60'
+    port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -4475,7 +4211,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | CDA963'
+  - name: 'US 🇺🇸 | @Raydikalx | FA9EB3'
     type: vmess
     server: '176.116.33.15'
     port: 11371
@@ -4491,6 +4227,30 @@ proxies:
     type: vmess
     server: '176.116.34.15'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | D0766E'
+    type: vmess
+    server: '176.116.34.6'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | CA126B'
+    type: vmess
+    server: '176.116.35.17'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -4667,6 +4427,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'GB 🇬🇧 | @Raydikalx | DE8F63'
+    type: vmess
+    server: '176.126.194.35'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'GB 🇬🇧 | @Raydikalx | 5768E3'
     type: vmess
     server: '176.126.194.42'
@@ -4703,11 +4475,23 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'GB 🇬🇧 | @Raydikalx | 67D256'
+  - name: 'GB 🇬🇧 | @Raydikalx | 4A4BD1'
     type: vmess
     server: '176.126.194.8'
     port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'TR 🇹🇷 | @Raydikalx | D405D2'
+    type: vmess
+    server: '176.53.17.118'
+    port: 443
+    uuid: '673a94f7-504e-43cc-8e4e-6c38086e696e'
     alterId: 0
     cipher: 'auto'
     udp: true
@@ -4731,6 +4515,18 @@ proxies:
     type: vmess
     server: '178.208.178.6'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | E58F39'
+    type: vmess
+    server: '178.208.178.8'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -5135,7 +4931,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'CH 🇨🇭 | @Raydikalx | 152D90'
+  - name: 'CH 🇨🇭 | @Raydikalx | 803C0E'
     type: vmess
     server: '178.83.209.132'
     port: 11371
@@ -5147,7 +4943,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'CH 🇨🇭 | @Raydikalx | 803F2A'
+  - name: 'CH 🇨🇭 | @Raydikalx | 4E046D'
     type: vmess
     server: '178.83.209.141'
     port: 11371
@@ -5327,9 +5123,45 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'FR 🇫🇷 | @Raydikalx | 9B23CF'
+    type: vmess
+    server: '178.92.58.26'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'FR 🇫🇷 | @Raydikalx | B0B0F6'
+    type: vmess
+    server: '178.92.58.33'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'FR 🇫🇷 | @Raydikalx | 6C9042'
     type: vmess
     server: '178.92.58.44'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'FR 🇫🇷 | @Raydikalx | 169489'
+    type: vmess
+    server: '178.92.58.8'
     port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -5387,7 +5219,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'CA 🇨🇦 | @Raydikalx | 89EF75'
+  - name: 'CA 🇨🇦 | @Raydikalx | 02D161'
     type: vmess
     server: '178.93.212.123'
     port: 11371
@@ -5427,6 +5259,18 @@ proxies:
     type: vmess
     server: '178.93.212.134'
     port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'CA 🇨🇦 | @Raydikalx | EAA472'
+    type: vmess
+    server: '178.93.212.141'
+    port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -5543,7 +5387,19 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'CA 🇨🇦 | @Raydikalx | BFCAEB'
+  - name: 'CA 🇨🇦 | @Raydikalx | 5C4F59'
+    type: vmess
+    server: '178.93.212.179'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'CA 🇨🇦 | @Raydikalx | 1EE43B'
     type: vmess
     server: '178.93.212.186'
     port: 11371
@@ -5603,10 +5459,34 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'CA 🇨🇦 | @Raydikalx | 042562'
+    type: vmess
+    server: '178.93.212.206'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'CA 🇨🇦 | @Raydikalx | E79778'
     type: vmess
     server: '178.93.212.213'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'CA 🇨🇦 | @Raydikalx | 125076'
+    type: vmess
+    server: '178.93.212.215'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -5651,7 +5531,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'CA 🇨🇦 | @Raydikalx | 504A22'
+  - name: 'CA 🇨🇦 | @Raydikalx | 3145C6'
     type: vmess
     server: '178.93.212.233'
     port: 1270
@@ -5735,6 +5615,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'CA 🇨🇦 | @Raydikalx | 2C3657'
+    type: vmess
+    server: '178.93.212.60'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'CA 🇨🇦 | @Raydikalx | 400B03'
     type: vmess
     server: '178.93.212.62'
@@ -5783,7 +5675,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'CA 🇨🇦 | @Raydikalx | ED6F80'
+  - name: 'CA 🇨🇦 | @Raydikalx | EAEBF4'
     type: vmess
     server: '178.93.212.78'
     port: 11371
@@ -5831,7 +5723,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'CA 🇨🇦 | @Raydikalx | 7B0531'
+  - name: 'CA 🇨🇦 | @Raydikalx | EC5145'
     type: vmess
     server: '178.93.212.8'
     port: 1270
@@ -5843,7 +5735,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'CA 🇨🇦 | @Raydikalx | 2C1115'
+  - name: 'CA 🇨🇦 | @Raydikalx | 4179ED'
     type: vmess
     server: '178.93.212.96'
     port: 11371
@@ -5867,9 +5759,21 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'FR 🇫🇷 | @Raydikalx | 5EEA17'
+  - name: 'FR 🇫🇷 | @Raydikalx | A6ECC7'
     type: vmess
     server: '178.93.91.17'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'FR 🇫🇷 | @Raydikalx | 408856'
+    type: vmess
+    server: '178.93.91.8'
     port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -5883,6 +5787,18 @@ proxies:
     type: vmess
     server: '178.94.213.8'
     port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'UA 🇺🇦 | @Raydikalx | 8F9688'
+    type: vmess
+    server: '178.94.237.6'
+    port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -5939,6 +5855,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | B2FA6D'
+    type: vmess
+    server: '185.116.172.15'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | 6CA566'
     type: vmess
     server: '185.116.172.17'
@@ -5963,7 +5891,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'GB 🇬🇧 | @Raydikalx | C4AC2A'
+  - name: 'GB 🇬🇧 | @Raydikalx | 597D19'
     type: vmess
     server: '185.122.130.15'
     port: 11371
@@ -5975,10 +5903,58 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'GB 🇬🇧 | @Raydikalx | D40A79'
+  - name: 'GB 🇬🇧 | @Raydikalx | 536DCC'
+    type: vmess
+    server: '185.122.130.17'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'GB 🇬🇧 | @Raydikalx | CA9528'
     type: vmess
     server: '185.122.130.24'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'GB 🇬🇧 | @Raydikalx | D208A7'
+    type: vmess
+    server: '185.122.130.6'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'GB 🇬🇧 | @Raydikalx | FDB072'
+    type: vmess
+    server: '185.122.130.8'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 7B24AD'
+    type: vmess
+    server: '185.155.103.208'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -6003,6 +5979,30 @@ proxies:
     type: vmess
     server: '185.155.103.8'
     port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'IT 🇮🇹 | @Raydikalx | BB37A6'
+    type: vmess
+    server: '185.164.175.114'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'IT 🇮🇹 | @Raydikalx | 711323'
+    type: vmess
+    server: '185.164.175.133'
+    port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -6107,7 +6107,19 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'IT 🇮🇹 | @Raydikalx | 433681'
+  - name: 'IT 🇮🇹 | @Raydikalx | 98D668'
+    type: vmess
+    server: '185.164.175.69'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'IT 🇮🇹 | @Raydikalx | F7ADA2'
     type: vmess
     server: '185.164.175.6'
     port: 11371
@@ -6299,6 +6311,30 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 832B51'
+    type: vmess
+    server: '185.215.132.6'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 6DFCFB'
+    type: vmess
+    server: '185.215.132.8'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | 627F6C'
     type: vmess
     server: '185.215.133.15'
@@ -6311,10 +6347,82 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | A55F0C'
+    type: vmess
+    server: '185.215.133.8'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'PT 🇵🇹 | @Raydikalx | EA0868'
+    type: vmess
+    server: '185.222.203.17'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'PT 🇵🇹 | @Raydikalx | F2D79D'
     type: vmess
     server: '185.222.203.6'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'PT 🇵🇹 | @Raydikalx | 6C6751'
+    type: vmess
+    server: '185.222.203.8'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | F4EE7D'
+    type: vmess
+    server: '185.230.230.15'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 1F40BD'
+    type: vmess
+    server: '185.230.230.6'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 30D206'
+    type: vmess
+    server: '185.230.230.8'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -6551,6 +6659,42 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'GB 🇬🇧 | @Raydikalx | 497DF8'
+    type: vmess
+    server: '188.191.111.18'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'GB 🇬🇧 | @Raydikalx | 2B0832'
+    type: vmess
+    server: '188.191.111.26'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'GB 🇬🇧 | @Raydikalx | C85FBF'
+    type: vmess
+    server: '188.191.111.28'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'GB 🇬🇧 | @Raydikalx | E2E786'
     type: vmess
     server: '188.191.111.36'
@@ -6563,10 +6707,58 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'GB 🇬🇧 | @Raydikalx | 08BCB8'
+    type: vmess
+    server: '188.191.111.38'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'GB 🇬🇧 | @Raydikalx | D9BB2A'
     type: vmess
     server: '188.191.111.46'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'GB 🇬🇧 | @Raydikalx | 0AC00B'
+    type: vmess
+    server: '188.191.111.48'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'GB 🇬🇧 | @Raydikalx | C7AFC4'
+    type: vmess
+    server: '188.191.111.56'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'GB 🇬🇧 | @Raydikalx | 63AE95'
+    type: vmess
+    server: '188.191.111.58'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -6611,6 +6803,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | CE060E'
+    type: vmess
+    server: '188.208.51.17'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | C887C1'
     type: vmess
     server: '188.208.51.6'
@@ -6626,6 +6830,42 @@ proxies:
   - name: 'US 🇺🇸 | @Raydikalx | CB34B7'
     type: vmess
     server: '188.208.51.8'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 33A15A'
+    type: vmess
+    server: '188.221.171.15'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | E3BD63'
+    type: vmess
+    server: '188.221.171.17'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | F9CD80'
+    type: vmess
+    server: '188.221.171.8'
     port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -6699,6 +6939,18 @@ proxies:
     type: vmess
     server: '193.151.160.15'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 81157B'
+    type: vmess
+    server: '193.151.160.17'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -6796,6 +7048,30 @@ proxies:
     server: '193.24.120.240'
     port: 4412
     uuid: '1e1c521d-0c54-44dc-adf3-251f880dad7a'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'SE 🇸🇪 | @Raydikalx | 0571A9'
+    type: vmess
+    server: '194.45.47.6'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'SE 🇸🇪 | @Raydikalx | 72CF3F'
+    type: vmess
+    server: '194.45.47.8'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
     udp: true
@@ -6923,9 +7199,45 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'IT 🇮🇹 | @Raydikalx | 58DADB'
+    type: vmess
+    server: '202.50.253.51'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'IT 🇮🇹 | @Raydikalx | EEDC91'
+    type: vmess
+    server: '202.50.253.69'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'IT 🇮🇹 | @Raydikalx | 855363'
     type: vmess
     server: '202.50.253.6'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'IT 🇮🇹 | @Raydikalx | 7E215E'
+    type: vmess
+    server: '202.50.253.96'
     port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -7091,6 +7403,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'TM 🇹🇲 | @Raydikalx | 7E5454'
+    type: vmess
+    server: '212.60.154.8'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'TR 🇹🇷 | @Raydikalx | 58C2D1'
     type: vmess
     server: '213.156.152.186'
@@ -7163,6 +7487,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 2229AF'
+    type: vmess
+    server: '216.106.183.123'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | 9A4654'
     type: vmess
     server: '216.106.183.18'
@@ -7190,6 +7526,18 @@ proxies:
   - name: 'US 🇺🇸 | @Raydikalx | C45143'
     type: vmess
     server: '216.122.186.26'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 353E15'
+    type: vmess
+    server: '216.122.186.35'
     port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -7307,6 +7655,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 0EBFE7'
+    type: vmess
+    server: '216.152.155.212'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'PH 🇵🇭 | @Raydikalx | A98E44'
     type: vmess
     server: '217.119.143.10'
@@ -7343,6 +7703,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | F51CE4'
+    type: vmess
+    server: '217.216.243.6'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | 5D4D1C'
     type: vmess
     server: '217.216.243.8'
@@ -7359,6 +7731,18 @@ proxies:
     type: vmess
     server: '217.216.246.8'
     port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'ZA 🇿🇦 | @Raydikalx | 282160'
+    type: vmess
+    server: '217.217.207.15'
+    port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -7583,6 +7967,30 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 7A2A03'
+    type: vmess
+    server: '23.175.145.21'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 4EE2D2'
+    type: vmess
+    server: '23.82.138.28'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'JP 🇯🇵 | @Raydikalx | D8FADA'
     type: vmess
     server: '23gzfxt-g05.jp03-j7-vm0.entry.fr0528.art'
@@ -7648,6 +8056,30 @@ proxies:
     server: '31.184.244.18'
     port: 2083
     uuid: '368f828f-0f13-4d94-afed-41ced957b565'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 89803C'
+    type: vmess
+    server: '31.56.102.15'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | FAD140'
+    type: vmess
+    server: '31.56.102.6'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
     udp: true
@@ -7763,9 +8195,57 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'DK 🇩🇰 | @Raydikalx | 03193B'
+    type: vmess
+    server: '31.77.118.17'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'DK 🇩🇰 | @Raydikalx | 0D7EFB'
+    type: vmess
+    server: '31.77.118.6'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'IR 🇮🇷 | @Raydikalx | 416D26'
+    type: vmess
+    server: '37.32.43.250'
+    port: 2020
+    uuid: '4566938d-e1cd-4d6c-b363-d42b698dba44'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | 07A172'
     type: vmess
     server: '38.107.226.144'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 3457A8'
+    type: vmess
+    server: '38.107.226.154'
     port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -7871,6 +8351,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | F5D72C'
+    type: vmess
+    server: '38.110.1.151'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'GB 🇬🇧 | @Raydikalx | 366559'
     type: vmess
     server: '38.114.120.110'
@@ -7886,6 +8378,18 @@ proxies:
   - name: 'GB 🇬🇧 | @Raydikalx | 24AD1C'
     type: vmess
     server: '38.114.120.212'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'GB 🇬🇧 | @Raydikalx | 17A7E3'
+    type: vmess
+    server: '38.114.120.242'
     port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -7982,6 +8486,18 @@ proxies:
   - name: 'US 🇺🇸 | @Raydikalx | 73F883'
     type: vmess
     server: '38.128.66.119'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 1107B5'
+    type: vmess
+    server: '38.128.66.185'
     port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -8195,7 +8711,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 66919B'
+  - name: 'US 🇺🇸 | @Raydikalx | 788213'
     type: vmess
     server: '38.64.138.119'
     port: 1270
@@ -8234,6 +8750,18 @@ proxies:
   - name: 'US 🇺🇸 | @Raydikalx | 68FFE4'
     type: vmess
     server: '38.64.138.148'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | F15BB7'
+    type: vmess
+    server: '38.64.138.149'
     port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -8399,6 +8927,30 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 27CE50'
+    type: vmess
+    server: '38.86.135.125'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 293A56'
+    type: vmess
+    server: '38.86.135.159'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | CD665D'
     type: vmess
     server: '38.86.135.183'
@@ -8483,10 +9035,34 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 71D445'
+    type: vmess
+    server: '38.91.101.177'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | E0A294'
     type: vmess
     server: '38.91.101.201'
     port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | AB324F'
+    type: vmess
+    server: '38.91.101.225'
+    port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -8511,6 +9087,30 @@ proxies:
     type: vmess
     server: '38.91.101.71'
     port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 306C2D'
+    type: vmess
+    server: '38.91.106.13'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 1794C4'
+    type: vmess
+    server: '38.91.106.143'
+    port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -8591,6 +9191,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 93B5B5'
+    type: vmess
+    server: '38.99.82.25'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | E72826'
     type: vmess
     server: '40.160.12.168'
@@ -8603,7 +9215,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 21A9AD'
+  - name: 'US 🇺🇸 | @Raydikalx | 07479B'
     type: vmess
     server: '40.27.216.15'
     port: 11371
@@ -8663,7 +9275,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 4D405A'
+  - name: 'US 🇺🇸 | @Raydikalx | 018BB4'
     type: vmess
     server: '40.27.216.35'
     port: 1270
@@ -8678,6 +9290,30 @@ proxies:
   - name: 'US 🇺🇸 | @Raydikalx | DB0D06'
     type: vmess
     server: '40.27.216.42'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 29B844'
+    type: vmess
+    server: '40.27.216.44'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | CE28DF'
+    type: vmess
+    server: '40.27.216.51'
     port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -8703,6 +9339,18 @@ proxies:
     type: vmess
     server: '40.27.216.60'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 5A4915'
+    type: vmess
+    server: '40.27.216.62'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -8747,6 +9395,30 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 7D19C3'
+    type: vmess
+    server: '40.27.216.78'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 8838C7'
+    type: vmess
+    server: '40.27.216.80'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | F9D8BB'
     type: vmess
     server: '40.27.216.8'
@@ -8762,6 +9434,18 @@ proxies:
   - name: 'US 🇺🇸 | @Raydikalx | 0EDA93'
     type: vmess
     server: '45.129.133.208'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 382529'
+    type: vmess
+    server: '45.129.133.8'
     port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -8795,6 +9479,30 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'SE 🇸🇪 | @Raydikalx | 5FDE7D'
+    type: vmess
+    server: '45.159.13.15'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'SE 🇸🇪 | @Raydikalx | B03CB1'
+    type: vmess
+    server: '45.159.13.6'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'SE 🇸🇪 | @Raydikalx | 82185D'
     type: vmess
     server: '45.159.13.8'
@@ -8812,6 +9520,18 @@ proxies:
     server: '45.38.198.25'
     port: 23198
     uuid: '2fe24d2f-5319-4276-bf92-b00122a7c1de'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | E7491E'
+    type: vmess
+    server: '45.43.192.17'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
     udp: true
@@ -8855,7 +9575,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 7D0DC0'
+  - name: 'US 🇺🇸 | @Raydikalx | A3B3C3'
     type: vmess
     server: '45.43.192.35'
     port: 1270
@@ -8867,7 +9587,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 288CDE'
+  - name: 'US 🇺🇸 | @Raydikalx | A934F1'
     type: vmess
     server: '45.43.192.42'
     port: 11371
@@ -8915,6 +9635,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 0FBDBB'
+    type: vmess
+    server: '45.43.192.62'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | B65934'
     type: vmess
     server: '45.43.192.69'
@@ -8927,7 +9659,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 679B63'
+  - name: 'US 🇺🇸 | @Raydikalx | 7B55BF'
     type: vmess
     server: '45.43.192.6'
     port: 11371
@@ -8939,7 +9671,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | F8F1C8'
+  - name: 'US 🇺🇸 | @Raydikalx | 99E20C'
     type: vmess
     server: '45.43.192.71'
     port: 1270
@@ -8951,7 +9683,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | AE93E1'
+  - name: 'US 🇺🇸 | @Raydikalx | 5F6EF5'
     type: vmess
     server: '45.43.192.78'
     port: 11371
@@ -8987,7 +9719,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 3E876A'
+  - name: 'US 🇺🇸 | @Raydikalx | 5502C0'
     type: vmess
     server: '45.43.192.8'
     port: 1270
@@ -9003,6 +9735,18 @@ proxies:
     type: vmess
     server: '45.43.206.105'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 47B16B'
+    type: vmess
+    server: '45.43.206.107'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -9039,6 +9783,18 @@ proxies:
     type: vmess
     server: '45.43.206.125'
     port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 6BE2F3'
+    type: vmess
+    server: '45.43.206.132'
+    port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -9087,6 +9843,18 @@ proxies:
     type: vmess
     server: '45.43.206.152'
     port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 6EDBE8'
+    type: vmess
+    server: '45.43.206.159'
+    port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -9155,7 +9923,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 450C4D'
+  - name: 'US 🇺🇸 | @Raydikalx | EF09A0'
     type: vmess
     server: '45.43.206.26'
     port: 1270
@@ -9347,7 +10115,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 30CB29'
+  - name: 'US 🇺🇸 | @Raydikalx | F61CBD'
     type: vmess
     server: '45.43.206.98'
     port: 1270
@@ -9359,7 +10127,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 364319'
+  - name: 'US 🇺🇸 | @Raydikalx | 4692B3'
     type: vmess
     server: '45.86.48.15'
     port: 11371
@@ -9459,6 +10227,18 @@ proxies:
     type: vmess
     server: '45.86.51.15'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | F1500A'
+    type: vmess
+    server: '45.86.51.17'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -9803,6 +10583,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 8340AE'
+    type: vmess
+    server: '62.169.132.208'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | 458987'
     type: vmess
     server: '62.169.132.8'
@@ -9819,6 +10611,18 @@ proxies:
     type: vmess
     server: '62.41.37.6'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'DE 🇩🇪 | @Raydikalx | D75AF9'
+    type: vmess
+    server: '62.41.37.8'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -9854,6 +10658,30 @@ proxies:
   - name: 'SE 🇸🇪 | @Raydikalx | 6B1DFA'
     type: vmess
     server: '62.93.166.148'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'SE 🇸🇪 | @Raydikalx | FEA7E6'
+    type: vmess
+    server: '62.93.166.169'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'SE 🇸🇪 | @Raydikalx | 10F70F'
+    type: vmess
+    server: '62.93.166.174'
     port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -9935,7 +10763,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'DE 🇩🇪 | @Raydikalx | 97B281'
+  - name: 'DE 🇩🇪 | @Raydikalx | C59226'
     type: vmess
     server: '64.204.147.125'
     port: 1270
@@ -10007,7 +10835,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'DE 🇩🇪 | @Raydikalx | C67F3B'
+  - name: 'DE 🇩🇪 | @Raydikalx | 15D143'
     type: vmess
     server: '64.204.147.15'
     port: 11371
@@ -10043,7 +10871,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'DE 🇩🇪 | @Raydikalx | CAD9C2'
+  - name: 'DE 🇩🇪 | @Raydikalx | FBE599'
     type: vmess
     server: '64.204.147.17'
     port: 1270
@@ -10175,6 +11003,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'DE 🇩🇪 | @Raydikalx | CF0EAC'
+    type: vmess
+    server: '64.204.147.249'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'DE 🇩🇪 | @Raydikalx | 73C5AB'
     type: vmess
     server: '64.204.147.26'
@@ -10190,6 +11030,18 @@ proxies:
   - name: 'DE 🇩🇪 | @Raydikalx | FAC30C'
     type: vmess
     server: '64.204.147.33'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'DE 🇩🇪 | @Raydikalx | 0545FD'
+    type: vmess
+    server: '64.204.147.42'
     port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -10239,6 +11091,18 @@ proxies:
     type: vmess
     server: '64.204.147.6'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'DE 🇩🇪 | @Raydikalx | 4F8A43'
+    type: vmess
+    server: '64.204.147.71'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -10403,6 +11267,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | BEC391'
+    type: vmess
+    server: '67.220.73.115'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | B978C9'
     type: vmess
     server: '67.220.73.139'
@@ -10499,9 +11375,45 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 2E6120'
+    type: vmess
+    server: '67.220.95.127'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 88BA62'
+    type: vmess
+    server: '67.220.95.205'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | 2DB3E4'
     type: vmess
     server: '67.220.95.246'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 53A4E5'
+    type: vmess
+    server: '67.220.95.24'
     port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -10523,9 +11435,33 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 86CE23'
+    type: vmess
+    server: '67.220.95.43'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | 6E08D1'
     type: vmess
     server: '67.220.95.49'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 465C44'
+    type: vmess
+    server: '68.233.32.20'
     port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -10799,6 +11735,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 4F2FB0'
+    type: vmess
+    server: '68.67.199.206'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | D8DA40'
     type: vmess
     server: '68.67.199.213'
@@ -10895,6 +11843,30 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 07A8EC'
+    type: vmess
+    server: '68.67.199.249'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | A43D72'
+    type: vmess
+    server: '68.67.199.24'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | 964D85'
     type: vmess
     server: '68.67.199.251'
@@ -10983,6 +11955,18 @@ proxies:
     type: vmess
     server: '68.67.199.60'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 469B04'
+    type: vmess
+    server: '68.67.199.62'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -11111,6 +12095,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | CC4D57'
+    type: vmess
+    server: '69.33.238.33'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | 17A2DB'
     type: vmess
     server: '69.33.238.6'
@@ -11123,7 +12119,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 3DD0B2'
+  - name: 'US 🇺🇸 | @Raydikalx | 1BC8F4'
     type: vmess
     server: '76.9.109.15'
     port: 11371
@@ -11183,10 +12179,46 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | 98C6E0'
+    type: vmess
+    server: '76.9.109.35'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 7F2C1D'
+    type: vmess
+    server: '76.9.109.42'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | 7E0F96'
     type: vmess
     server: '76.9.109.44'
     port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | AC57AD'
+    type: vmess
+    server: '76.9.109.51'
+    port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -11255,7 +12287,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 58FCB8'
+  - name: 'US 🇺🇸 | @Raydikalx | D134A3'
     type: vmess
     server: '76.9.109.71'
     port: 1270
@@ -11271,6 +12303,30 @@ proxies:
     type: vmess
     server: '76.9.109.78'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | 192641'
+    type: vmess
+    server: '76.9.109.80'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | FC4210'
+    type: vmess
+    server: '76.9.109.8'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -11315,7 +12371,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | DD3FC6'
+  - name: 'US 🇺🇸 | @Raydikalx | E1C56F'
     type: vmess
     server: '79.110.53.2'
     port: 1270
@@ -11435,6 +12491,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'ES 🇪🇸 | @Raydikalx | 864236'
+    type: vmess
+    server: '80.174.120.6'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'FR 🇫🇷 | @Raydikalx | FED4F2'
     type: vmess
     server: '80.93.217.193'
@@ -11471,7 +12539,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 586F83'
+  - name: 'US 🇺🇸 | @Raydikalx | 7BCBDE'
     type: vmess
     server: '82.102.31.202'
     port: 1270
@@ -11483,7 +12551,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | AF4349'
+  - name: 'US 🇺🇸 | @Raydikalx | 7B9B52'
     type: vmess
     server: '82.110.49.15'
     port: 11371
@@ -11495,7 +12563,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 980A77'
+  - name: 'US 🇺🇸 | @Raydikalx | 1DC328'
     type: vmess
     server: '82.110.49.17'
     port: 1270
@@ -11507,10 +12575,22 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'GB 🇬🇧 | @Raydikalx | 488A98'
+  - name: 'GB 🇬🇧 | @Raydikalx | CA7E1F'
     type: vmess
     server: '82.110.60.105'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'GB 🇬🇧 | @Raydikalx | EA1CB6'
+    type: vmess
+    server: '82.110.60.26'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -11567,6 +12647,30 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'GB 🇬🇧 | @Raydikalx | DA7E8D'
+    type: vmess
+    server: '82.110.60.89'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'GB 🇬🇧 | @Raydikalx | E8B3F7'
+    type: vmess
+    server: '82.110.60.8'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'GB 🇬🇧 | @Raydikalx | 0BF589'
     type: vmess
     server: '82.110.60.96'
@@ -11615,6 +12719,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'BE 🇧🇪 | @Raydikalx | 2FD2B8'
+    type: vmess
+    server: '82.152.192.151'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'BE 🇧🇪 | @Raydikalx | 89308E'
     type: vmess
     server: '82.152.192.153'
@@ -11643,6 +12759,18 @@ proxies:
     type: vmess
     server: '82.152.192.167'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'BE 🇧🇪 | @Raydikalx | 53024D'
+    type: vmess
+    server: '82.152.192.177'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -11699,6 +12827,30 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'BE 🇧🇪 | @Raydikalx | E3AD9F'
+    type: vmess
+    server: '82.152.192.209'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'BE 🇧🇪 | @Raydikalx | 159C5A'
+    type: vmess
+    server: '82.152.192.217'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'BE 🇧🇪 | @Raydikalx | AFC8C5'
     type: vmess
     server: '82.152.192.21'
@@ -11715,6 +12867,18 @@ proxies:
     type: vmess
     server: '82.152.192.223'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'BE 🇧🇪 | @Raydikalx | 77913C'
+    type: vmess
+    server: '82.152.192.225'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -11783,7 +12947,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'BE 🇧🇪 | @Raydikalx | A839CC'
+  - name: 'BE 🇧🇪 | @Raydikalx | AB56FB'
     type: vmess
     server: '82.152.192.45'
     port: 1270
@@ -12011,6 +13175,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'GB 🇬🇧 | @Raydikalx | 146938'
+    type: vmess
+    server: '82.153.62.107'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'GB 🇬🇧 | @Raydikalx | B6C54F'
     type: vmess
     server: '82.153.62.114'
@@ -12047,7 +13223,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'GB 🇬🇧 | @Raydikalx | FA1873'
+  - name: 'GB 🇬🇧 | @Raydikalx | 33F2A3'
     type: vmess
     server: '82.153.62.135'
     port: 1270
@@ -12095,7 +13271,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'GB 🇬🇧 | @Raydikalx | C3C29D'
+  - name: 'GB 🇬🇧 | @Raydikalx | 980C03'
     type: vmess
     server: '82.153.62.153'
     port: 1270
@@ -12110,6 +13286,30 @@ proxies:
   - name: 'GB 🇬🇧 | @Raydikalx | 4B26D1'
     type: vmess
     server: '82.153.62.15'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'GB 🇬🇧 | @Raydikalx | 5C3339'
+    type: vmess
+    server: '82.153.62.162'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'GB 🇬🇧 | @Raydikalx | D7CA35'
+    type: vmess
+    server: '82.153.62.169'
     port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -12135,6 +13335,18 @@ proxies:
     type: vmess
     server: '82.153.62.187'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'GB 🇬🇧 | @Raydikalx | A4DDDD'
+    type: vmess
+    server: '82.153.62.189'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -12183,6 +13395,18 @@ proxies:
     type: vmess
     server: '82.153.62.35'
     port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'GB 🇬🇧 | @Raydikalx | 18DA90'
+    type: vmess
+    server: '82.153.62.42'
+    port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -12395,9 +13619,33 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'BG 🇧🇬 | @Raydikalx | BFD21F'
+    type: vmess
+    server: '82.22.99.8'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'NL 🇳🇱 | @Raydikalx | 1394ED'
     type: vmess
     server: '82.23.165.24'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'NL 🇳🇱 | @Raydikalx | DD73CD'
+    type: vmess
+    server: '82.23.165.33'
     port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -12539,10 +13787,34 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'HR 🇭🇷 | @Raydikalx | 4B7272'
+    type: vmess
+    server: '82.47.142.17'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'HR 🇭🇷 | @Raydikalx | 90A282'
     type: vmess
     server: '82.47.142.6'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'HR 🇭🇷 | @Raydikalx | 143C5E'
+    type: vmess
+    server: '82.47.142.8'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -12647,6 +13919,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'GR 🇬🇷 | @Raydikalx | D64928'
+    type: vmess
+    server: '82.47.179.17'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'GR 🇬🇷 | @Raydikalx | 0A3D68'
     type: vmess
     server: '82.47.179.24'
@@ -12683,10 +13967,22 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'NO 🇳🇴 | @Raydikalx | AD770C'
+  - name: 'NO 🇳🇴 | @Raydikalx | F47551'
     type: vmess
     server: '84.75.165.17'
     port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'NO 🇳🇴 | @Raydikalx | DF0536'
+    type: vmess
+    server: '84.75.165.24'
+    port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -12815,9 +14111,21 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'HU 🇭🇺 | @Raydikalx | 9F15C8'
+  - name: 'HU 🇭🇺 | @Raydikalx | 080490'
     type: vmess
     server: '87.229.35.17'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'HU 🇭🇺 | @Raydikalx | DDE38B'
+    type: vmess
+    server: '87.229.35.8'
     port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -12843,6 +14151,18 @@ proxies:
     type: vmess
     server: '87.229.48.8'
     port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | A6FBEB'
+    type: vmess
+    server: '87.249.134.163'
+    port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -12879,6 +14199,18 @@ proxies:
     type: vmess
     server: '87.82.206.17'
     port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'LV 🇱🇻 | @Raydikalx | 1B3D07'
+    type: vmess
+    server: '87.82.206.6'
+    port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -12947,7 +14279,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'GB 🇬🇧 | @Raydikalx | 9C1DA9'
+  - name: 'GB 🇬🇧 | @Raydikalx | ED13AE'
     type: vmess
     server: '87.82.61.35'
     port: 1270
@@ -12983,7 +14315,7 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'GB 🇬🇧 | @Raydikalx | 70B6C9'
+  - name: 'GB 🇬🇧 | @Raydikalx | 3331B6'
     type: vmess
     server: '87.82.61.78'
     port: 11371
@@ -12999,6 +14331,18 @@ proxies:
     type: vmess
     server: '87.82.61.80'
     port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'GB 🇬🇧 | @Raydikalx | E395E5'
+    type: vmess
+    server: '87.82.61.87'
+    port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -13091,6 +14435,30 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'EG 🇪🇬 | @Raydikalx | A802BE'
+    type: vmess
+    server: '87.83.235.15'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'EG 🇪🇬 | @Raydikalx | 6F301F'
+    type: vmess
+    server: '87.83.235.17'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'EG 🇪🇬 | @Raydikalx | 8012D2'
     type: vmess
     server: '87.83.235.6'
@@ -13127,6 +14495,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'FR 🇫🇷 | @Raydikalx | 64FEE7'
+    type: vmess
+    server: '87.85.245.8'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'LT 🇱🇹 | @Raydikalx | 67B439'
     type: vmess
     server: '87.86.208.15'
@@ -13155,6 +14535,18 @@ proxies:
     type: vmess
     server: '87.86.210.15'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'RS 🇷🇸 | @Raydikalx | FFCE1D'
+    type: vmess
+    server: '87.86.210.17'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -13371,6 +14763,18 @@ proxies:
     type: vmess
     server: '92.113.194.15'
     port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'US 🇺🇸 | @Raydikalx | E4BF64'
+    type: vmess
+    server: '92.113.194.8'
+    port: 1270
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
     cipher: 'auto'
@@ -13667,6 +15071,30 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'LK 🇱🇰 | @Raydikalx | DD676A'
+    type: vmess
+    server: '95.134.118.6'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'LK 🇱🇰 | @Raydikalx | 11AF72'
+    type: vmess
+    server: '95.134.118.8'
+    port: 1270
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'NL 🇳🇱 | @Raydikalx | 33B6FD'
     type: vmess
     server: '95.155.131.105'
@@ -13706,6 +15134,18 @@ proxies:
   - name: 'NL 🇳🇱 | @Raydikalx | 8830CA'
     type: vmess
     server: '95.155.131.33'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'NL 🇳🇱 | @Raydikalx | 6981D1'
+    type: vmess
+    server: '95.155.131.42'
     port: 11371
     uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
     alterId: 0
@@ -14068,6 +15508,18 @@ proxies:
     server: 'free.diginoisb.ir'
     port: 2096
     uuid: 'a3a02846-fc3d-461a-8cf5-69bd9fa958db'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'TR 🇹🇷 | @Raydikalx | 393AF9'
+    type: vmess
+    server: 'free.ertebatgoostar.ir'
+    port: 443
+    uuid: '673a94f7-504e-43cc-8e4e-6c38086e696e'
     alterId: 0
     cipher: 'auto'
     udp: true
@@ -14735,6 +16187,18 @@ proxies:
     skip-cert-verify: true
     servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'TJ 🇹🇯 | @Raydikalx | 14A546'
+    type: vmess
+    server: 'leviko-tj4084.shopingggg.ir'
+    port: 11371
+    uuid: '5c040f1d-45db-43bd-8d46-e4950e433735'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'TM 🇹🇲 | @Raydikalx | 966C54'
     type: vmess
     server: 'leviko-tm4499.shopingggg.ir'
@@ -14776,6 +16240,18 @@ proxies:
     server: 'lk2w7xz-g05.jp06-jz-vm0.entry.fr0528.art'
     port: 28787
     uuid: '8ba17b4b-600f-34d1-b082-548a7bc05d1e'
+    alterId: 0
+    cipher: 'auto'
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
+  - name: 'DE 🇩🇪 | @Raydikalx | A5E934'
+    type: vmess
+    server: 'lm10.ehsanazizi-speed-server.com'
+    port: 2114
+    uuid: 'dd75a6e1-940b-466c-a5a1-a5dfd0bca5b4'
     alterId: 0
     cipher: 'auto'
     udp: true
@@ -15079,68 +16555,7 @@ proxy-groups:
     interval: 60
     tolerance: 50
     proxies:
-      - 'FI 🇫🇮 | @Raydikalx | B53E28'
-      - 'US 🇺🇸 | @Raydikalx | 6095C8'
-      - 'US 🇺🇸 | @Raydikalx | 66792E'
-      - 'US 🇺🇸 | @Raydikalx | C1E30C'
-      - 'US 🇺🇸 | @Raydikalx | A322E3'
-      - 'ES 🇪🇸 | @Raydikalx | 5D4646'
-      - 'SE 🇸🇪 | @Raydikalx | D678BF'
-      - 'IS 🇮🇸 | @Raydikalx | F3022F'
-      - 'US 🇺🇸 | @Raydikalx | 28D9F3'
-      - 'FR 🇫🇷 | @Raydikalx | 9E179D'
-      - 'IL 🇮🇱 | @Raydikalx | ECDD02'
-      - 'US 🇺🇸 | @Raydikalx | BB4918'
-      - 'US 🇺🇸 | @Raydikalx | 715D87'
-      - 'CA 🇨🇦 | @Raydikalx | A0A187'
-      - 'CA 🇨🇦 | @Raydikalx | 9BE8CD'
-      - 'US 🇺🇸 | @Raydikalx | F9C7C9'
-      - 'US 🇺🇸 | @Raydikalx | 889FA1'
-      - 'PT 🇵🇹 | @Raydikalx | F55E0B'
-      - 'US 🇺🇸 | @Raydikalx | 8DF7D5'
-      - 'US 🇺🇸 | @Raydikalx | 77C054'
-      - 'GB 🇬🇧 | @Raydikalx | 89D151'
-      - 'GB 🇬🇧 | @Raydikalx | DC32FE'
-      - 'GB 🇬🇧 | @Raydikalx | 810F5D'
-      - 'GB 🇬🇧 | @Raydikalx | 825072'
-      - 'GB 🇬🇧 | @Raydikalx | EB4ACB'
-      - 'GB 🇬🇧 | @Raydikalx | 4B5891'
-      - 'SE 🇸🇪 | @Raydikalx | 7D98DF'
-      - 'TM 🇹🇲 | @Raydikalx | 25F266'
-      - 'US 🇺🇸 | @Raydikalx | CDE7C9'
-      - 'US 🇺🇸 | @Raydikalx | 80A9F6'
-      - 'US 🇺🇸 | @Raydikalx | 1D2AF2'
-      - 'US 🇺🇸 | @Raydikalx | 40B1F7'
-      - 'DK 🇩🇰 | @Raydikalx | F61C1C'
-      - 'US 🇺🇸 | @Raydikalx | AA72E2'
-      - 'US 🇺🇸 | @Raydikalx | 27D454'
-      - 'US 🇺🇸 | @Raydikalx | 5BF10D'
-      - 'US 🇺🇸 | @Raydikalx | E4D80F'
-      - 'US 🇺🇸 | @Raydikalx | BE0B0D'
-      - 'US 🇺🇸 | @Raydikalx | 832309'
-      - 'US 🇺🇸 | @Raydikalx | 7B6C2A'
       - 'US 🇺🇸 | @Raydikalx | 74D3D3'
-      - 'US 🇺🇸 | @Raydikalx | 305E05'
-      - 'US 🇺🇸 | @Raydikalx | 57B751'
-      - 'US 🇺🇸 | @Raydikalx | D1F182'
-      - 'SE 🇸🇪 | @Raydikalx | 938632'
-      - 'US 🇺🇸 | @Raydikalx | F9CB55'
-      - 'US 🇺🇸 | @Raydikalx | 1B6F49'
-      - 'SE 🇸🇪 | @Raydikalx | F07B22'
-      - 'US 🇺🇸 | @Raydikalx | 1B5D27'
-      - 'US 🇺🇸 | @Raydikalx | B4309E'
-      - 'US 🇺🇸 | @Raydikalx | 8F5B74'
-      - 'US 🇺🇸 | @Raydikalx | 83EFA9'
-      - 'GB 🇬🇧 | @Raydikalx | 3CD197'
-      - 'BE 🇧🇪 | @Raydikalx | 0A77A9'
-      - 'NO 🇳🇴 | @Raydikalx | CB494E'
-      - 'HU 🇭🇺 | @Raydikalx | 840A90'
-      - 'US 🇺🇸 | @Raydikalx | DA0759'
-      - 'LV 🇱🇻 | @Raydikalx | 64553A'
-      - 'EG 🇪🇬 | @Raydikalx | 481DF2'
-      - 'FR 🇫🇷 | @Raydikalx | CD95B0'
-      - 'US 🇺🇸 | @Raydikalx | B2A90D'
-      - 'TJ 🇹🇯 | @Raydikalx | CBA114'
       - 'JP 🇯🇵 | @Raydikalx | E9F6A3'
       - 'BR 🇧🇷 | @Raydikalx | 79BC7F'
       - 'BR 🇧🇷 | @Raydikalx | 8A0294'
@@ -15149,7 +16564,8 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | 20E7C6'
       - 'US 🇺🇸 | @Raydikalx | 69616F'
       - 'FI 🇫🇮 | @Raydikalx | B917EC'
-      - 'FI 🇫🇮 | @Raydikalx | F9BF10'
+      - 'FI 🇫🇮 | @Raydikalx | 0230CA'
+      - 'FI 🇫🇮 | @Raydikalx | 9D8DEE'
       - 'FI 🇫🇮 | @Raydikalx | 73E7AD'
       - 'FI 🇫🇮 | @Raydikalx | EB3982'
       - 'FI 🇫🇮 | @Raydikalx | EA10F4'
@@ -15163,10 +16579,14 @@ proxy-groups:
       - 'TW 🇹🇼 | @Raydikalx | F9552F'
       - 'TW 🇹🇼 | @Raydikalx | C877CB'
       - 'SE 🇸🇪 | @Raydikalx | AC7919'
+      - 'US 🇺🇸 | @Raydikalx | 833B95'
       - 'US 🇺🇸 | @Raydikalx | 095E7F'
+      - 'US 🇺🇸 | @Raydikalx | A501A2'
+      - 'US 🇺🇸 | @Raydikalx | 84CFA9'
       - 'US 🇺🇸 | @Raydikalx | 591753'
       - 'US 🇺🇸 | @Raydikalx | A1D526'
       - 'US 🇺🇸 | @Raydikalx | B3EEDC'
+      - 'US 🇺🇸 | @Raydikalx | A8BAE3'
       - 'US 🇺🇸 | @Raydikalx | 4F143C'
       - 'US 🇺🇸 | @Raydikalx | B57BC1'
       - 'KR 🇰🇷 | @Raydikalx | 3EE2F0'
@@ -15193,6 +16613,7 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | EEA133'
       - 'IT 🇮🇹 | @Raydikalx | FB6C85'
       - 'IT 🇮🇹 | @Raydikalx | DD5E7B'
+      - 'US 🇺🇸 | @Raydikalx | 12A756'
       - 'IE 🇮🇪 | @Raydikalx | 6802F0'
       - 'IT 🇮🇹 | @Raydikalx | 69687A'
       - 'IT 🇮🇹 | @Raydikalx | 493370'
@@ -15203,6 +16624,7 @@ proxy-groups:
       - 'GB 🇬🇧 | @Raydikalx | 7662D1'
       - 'SG 🇸🇬 | @Raydikalx | A687B0'
       - 'SG 🇸🇬 | @Raydikalx | AD5D64'
+      - 'US 🇺🇸 | @Raydikalx | 152E86'
       - 'DK 🇩🇰 | @Raydikalx | 1DAE65'
       - 'SG 🇸🇬 | @Raydikalx | 0335AF'
       - 'NL 🇳🇱 | @Raydikalx | C842DC'
@@ -15211,38 +16633,47 @@ proxy-groups:
       - 'NZ 🇳🇿 | @Raydikalx | DE2560'
       - 'NZ 🇳🇿 | @Raydikalx | FBB202'
       - 'MX 🇲🇽 | @Raydikalx | 36367D'
+      - 'MX 🇲🇽 | @Raydikalx | BA4532'
+      - 'MX 🇲🇽 | @Raydikalx | 55B0E8'
+      - 'MX 🇲🇽 | @Raydikalx | 85261C'
       - 'MX 🇲🇽 | @Raydikalx | 8CD233'
       - 'MX 🇲🇽 | @Raydikalx | A98CB9'
+      - 'MX 🇲🇽 | @Raydikalx | 77F80C'
+      - 'DE 🇩🇪 | @Raydikalx | DB3A00'
       - 'DE 🇩🇪 | @Raydikalx | F3EFCF'
       - 'DE 🇩🇪 | @Raydikalx | 1A57D2'
       - 'DE 🇩🇪 | @Raydikalx | D3707B'
-      - 'DE 🇩🇪 | @Raydikalx | 770F74'
+      - 'DE 🇩🇪 | @Raydikalx | 048A23'
+      - 'DE 🇩🇪 | @Raydikalx | 95CDAC'
+      - 'DE 🇩🇪 | @Raydikalx | 51D0ED'
       - 'DE 🇩🇪 | @Raydikalx | D0B7B8'
-      - 'DE 🇩🇪 | @Raydikalx | 9C620E'
+      - 'DE 🇩🇪 | @Raydikalx | DC9BF6'
       - 'DE 🇩🇪 | @Raydikalx | AC7F7D'
       - 'DE 🇩🇪 | @Raydikalx | 240734'
-      - 'DE 🇩🇪 | @Raydikalx | 2AD565'
-      - 'DE 🇩🇪 | @Raydikalx | 48266A'
+      - 'DE 🇩🇪 | @Raydikalx | 12C8E6'
+      - 'DE 🇩🇪 | @Raydikalx | AA8534'
       - 'DE 🇩🇪 | @Raydikalx | 497593'
       - 'DE 🇩🇪 | @Raydikalx | 6A8FF9'
       - 'DE 🇩🇪 | @Raydikalx | 1BC8A3'
       - 'DE 🇩🇪 | @Raydikalx | 9D71F2'
       - 'DE 🇩🇪 | @Raydikalx | 754697'
       - 'DE 🇩🇪 | @Raydikalx | B47694'
-      - 'DE 🇩🇪 | @Raydikalx | 6CA817'
+      - 'DE 🇩🇪 | @Raydikalx | 961D2D'
       - 'DE 🇩🇪 | @Raydikalx | 85773E'
       - 'DE 🇩🇪 | @Raydikalx | 40AB4F'
       - 'DE 🇩🇪 | @Raydikalx | 2C6EAA'
       - 'DE 🇩🇪 | @Raydikalx | E71DB9'
       - 'DE 🇩🇪 | @Raydikalx | 246485'
-      - 'DE 🇩🇪 | @Raydikalx | B28D80'
-      - 'DE 🇩🇪 | @Raydikalx | 81B985'
-      - 'DE 🇩🇪 | @Raydikalx | CEBAF4'
+      - 'DE 🇩🇪 | @Raydikalx | 9472D6'
+      - 'DE 🇩🇪 | @Raydikalx | FB1FB4'
+      - 'DE 🇩🇪 | @Raydikalx | 60C9EF'
+      - 'DE 🇩🇪 | @Raydikalx | 2EDD63'
       - 'BR 🇧🇷 | @Raydikalx | 44CD60'
       - 'IE 🇮🇪 | @Raydikalx | D34406'
-      - 'IE 🇮🇪 | @Raydikalx | 931A6A'
+      - 'IE 🇮🇪 | @Raydikalx | B08EAD'
       - 'IE 🇮🇪 | @Raydikalx | 4DD814'
       - 'US 🇺🇸 | @Raydikalx | 15D041'
+      - 'SG 🇸🇬 | @Raydikalx | F3E126'
       - 'SG 🇸🇬 | @Raydikalx | 38F357'
       - 'HK 🇭🇰 | @Raydikalx | 065FA6'
       - 'HK 🇭🇰 | @Raydikalx | 9CF2DB'
@@ -15250,16 +16681,21 @@ proxy-groups:
       - 'HK 🇭🇰 | @Raydikalx | F5E9FC'
       - 'ES 🇪🇸 | @Raydikalx | DAD0EA'
       - 'ES 🇪🇸 | @Raydikalx | 903A77'
+      - 'ES 🇪🇸 | @Raydikalx | 525BB8'
+      - 'ES 🇪🇸 | @Raydikalx | D4B5C9'
       - 'ES 🇪🇸 | @Raydikalx | 7393F2'
       - 'ES 🇪🇸 | @Raydikalx | DA21F9'
       - 'ES 🇪🇸 | @Raydikalx | 53CF40'
-      - 'ES 🇪🇸 | @Raydikalx | 12DDB9'
+      - 'ES 🇪🇸 | @Raydikalx | EA290A'
       - 'ES 🇪🇸 | @Raydikalx | 75BA5A'
       - 'ES 🇪🇸 | @Raydikalx | 762714'
       - 'ES 🇪🇸 | @Raydikalx | F026AC'
+      - 'SE 🇸🇪 | @Raydikalx | 1F0541'
+      - 'SE 🇸🇪 | @Raydikalx | 3451FA'
       - 'SE 🇸🇪 | @Raydikalx | 20ED03'
-      - 'SE 🇸🇪 | @Raydikalx | 343660'
+      - 'SE 🇸🇪 | @Raydikalx | 4A6024'
       - 'SE 🇸🇪 | @Raydikalx | 107E8F'
+      - 'SE 🇸🇪 | @Raydikalx | 883EF5'
       - 'SE 🇸🇪 | @Raydikalx | 15F884'
       - 'SE 🇸🇪 | @Raydikalx | 6973F3'
       - 'SE 🇸🇪 | @Raydikalx | 435173'
@@ -15268,6 +16704,7 @@ proxy-groups:
       - 'SE 🇸🇪 | @Raydikalx | 6518A4'
       - 'SE 🇸🇪 | @Raydikalx | 28B28E'
       - 'SE 🇸🇪 | @Raydikalx | DC5298'
+      - 'SE 🇸🇪 | @Raydikalx | 65CE72'
       - 'SE 🇸🇪 | @Raydikalx | 511AA8'
       - 'SE 🇸🇪 | @Raydikalx | 7492BE'
       - 'SE 🇸🇪 | @Raydikalx | B84677'
@@ -15278,7 +16715,7 @@ proxy-groups:
       - 'AT 🇦🇹 | @Raydikalx | E0369A'
       - 'AT 🇦🇹 | @Raydikalx | FE35CB'
       - 'AT 🇦🇹 | @Raydikalx | 8BDD11'
-      - 'IN 🇮🇳 | @Raydikalx | 5685A2'
+      - 'IN 🇮🇳 | @Raydikalx | 7B883F'
       - 'IN 🇮🇳 | @Raydikalx | EBB46A'
       - 'IN 🇮🇳 | @Raydikalx | 1CEAE5'
       - 'IN 🇮🇳 | @Raydikalx | DE2F20'
@@ -15294,13 +16731,16 @@ proxy-groups:
       - 'DE 🇩🇪 | @Raydikalx | D21AC3'
       - 'DE 🇩🇪 | @Raydikalx | 45B22F'
       - 'SG 🇸🇬 | @Raydikalx | 303FDE'
+      - 'SG 🇸🇬 | @Raydikalx | 3A2ABF'
       - 'AU 🇦🇺 | @Raydikalx | 1559DD'
       - 'AU 🇦🇺 | @Raydikalx | 83D0D7'
       - 'MD 🇲🇩 | @Raydikalx | F1B587'
       - 'MD 🇲🇩 | @Raydikalx | 4E2CC8'
       - 'MD 🇲🇩 | @Raydikalx | D89B36'
       - 'EE 🇪🇪 | @Raydikalx | 1F3954'
+      - 'EE 🇪🇪 | @Raydikalx | 0617FC'
       - 'EE 🇪🇪 | @Raydikalx | 4C612A'
+      - 'EE 🇪🇪 | @Raydikalx | 733C1C'
       - 'LU 🇱🇺 | @Raydikalx | B5FD8A'
       - 'LU 🇱🇺 | @Raydikalx | 0B386F'
       - 'LU 🇱🇺 | @Raydikalx | B714CA'
@@ -15308,11 +16748,12 @@ proxy-groups:
       - 'IS 🇮🇸 | @Raydikalx | FAF539'
       - 'IS 🇮🇸 | @Raydikalx | F12E14'
       - 'IS 🇮🇸 | @Raydikalx | 01C3C1'
+      - 'IS 🇮🇸 | @Raydikalx | 2E7B41'
       - 'MM 🇲🇲 | @Raydikalx | F8248C'
       - 'PK 🇵🇰 | @Raydikalx | 3BBD12'
       - 'US 🇺🇸 | @Raydikalx | 401E2E'
       - 'US 🇺🇸 | @Raydikalx | 11D061'
-      - 'US 🇺🇸 | @Raydikalx | 3BC2A1'
+      - 'US 🇺🇸 | @Raydikalx | DE209B'
       - 'US 🇺🇸 | @Raydikalx | 6BD1FE'
       - 'KR 🇰🇷 | @Raydikalx | 232D4A'
       - 'KR 🇰🇷 | @Raydikalx | B757F6'
@@ -15322,6 +16763,7 @@ proxy-groups:
       - 'DE 🇩🇪 | @Raydikalx | BD9466'
       - 'DE 🇩🇪 | @Raydikalx | 9E8BBF'
       - 'FR 🇫🇷 | @Raydikalx | 4E2F45'
+      - 'US 🇺🇸 | @Raydikalx | 723364'
       - 'US 🇺🇸 | @Raydikalx | 81A189'
       - 'US 🇺🇸 | @Raydikalx | 5B5B73'
       - 'US 🇺🇸 | @Raydikalx | 26B1B4'
@@ -15340,10 +16782,12 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | B3ADAE'
       - 'JP 🇯🇵 | @Raydikalx | D9876D'
       - 'JP 🇯🇵 | @Raydikalx | 558B42'
+      - 'KH 🇰🇭 | @Raydikalx | 44FD4A'
       - 'FR 🇫🇷 | @Raydikalx | 62B085'
       - 'FR 🇫🇷 | @Raydikalx | E1B80D'
       - 'FR 🇫🇷 | @Raydikalx | 5D5F6B'
       - 'FR 🇫🇷 | @Raydikalx | 035FC4'
+      - 'US 🇺🇸 | @Raydikalx | DC21A0'
       - 'US 🇺🇸 | @Raydikalx | 1C3802'
       - 'US 🇺🇸 | @Raydikalx | 8BDD12'
       - 'US 🇺🇸 | @Raydikalx | 67B835'
@@ -15362,6 +16806,7 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | BE0F3D'
       - 'TR 🇹🇷 | @Raydikalx | 231C1F'
       - 'TR 🇹🇷 | @Raydikalx | 66BD7F'
+      - 'IL 🇮🇱 | @Raydikalx | 2085B7'
       - 'US 🇺🇸 | @Raydikalx | 4FA475'
       - 'US 🇺🇸 | @Raydikalx | A2E386'
       - 'US 🇺🇸 | @Raydikalx | B15009'
@@ -15379,7 +16824,7 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | A8DD80'
       - 'US 🇺🇸 | @Raydikalx | 9CAC3B'
       - 'SG 🇸🇬 | @Raydikalx | E1FFCC'
-      - 'RO 🇷🇴 | @Raydikalx | 27BAA5'
+      - 'RO 🇷🇴 | @Raydikalx | CC7F5B'
       - 'RO 🇷🇴 | @Raydikalx | 136C9D'
       - 'RO 🇷🇴 | @Raydikalx | 8A30D0'
       - 'US 🇺🇸 | @Raydikalx | 4313EA'
@@ -15393,16 +16838,18 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | 166836'
       - 'US 🇺🇸 | @Raydikalx | ADBBD7'
       - 'US 🇺🇸 | @Raydikalx | D00A4C'
+      - 'US 🇺🇸 | @Raydikalx | EFF933'
       - 'US 🇺🇸 | @Raydikalx | 6E2733'
       - 'US 🇺🇸 | @Raydikalx | 03301A'
       - 'US 🇺🇸 | @Raydikalx | F92BF6'
       - 'US 🇺🇸 | @Raydikalx | 4D6F03'
       - 'US 🇺🇸 | @Raydikalx | 5DA51C'
       - 'US 🇺🇸 | @Raydikalx | 0334B4'
+      - 'US 🇺🇸 | @Raydikalx | E13EE5'
       - 'US 🇺🇸 | @Raydikalx | 36B4A2'
       - 'US 🇺🇸 | @Raydikalx | 924DA6'
       - 'US 🇺🇸 | @Raydikalx | 09A285'
-      - 'US 🇺🇸 | @Raydikalx | 98C7C0'
+      - 'US 🇺🇸 | @Raydikalx | FD8192'
       - 'FR 🇫🇷 | @Raydikalx | 09C126'
       - 'FR 🇫🇷 | @Raydikalx | E42EAD'
       - 'US 🇺🇸 | @Raydikalx | B1E822'
@@ -15422,29 +16869,36 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | 62F9E3'
       - 'US 🇺🇸 | @Raydikalx | 14767B'
       - 'US 🇺🇸 | @Raydikalx | 16C9D1'
+      - 'US 🇺🇸 | @Raydikalx | C55B2C'
       - 'US 🇺🇸 | @Raydikalx | 80DE3D'
       - 'US 🇺🇸 | @Raydikalx | B9357A'
       - 'US 🇺🇸 | @Raydikalx | 1EC63A'
-      - 'US 🇺🇸 | @Raydikalx | E46FCF'
+      - 'US 🇺🇸 | @Raydikalx | F1C91B'
       - 'US 🇺🇸 | @Raydikalx | 6D01CE'
       - 'US 🇺🇸 | @Raydikalx | D1E366'
       - 'US 🇺🇸 | @Raydikalx | 1AE7EA'
       - 'US 🇺🇸 | @Raydikalx | FBF942'
-      - 'US 🇺🇸 | @Raydikalx | 052353'
+      - 'US 🇺🇸 | @Raydikalx | 98AF7D'
       - 'US 🇺🇸 | @Raydikalx | 8141E9'
-      - 'US 🇺🇸 | @Raydikalx | B4516B'
+      - 'US 🇺🇸 | @Raydikalx | 5F853B'
       - 'US 🇺🇸 | @Raydikalx | 2DE0A4'
       - 'US 🇺🇸 | @Raydikalx | B8135A'
       - 'US 🇺🇸 | @Raydikalx | C0EA88'
       - 'US 🇺🇸 | @Raydikalx | 25B078'
+      - 'US 🇺🇸 | @Raydikalx | A4E93F'
       - 'US 🇺🇸 | @Raydikalx | B9F703'
       - 'US 🇺🇸 | @Raydikalx | FFBE45'
       - 'US 🇺🇸 | @Raydikalx | 1D194D'
+      - 'US 🇺🇸 | @Raydikalx | 08B2F8'
+      - 'US 🇺🇸 | @Raydikalx | EC49ED'
       - 'US 🇺🇸 | @Raydikalx | 2FA992'
       - 'US 🇺🇸 | @Raydikalx | 60FA84'
+      - 'US 🇺🇸 | @Raydikalx | 059B19'
+      - 'US 🇺🇸 | @Raydikalx | 0FEB8A'
       - 'US 🇺🇸 | @Raydikalx | A6AF60'
       - 'US 🇺🇸 | @Raydikalx | 5A10D5'
       - 'US 🇺🇸 | @Raydikalx | 20E94D'
+      - 'US 🇺🇸 | @Raydikalx | C30A19'
       - 'US 🇺🇸 | @Raydikalx | CE90F9'
       - 'US 🇺🇸 | @Raydikalx | 643D84'
       - 'US 🇺🇸 | @Raydikalx | 1A7FD6'
@@ -15452,8 +16906,10 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | CE48CC'
       - 'US 🇺🇸 | @Raydikalx | 6DEE82'
       - 'US 🇺🇸 | @Raydikalx | CB3069'
-      - 'US 🇺🇸 | @Raydikalx | CDA963'
+      - 'US 🇺🇸 | @Raydikalx | FA9EB3'
       - 'US 🇺🇸 | @Raydikalx | D80764'
+      - 'US 🇺🇸 | @Raydikalx | D0766E'
+      - 'US 🇺🇸 | @Raydikalx | CA126B'
       - 'NL 🇳🇱 | @Raydikalx | 50DCFF'
       - 'NL 🇳🇱 | @Raydikalx | 7D7B15'
       - 'NL 🇳🇱 | @Raydikalx | 5F0CF8'
@@ -15468,12 +16924,15 @@ proxy-groups:
       - 'GB 🇬🇧 | @Raydikalx | 766038'
       - 'GB 🇬🇧 | @Raydikalx | 6FAE32'
       - 'GB 🇬🇧 | @Raydikalx | EF801A'
+      - 'GB 🇬🇧 | @Raydikalx | DE8F63'
       - 'GB 🇬🇧 | @Raydikalx | 5768E3'
       - 'GB 🇬🇧 | @Raydikalx | C29A12'
       - 'GB 🇬🇧 | @Raydikalx | AEF9FF'
-      - 'GB 🇬🇧 | @Raydikalx | 67D256'
+      - 'GB 🇬🇧 | @Raydikalx | 4A4BD1'
+      - 'TR 🇹🇷 | @Raydikalx | D405D2'
       - 'DE 🇩🇪 | @Raydikalx | 993046'
       - 'US 🇺🇸 | @Raydikalx | C69541'
+      - 'US 🇺🇸 | @Raydikalx | E58F39'
       - 'US 🇺🇸 | @Raydikalx | 0F1BBB'
       - 'US 🇺🇸 | @Raydikalx | F6ADFC'
       - 'SG 🇸🇬 | @Raydikalx | 11E9FA'
@@ -15507,8 +16966,8 @@ proxy-groups:
       - 'CH 🇨🇭 | @Raydikalx | D8E898'
       - 'CH 🇨🇭 | @Raydikalx | 2EA32B'
       - 'CH 🇨🇭 | @Raydikalx | 557BFD'
-      - 'CH 🇨🇭 | @Raydikalx | 152D90'
-      - 'CH 🇨🇭 | @Raydikalx | 803F2A'
+      - 'CH 🇨🇭 | @Raydikalx | 803C0E'
+      - 'CH 🇨🇭 | @Raydikalx | 4E046D'
       - 'CH 🇨🇭 | @Raydikalx | FFBF29'
       - 'CH 🇨🇭 | @Raydikalx | 9B5FF0'
       - 'CH 🇨🇭 | @Raydikalx | 72CC3A'
@@ -15523,15 +16982,19 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | 7E00B8'
       - 'US 🇺🇸 | @Raydikalx | B77980'
       - 'FR 🇫🇷 | @Raydikalx | 7AB58D'
+      - 'FR 🇫🇷 | @Raydikalx | 9B23CF'
+      - 'FR 🇫🇷 | @Raydikalx | B0B0F6'
       - 'FR 🇫🇷 | @Raydikalx | 6C9042'
+      - 'FR 🇫🇷 | @Raydikalx | 169489'
       - 'CA 🇨🇦 | @Raydikalx | 5B6FD0'
       - 'CA 🇨🇦 | @Raydikalx | 0BC9DF'
       - 'CA 🇨🇦 | @Raydikalx | DFE68B'
       - 'CA 🇨🇦 | @Raydikalx | 82D4EF'
-      - 'CA 🇨🇦 | @Raydikalx | 89EF75'
+      - 'CA 🇨🇦 | @Raydikalx | 02D161'
       - 'CA 🇨🇦 | @Raydikalx | 2C782A'
       - 'CA 🇨🇦 | @Raydikalx | 4C2057'
       - 'CA 🇨🇦 | @Raydikalx | 197ECD'
+      - 'CA 🇨🇦 | @Raydikalx | EAA472'
       - 'CA 🇨🇦 | @Raydikalx | 3ADBBD'
       - 'CA 🇨🇦 | @Raydikalx | C54722'
       - 'CA 🇨🇦 | @Raydikalx | 0F7BDF'
@@ -15541,45 +17004,58 @@ proxy-groups:
       - 'CA 🇨🇦 | @Raydikalx | 20FAC2'
       - 'CA 🇨🇦 | @Raydikalx | 586762'
       - 'CA 🇨🇦 | @Raydikalx | 61309C'
-      - 'CA 🇨🇦 | @Raydikalx | BFCAEB'
+      - 'CA 🇨🇦 | @Raydikalx | 5C4F59'
+      - 'CA 🇨🇦 | @Raydikalx | 1EE43B'
       - 'CA 🇨🇦 | @Raydikalx | 0E8758'
       - 'CA 🇨🇦 | @Raydikalx | B42005'
       - 'CA 🇨🇦 | @Raydikalx | 482644'
       - 'CA 🇨🇦 | @Raydikalx | ADA40F'
+      - 'CA 🇨🇦 | @Raydikalx | 042562'
       - 'CA 🇨🇦 | @Raydikalx | E79778'
+      - 'CA 🇨🇦 | @Raydikalx | 125076'
       - 'CA 🇨🇦 | @Raydikalx | 4790AB'
       - 'CA 🇨🇦 | @Raydikalx | 92FF0F'
       - 'CA 🇨🇦 | @Raydikalx | 13D8E6'
-      - 'CA 🇨🇦 | @Raydikalx | 504A22'
+      - 'CA 🇨🇦 | @Raydikalx | 3145C6'
       - 'CA 🇨🇦 | @Raydikalx | 9FB60E'
       - 'CA 🇨🇦 | @Raydikalx | F366EE'
       - 'CA 🇨🇦 | @Raydikalx | 6F2029'
       - 'CA 🇨🇦 | @Raydikalx | BC6A49'
       - 'CA 🇨🇦 | @Raydikalx | F3AADA'
       - 'CA 🇨🇦 | @Raydikalx | C156FB'
+      - 'CA 🇨🇦 | @Raydikalx | 2C3657'
       - 'CA 🇨🇦 | @Raydikalx | 400B03'
       - 'CA 🇨🇦 | @Raydikalx | 9051DE'
       - 'CA 🇨🇦 | @Raydikalx | AB0C75'
       - 'CA 🇨🇦 | @Raydikalx | F88A0D'
-      - 'CA 🇨🇦 | @Raydikalx | ED6F80'
+      - 'CA 🇨🇦 | @Raydikalx | EAEBF4'
       - 'CA 🇨🇦 | @Raydikalx | B8884C'
       - 'CA 🇨🇦 | @Raydikalx | 40FFF2'
       - 'CA 🇨🇦 | @Raydikalx | 4E3B1B'
-      - 'CA 🇨🇦 | @Raydikalx | 7B0531'
-      - 'CA 🇨🇦 | @Raydikalx | 2C1115'
+      - 'CA 🇨🇦 | @Raydikalx | EC5145'
+      - 'CA 🇨🇦 | @Raydikalx | 4179ED'
       - 'CA 🇨🇦 | @Raydikalx | 8F7F3B'
-      - 'FR 🇫🇷 | @Raydikalx | 5EEA17'
+      - 'FR 🇫🇷 | @Raydikalx | A6ECC7'
+      - 'FR 🇫🇷 | @Raydikalx | 408856'
       - 'CH 🇨🇭 | @Raydikalx | 9B44A0'
+      - 'UA 🇺🇦 | @Raydikalx | 8F9688'
       - 'UA 🇺🇦 | @Raydikalx | 6F7DA8'
       - 'PL 🇵🇱 | @Raydikalx | 5784BB'
       - 'PL 🇵🇱 | @Raydikalx | D376C5'
       - 'PL 🇵🇱 | @Raydikalx | A7862E'
+      - 'US 🇺🇸 | @Raydikalx | B2FA6D'
       - 'US 🇺🇸 | @Raydikalx | 6CA566'
       - 'US 🇺🇸 | @Raydikalx | E3B84E'
-      - 'GB 🇬🇧 | @Raydikalx | C4AC2A'
-      - 'GB 🇬🇧 | @Raydikalx | D40A79'
+      - 'GB 🇬🇧 | @Raydikalx | 597D19'
+      - 'GB 🇬🇧 | @Raydikalx | 536DCC'
+      - 'GB 🇬🇧 | @Raydikalx | CA9528'
+      - 'GB 🇬🇧 | @Raydikalx | D208A7'
+      - 'GB 🇬🇧 | @Raydikalx | FDB072'
+      - 'US 🇺🇸 | @Raydikalx | 7B24AD'
       - 'US 🇺🇸 | @Raydikalx | E43F34'
       - 'US 🇺🇸 | @Raydikalx | 7E8CF5'
+      - 'IT 🇮🇹 | @Raydikalx | BB37A6'
+      - 'IT 🇮🇹 | @Raydikalx | 711323'
       - 'IT 🇮🇹 | @Raydikalx | 396530'
       - 'IT 🇮🇹 | @Raydikalx | 335449'
       - 'IT 🇮🇹 | @Raydikalx | 0942A5'
@@ -15588,7 +17064,8 @@ proxy-groups:
       - 'IT 🇮🇹 | @Raydikalx | 38CF71'
       - 'IT 🇮🇹 | @Raydikalx | 74E3F7'
       - 'IT 🇮🇹 | @Raydikalx | 5242CD'
-      - 'IT 🇮🇹 | @Raydikalx | 433681'
+      - 'IT 🇮🇹 | @Raydikalx | 98D668'
+      - 'IT 🇮🇹 | @Raydikalx | F7ADA2'
       - 'IT 🇮🇹 | @Raydikalx | 1AEBC7'
       - 'IT 🇮🇹 | @Raydikalx | F7022F'
       - 'IT 🇮🇹 | @Raydikalx | F54B82'
@@ -15604,8 +17081,16 @@ proxy-groups:
       - 'IR 🇮🇷 | @Raydikalx | 659EB1'
       - 'US 🇺🇸 | @Raydikalx | CDF77B'
       - 'US 🇺🇸 | @Raydikalx | 78867C'
+      - 'US 🇺🇸 | @Raydikalx | 832B51'
+      - 'US 🇺🇸 | @Raydikalx | 6DFCFB'
       - 'US 🇺🇸 | @Raydikalx | 627F6C'
+      - 'US 🇺🇸 | @Raydikalx | A55F0C'
+      - 'PT 🇵🇹 | @Raydikalx | EA0868'
       - 'PT 🇵🇹 | @Raydikalx | F2D79D'
+      - 'PT 🇵🇹 | @Raydikalx | 6C6751'
+      - 'US 🇺🇸 | @Raydikalx | F4EE7D'
+      - 'US 🇺🇸 | @Raydikalx | 1F40BD'
+      - 'US 🇺🇸 | @Raydikalx | 30D206'
       - 'US 🇺🇸 | @Raydikalx | 68C0BA'
       - 'US 🇺🇸 | @Raydikalx | B0DDD5'
       - 'US 🇺🇸 | @Raydikalx | E221C8'
@@ -15625,19 +17110,31 @@ proxy-groups:
       - 'LV 🇱🇻 | @Raydikalx | B4C0E0'
       - 'NL 🇳🇱 | @Raydikalx | EF603F'
       - 'GB 🇬🇧 | @Raydikalx | CC7FE0'
+      - 'GB 🇬🇧 | @Raydikalx | 497DF8'
+      - 'GB 🇬🇧 | @Raydikalx | 2B0832'
+      - 'GB 🇬🇧 | @Raydikalx | C85FBF'
       - 'GB 🇬🇧 | @Raydikalx | E2E786'
+      - 'GB 🇬🇧 | @Raydikalx | 08BCB8'
       - 'GB 🇬🇧 | @Raydikalx | D9BB2A'
+      - 'GB 🇬🇧 | @Raydikalx | 0AC00B'
+      - 'GB 🇬🇧 | @Raydikalx | C7AFC4'
+      - 'GB 🇬🇧 | @Raydikalx | 63AE95'
       - 'GB 🇬🇧 | @Raydikalx | 5D2CFC'
       - 'GB 🇬🇧 | @Raydikalx | 052061'
       - 'US 🇺🇸 | @Raydikalx | D6EA2A'
+      - 'US 🇺🇸 | @Raydikalx | CE060E'
       - 'US 🇺🇸 | @Raydikalx | C887C1'
       - 'US 🇺🇸 | @Raydikalx | CB34B7'
+      - 'US 🇺🇸 | @Raydikalx | 33A15A'
+      - 'US 🇺🇸 | @Raydikalx | E3BD63'
+      - 'US 🇺🇸 | @Raydikalx | F9CD80'
       - 'US 🇺🇸 | @Raydikalx | FCDAF3'
       - 'US 🇺🇸 | @Raydikalx | 4D4536'
       - 'US 🇺🇸 | @Raydikalx | 7DE6C1'
       - 'DE 🇩🇪 | @Raydikalx | 2D8D35'
       - 'DE 🇩🇪 | @Raydikalx | 78DCAA'
       - 'US 🇺🇸 | @Raydikalx | D39876'
+      - 'US 🇺🇸 | @Raydikalx | 81157B'
       - 'US 🇺🇸 | @Raydikalx | 73F048'
       - 'US 🇺🇸 | @Raydikalx | B17628'
       - 'US 🇺🇸 | @Raydikalx | C7BFDC'
@@ -15646,6 +17143,8 @@ proxy-groups:
       - 'IR 🇮🇷 | @Raydikalx | 715642'
       - 'IR 🇮🇷 | @Raydikalx | 787533'
       - 'IR 🇮🇷 | @Raydikalx | 5DF408'
+      - 'SE 🇸🇪 | @Raydikalx | 0571A9'
+      - 'SE 🇸🇪 | @Raydikalx | 72CF3F'
       - 'US 🇺🇸 | @Raydikalx | 7223EB'
       - 'BE 🇧🇪 | @Raydikalx | 0784F2'
       - 'IT 🇮🇹 | @Raydikalx | 892745'
@@ -15656,7 +17155,10 @@ proxy-groups:
       - 'IT 🇮🇹 | @Raydikalx | BF63E2'
       - 'IT 🇮🇹 | @Raydikalx | 7C4F79'
       - 'IT 🇮🇹 | @Raydikalx | A5B8A2'
+      - 'IT 🇮🇹 | @Raydikalx | 58DADB'
+      - 'IT 🇮🇹 | @Raydikalx | EEDC91'
       - 'IT 🇮🇹 | @Raydikalx | 855363'
+      - 'IT 🇮🇹 | @Raydikalx | 7E215E'
       - 'US 🇺🇸 | @Raydikalx | 990761'
       - 'US 🇺🇸 | @Raydikalx | 48577E'
       - 'US 🇺🇸 | @Raydikalx | 4F30E9'
@@ -15670,15 +17172,18 @@ proxy-groups:
       - 'TM 🇹🇲 | @Raydikalx | 1FADC8'
       - 'TM 🇹🇲 | @Raydikalx | 7702B5'
       - 'TM 🇹🇲 | @Raydikalx | E21F63'
+      - 'TM 🇹🇲 | @Raydikalx | 7E5454'
       - 'TR 🇹🇷 | @Raydikalx | 58C2D1'
       - 'TR 🇹🇷 | @Raydikalx | 182864'
       - 'TR 🇹🇷 | @Raydikalx | D2997A'
       - 'US 🇺🇸 | @Raydikalx | 1ED5A9'
       - 'US 🇺🇸 | @Raydikalx | 2D5949'
       - 'US 🇺🇸 | @Raydikalx | C5EEAC'
+      - 'US 🇺🇸 | @Raydikalx | 2229AF'
       - 'US 🇺🇸 | @Raydikalx | 9A4654'
       - 'US 🇺🇸 | @Raydikalx | 6CAF1D'
       - 'US 🇺🇸 | @Raydikalx | C45143'
+      - 'US 🇺🇸 | @Raydikalx | 353E15'
       - 'US 🇺🇸 | @Raydikalx | 25C983'
       - 'US 🇺🇸 | @Raydikalx | 297696'
       - 'US 🇺🇸 | @Raydikalx | EF7207'
@@ -15688,11 +17193,14 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | 6FB0E6'
       - 'US 🇺🇸 | @Raydikalx | 8AA221'
       - 'US 🇺🇸 | @Raydikalx | 34A927'
+      - 'US 🇺🇸 | @Raydikalx | 0EBFE7'
       - 'PH 🇵🇭 | @Raydikalx | A98E44'
       - 'PH 🇵🇭 | @Raydikalx | 94A722'
       - 'US 🇺🇸 | @Raydikalx | 949343'
+      - 'US 🇺🇸 | @Raydikalx | F51CE4'
       - 'US 🇺🇸 | @Raydikalx | 5D4D1C'
       - 'DE 🇩🇪 | @Raydikalx | 282128'
+      - 'ZA 🇿🇦 | @Raydikalx | 282160'
       - 'ZA 🇿🇦 | @Raydikalx | C3F9EC'
       - 'ZA 🇿🇦 | @Raydikalx | 664A3B'
       - 'ZA 🇿🇦 | @Raydikalx | 30106D'
@@ -15711,12 +17219,16 @@ proxy-groups:
       - 'FR 🇫🇷 | @Raydikalx | 0B96A4'
       - 'CH 🇨🇭 | @Raydikalx | CE52AE'
       - 'CH 🇨🇭 | @Raydikalx | CADF89'
+      - 'US 🇺🇸 | @Raydikalx | 7A2A03'
+      - 'US 🇺🇸 | @Raydikalx | 4EE2D2'
       - 'JP 🇯🇵 | @Raydikalx | D8FADA'
       - 'JP 🇯🇵 | @Raydikalx | 078A2B'
       - 'JP 🇯🇵 | @Raydikalx | B951BD'
       - 'DE 🇩🇪 | @Raydikalx | EDD4C1'
       - 'DE 🇩🇪 | @Raydikalx | 7EBDB3'
       - 'DE 🇩🇪 | @Raydikalx | A4DDB9'
+      - 'US 🇺🇸 | @Raydikalx | 89803C'
+      - 'US 🇺🇸 | @Raydikalx | FAD140'
       - 'LV 🇱🇻 | @Raydikalx | 74E716'
       - 'LV 🇱🇻 | @Raydikalx | D039CE'
       - 'NL 🇳🇱 | @Raydikalx | 6168D9'
@@ -15726,7 +17238,11 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | 1AC7A9'
       - 'US 🇺🇸 | @Raydikalx | A0D0E3'
       - 'AT 🇦🇹 | @Raydikalx | 27BE8A'
+      - 'DK 🇩🇰 | @Raydikalx | 03193B'
+      - 'DK 🇩🇰 | @Raydikalx | 0D7EFB'
+      - 'IR 🇮🇷 | @Raydikalx | 416D26'
       - 'US 🇺🇸 | @Raydikalx | 07A172'
+      - 'US 🇺🇸 | @Raydikalx | 3457A8'
       - 'US 🇺🇸 | @Raydikalx | 5AD05D'
       - 'US 🇺🇸 | @Raydikalx | 36E963'
       - 'US 🇺🇸 | @Raydikalx | B0CF36'
@@ -15735,8 +17251,10 @@ proxy-groups:
       - 'FR 🇫🇷 | @Raydikalx | ACC6D2'
       - 'FR 🇫🇷 | @Raydikalx | 180B9F'
       - 'FR 🇫🇷 | @Raydikalx | 392197'
+      - 'US 🇺🇸 | @Raydikalx | F5D72C'
       - 'GB 🇬🇧 | @Raydikalx | 366559'
       - 'GB 🇬🇧 | @Raydikalx | 24AD1C'
+      - 'GB 🇬🇧 | @Raydikalx | 17A7E3'
       - 'GB 🇬🇧 | @Raydikalx | 9A67A7'
       - 'US 🇺🇸 | @Raydikalx | 13150F'
       - 'US 🇺🇸 | @Raydikalx | 118CA6'
@@ -15745,6 +17263,7 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | C4BCDC'
       - 'US 🇺🇸 | @Raydikalx | 8DF3E8'
       - 'US 🇺🇸 | @Raydikalx | 73F883'
+      - 'US 🇺🇸 | @Raydikalx | 1107B5'
       - 'US 🇺🇸 | @Raydikalx | 78AA62'
       - 'US 🇺🇸 | @Raydikalx | 734545'
       - 'US 🇺🇸 | @Raydikalx | 7F0308'
@@ -15762,10 +17281,11 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | D610B2'
       - 'US 🇺🇸 | @Raydikalx | 144CCC'
       - 'US 🇺🇸 | @Raydikalx | A15F82'
-      - 'US 🇺🇸 | @Raydikalx | 66919B'
+      - 'US 🇺🇸 | @Raydikalx | 788213'
       - 'US 🇺🇸 | @Raydikalx | 377EA9'
       - 'US 🇺🇸 | @Raydikalx | DCB5F8'
       - 'US 🇺🇸 | @Raydikalx | 68FFE4'
+      - 'US 🇺🇸 | @Raydikalx | F15BB7'
       - 'US 🇺🇸 | @Raydikalx | 7A8053'
       - 'US 🇺🇸 | @Raydikalx | 1B677E'
       - 'US 🇺🇸 | @Raydikalx | 7DCC51'
@@ -15779,6 +17299,8 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | FF6E69'
       - 'US 🇺🇸 | @Raydikalx | 6FB809'
       - 'US 🇺🇸 | @Raydikalx | 808BE1'
+      - 'US 🇺🇸 | @Raydikalx | 27CE50'
+      - 'US 🇺🇸 | @Raydikalx | 293A56'
       - 'US 🇺🇸 | @Raydikalx | CD665D'
       - 'US 🇺🇸 | @Raydikalx | 66DB0A'
       - 'US 🇺🇸 | @Raydikalx | 12AFDB'
@@ -15786,63 +17308,81 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | 27A9A0'
       - 'US 🇺🇸 | @Raydikalx | A7A289'
       - 'US 🇺🇸 | @Raydikalx | 958925'
+      - 'US 🇺🇸 | @Raydikalx | 71D445'
       - 'US 🇺🇸 | @Raydikalx | E0A294'
+      - 'US 🇺🇸 | @Raydikalx | AB324F'
       - 'US 🇺🇸 | @Raydikalx | 109E60'
       - 'US 🇺🇸 | @Raydikalx | 1DDDAA'
+      - 'US 🇺🇸 | @Raydikalx | 306C2D'
+      - 'US 🇺🇸 | @Raydikalx | 1794C4'
       - 'US 🇺🇸 | @Raydikalx | 9BD016'
       - 'US 🇺🇸 | @Raydikalx | C76DBE'
       - 'US 🇺🇸 | @Raydikalx | 579EF2'
       - 'US 🇺🇸 | @Raydikalx | 3DE3C6'
       - 'US 🇺🇸 | @Raydikalx | D35007'
       - 'US 🇺🇸 | @Raydikalx | 38BA77'
+      - 'US 🇺🇸 | @Raydikalx | 93B5B5'
       - 'US 🇺🇸 | @Raydikalx | E72826'
-      - 'US 🇺🇸 | @Raydikalx | 21A9AD'
+      - 'US 🇺🇸 | @Raydikalx | 07479B'
       - 'US 🇺🇸 | @Raydikalx | DD0E31'
       - 'US 🇺🇸 | @Raydikalx | 0261F7'
       - 'US 🇺🇸 | @Raydikalx | C41F3B'
       - 'US 🇺🇸 | @Raydikalx | E0DF21'
-      - 'US 🇺🇸 | @Raydikalx | 4D405A'
+      - 'US 🇺🇸 | @Raydikalx | 018BB4'
       - 'US 🇺🇸 | @Raydikalx | DB0D06'
+      - 'US 🇺🇸 | @Raydikalx | 29B844'
+      - 'US 🇺🇸 | @Raydikalx | CE28DF'
       - 'US 🇺🇸 | @Raydikalx | 68875F'
       - 'US 🇺🇸 | @Raydikalx | 83CF88'
+      - 'US 🇺🇸 | @Raydikalx | 5A4915'
       - 'US 🇺🇸 | @Raydikalx | AC206B'
       - 'US 🇺🇸 | @Raydikalx | E061C8'
       - 'US 🇺🇸 | @Raydikalx | AEEC94'
+      - 'US 🇺🇸 | @Raydikalx | 7D19C3'
+      - 'US 🇺🇸 | @Raydikalx | 8838C7'
       - 'US 🇺🇸 | @Raydikalx | F9D8BB'
       - 'US 🇺🇸 | @Raydikalx | 0EDA93'
+      - 'US 🇺🇸 | @Raydikalx | 382529'
       - 'DE 🇩🇪 | @Raydikalx | FEF726'
       - 'DE 🇩🇪 | @Raydikalx | 4E2A76'
+      - 'SE 🇸🇪 | @Raydikalx | 5FDE7D'
+      - 'SE 🇸🇪 | @Raydikalx | B03CB1'
       - 'SE 🇸🇪 | @Raydikalx | 82185D'
       - 'LV 🇱🇻 | @Raydikalx | 414A2E'
+      - 'US 🇺🇸 | @Raydikalx | E7491E'
       - 'US 🇺🇸 | @Raydikalx | 177014'
       - 'US 🇺🇸 | @Raydikalx | 872500'
       - 'US 🇺🇸 | @Raydikalx | 6903E0'
-      - 'US 🇺🇸 | @Raydikalx | 7D0DC0'
-      - 'US 🇺🇸 | @Raydikalx | 288CDE'
+      - 'US 🇺🇸 | @Raydikalx | A3B3C3'
+      - 'US 🇺🇸 | @Raydikalx | A934F1'
       - 'US 🇺🇸 | @Raydikalx | 81AE57'
       - 'US 🇺🇸 | @Raydikalx | 3933D2'
       - 'US 🇺🇸 | @Raydikalx | C21F47'
+      - 'US 🇺🇸 | @Raydikalx | 0FBDBB'
       - 'US 🇺🇸 | @Raydikalx | B65934'
-      - 'US 🇺🇸 | @Raydikalx | 679B63'
-      - 'US 🇺🇸 | @Raydikalx | F8F1C8'
-      - 'US 🇺🇸 | @Raydikalx | AE93E1'
+      - 'US 🇺🇸 | @Raydikalx | 7B55BF'
+      - 'US 🇺🇸 | @Raydikalx | 99E20C'
+      - 'US 🇺🇸 | @Raydikalx | 5F6EF5'
       - 'US 🇺🇸 | @Raydikalx | E5AC5C'
       - 'US 🇺🇸 | @Raydikalx | 9EC9B4'
-      - 'US 🇺🇸 | @Raydikalx | 3E876A'
+      - 'US 🇺🇸 | @Raydikalx | 5502C0'
       - 'US 🇺🇸 | @Raydikalx | EC8895'
+      - 'US 🇺🇸 | @Raydikalx | 47B16B'
       - 'US 🇺🇸 | @Raydikalx | 7A219D'
       - 'US 🇺🇸 | @Raydikalx | 4FFA5C'
       - 'US 🇺🇸 | @Raydikalx | C66066'
+      - 'US 🇺🇸 | @Raydikalx | 6BE2F3'
       - 'US 🇺🇸 | @Raydikalx | 9DE0D1'
       - 'US 🇺🇸 | @Raydikalx | 9107E5'
       - 'US 🇺🇸 | @Raydikalx | BEE0BE'
       - 'US 🇺🇸 | @Raydikalx | 81FE01'
+      - 'US 🇺🇸 | @Raydikalx | 6EDBE8'
       - 'US 🇺🇸 | @Raydikalx | 7A40FB'
       - 'US 🇺🇸 | @Raydikalx | 5D74E0'
       - 'US 🇺🇸 | @Raydikalx | D3FD38'
       - 'US 🇺🇸 | @Raydikalx | D96C1F'
       - 'US 🇺🇸 | @Raydikalx | 7EB809'
-      - 'US 🇺🇸 | @Raydikalx | 450C4D'
+      - 'US 🇺🇸 | @Raydikalx | EF09A0'
       - 'US 🇺🇸 | @Raydikalx | 024B65'
       - 'US 🇺🇸 | @Raydikalx | 59D57B'
       - 'US 🇺🇸 | @Raydikalx | D0F1D3'
@@ -15858,8 +17398,8 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | B673D5'
       - 'US 🇺🇸 | @Raydikalx | 57B4E8'
       - 'US 🇺🇸 | @Raydikalx | D32F34'
-      - 'US 🇺🇸 | @Raydikalx | 30CB29'
-      - 'US 🇺🇸 | @Raydikalx | 364319'
+      - 'US 🇺🇸 | @Raydikalx | F61CBD'
+      - 'US 🇺🇸 | @Raydikalx | 4692B3'
       - 'US 🇺🇸 | @Raydikalx | 8B0F45'
       - 'US 🇺🇸 | @Raydikalx | 72EE3F'
       - 'US 🇺🇸 | @Raydikalx | B9C130'
@@ -15868,6 +17408,7 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | 0FF398'
       - 'US 🇺🇸 | @Raydikalx | 94351B'
       - 'US 🇺🇸 | @Raydikalx | 936931'
+      - 'US 🇺🇸 | @Raydikalx | F1500A'
       - 'US 🇺🇸 | @Raydikalx | F4829E'
       - 'NL 🇳🇱 | @Raydikalx | D31478'
       - 'FR 🇫🇷 | @Raydikalx | CCA9A2'
@@ -15896,27 +17437,31 @@ proxy-groups:
       - 'DE 🇩🇪 | @Raydikalx | 5C9940'
       - 'JP 🇯🇵 | @Raydikalx | A3BFC9'
       - 'JP 🇯🇵 | @Raydikalx | 5DF304'
+      - 'US 🇺🇸 | @Raydikalx | 8340AE'
       - 'US 🇺🇸 | @Raydikalx | 458987'
       - 'DE 🇩🇪 | @Raydikalx | 8D0A5B'
+      - 'DE 🇩🇪 | @Raydikalx | D75AF9'
       - 'DE 🇩🇪 | @Raydikalx | 1AABD6'
       - 'NZ 🇳🇿 | @Raydikalx | 200F16'
       - 'SE 🇸🇪 | @Raydikalx | 6B1DFA'
+      - 'SE 🇸🇪 | @Raydikalx | FEA7E6'
+      - 'SE 🇸🇪 | @Raydikalx | 10F70F'
       - 'SE 🇸🇪 | @Raydikalx | A34923'
       - 'SE 🇸🇪 | @Raydikalx | 98E112'
       - 'US 🇺🇸 | @Raydikalx | FC663E'
       - 'DE 🇩🇪 | @Raydikalx | B76536'
       - 'DE 🇩🇪 | @Raydikalx | 3FC82A'
       - 'DE 🇩🇪 | @Raydikalx | 0BF49E'
-      - 'DE 🇩🇪 | @Raydikalx | 97B281'
+      - 'DE 🇩🇪 | @Raydikalx | C59226'
       - 'DE 🇩🇪 | @Raydikalx | 7806C2'
       - 'DE 🇩🇪 | @Raydikalx | 94DB0F'
       - 'DE 🇩🇪 | @Raydikalx | 0505E9'
       - 'DE 🇩🇪 | @Raydikalx | F4BF07'
       - 'DE 🇩🇪 | @Raydikalx | 5479C1'
-      - 'DE 🇩🇪 | @Raydikalx | C67F3B'
+      - 'DE 🇩🇪 | @Raydikalx | 15D143'
       - 'DE 🇩🇪 | @Raydikalx | 4B29DC'
       - 'DE 🇩🇪 | @Raydikalx | 505098'
-      - 'DE 🇩🇪 | @Raydikalx | CAD9C2'
+      - 'DE 🇩🇪 | @Raydikalx | FBE599'
       - 'DE 🇩🇪 | @Raydikalx | 3E036B'
       - 'DE 🇩🇪 | @Raydikalx | 84E2D1'
       - 'DE 🇩🇪 | @Raydikalx | 6C2D47'
@@ -15927,12 +17472,15 @@ proxy-groups:
       - 'DE 🇩🇪 | @Raydikalx | 61B298'
       - 'DE 🇩🇪 | @Raydikalx | 96AB36'
       - 'DE 🇩🇪 | @Raydikalx | 629ABD'
+      - 'DE 🇩🇪 | @Raydikalx | CF0EAC'
       - 'DE 🇩🇪 | @Raydikalx | 73C5AB'
       - 'DE 🇩🇪 | @Raydikalx | FAC30C'
+      - 'DE 🇩🇪 | @Raydikalx | 0545FD'
       - 'DE 🇩🇪 | @Raydikalx | 788FC3'
       - 'DE 🇩🇪 | @Raydikalx | D27A46'
       - 'DE 🇩🇪 | @Raydikalx | C5FB8C'
       - 'DE 🇩🇪 | @Raydikalx | E78B07'
+      - 'DE 🇩🇪 | @Raydikalx | 4F8A43'
       - 'DE 🇩🇪 | @Raydikalx | 0484DE'
       - 'DE 🇩🇪 | @Raydikalx | FB67CF'
       - 'DE 🇩🇪 | @Raydikalx | 54C4BC'
@@ -15946,6 +17494,7 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | 954BA4'
       - 'US 🇺🇸 | @Raydikalx | CBDBC4'
       - 'US 🇺🇸 | @Raydikalx | 42200B'
+      - 'US 🇺🇸 | @Raydikalx | BEC391'
       - 'US 🇺🇸 | @Raydikalx | B978C9'
       - 'US 🇺🇸 | @Raydikalx | C9C75A'
       - 'US 🇺🇸 | @Raydikalx | F2F467'
@@ -15954,9 +17503,14 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | BA6C21'
       - 'US 🇺🇸 | @Raydikalx | 3CE65E'
       - 'US 🇺🇸 | @Raydikalx | 4D96B4'
+      - 'US 🇺🇸 | @Raydikalx | 2E6120'
+      - 'US 🇺🇸 | @Raydikalx | 88BA62'
       - 'US 🇺🇸 | @Raydikalx | 2DB3E4'
+      - 'US 🇺🇸 | @Raydikalx | 53A4E5'
       - 'US 🇺🇸 | @Raydikalx | AE6187'
+      - 'US 🇺🇸 | @Raydikalx | 86CE23'
       - 'US 🇺🇸 | @Raydikalx | 6E08D1'
+      - 'US 🇺🇸 | @Raydikalx | 465C44'
       - 'US 🇺🇸 | @Raydikalx | E9121C'
       - 'US 🇺🇸 | @Raydikalx | A3D69D'
       - 'US 🇺🇸 | @Raydikalx | E5B171'
@@ -15979,6 +17533,7 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | E1DD51'
       - 'US 🇺🇸 | @Raydikalx | 3952FA'
       - 'US 🇺🇸 | @Raydikalx | 5B4AA5'
+      - 'US 🇺🇸 | @Raydikalx | 4F2FB0'
       - 'US 🇺🇸 | @Raydikalx | D8DA40'
       - 'US 🇺🇸 | @Raydikalx | F1E4E1'
       - 'US 🇺🇸 | @Raydikalx | 82FDF6'
@@ -15987,6 +17542,8 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | 983431'
       - 'US 🇺🇸 | @Raydikalx | A4CB7B'
       - 'US 🇺🇸 | @Raydikalx | D22845'
+      - 'US 🇺🇸 | @Raydikalx | 07A8EC'
+      - 'US 🇺🇸 | @Raydikalx | A43D72'
       - 'US 🇺🇸 | @Raydikalx | 964D85'
       - 'US 🇺🇸 | @Raydikalx | 2CD729'
       - 'US 🇺🇸 | @Raydikalx | F22AAB'
@@ -15995,6 +17552,7 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | A3FE29'
       - 'US 🇺🇸 | @Raydikalx | 39879A'
       - 'US 🇺🇸 | @Raydikalx | 494D00'
+      - 'US 🇺🇸 | @Raydikalx | 469B04'
       - 'US 🇺🇸 | @Raydikalx | C399B8'
       - 'US 🇺🇸 | @Raydikalx | FAB3DE'
       - 'US 🇺🇸 | @Raydikalx | CBC03C'
@@ -16005,24 +17563,30 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | 0F2109'
       - 'US 🇺🇸 | @Raydikalx | 611AF4'
       - 'US 🇺🇸 | @Raydikalx | 0455DB'
+      - 'US 🇺🇸 | @Raydikalx | CC4D57'
       - 'US 🇺🇸 | @Raydikalx | 17A2DB'
-      - 'US 🇺🇸 | @Raydikalx | 3DD0B2'
+      - 'US 🇺🇸 | @Raydikalx | 1BC8F4'
       - 'US 🇺🇸 | @Raydikalx | EF07F8'
       - 'US 🇺🇸 | @Raydikalx | EF18BF'
       - 'US 🇺🇸 | @Raydikalx | 495BD0'
       - 'US 🇺🇸 | @Raydikalx | BC94CF'
+      - 'US 🇺🇸 | @Raydikalx | 98C6E0'
+      - 'US 🇺🇸 | @Raydikalx | 7F2C1D'
       - 'US 🇺🇸 | @Raydikalx | 7E0F96'
+      - 'US 🇺🇸 | @Raydikalx | AC57AD'
       - 'US 🇺🇸 | @Raydikalx | 36ECCC'
       - 'US 🇺🇸 | @Raydikalx | CDDF45'
       - 'US 🇺🇸 | @Raydikalx | 5266F0'
       - 'US 🇺🇸 | @Raydikalx | F81300'
       - 'US 🇺🇸 | @Raydikalx | B54E63'
-      - 'US 🇺🇸 | @Raydikalx | 58FCB8'
+      - 'US 🇺🇸 | @Raydikalx | D134A3'
       - 'US 🇺🇸 | @Raydikalx | CAD024'
+      - 'US 🇺🇸 | @Raydikalx | 192641'
+      - 'US 🇺🇸 | @Raydikalx | FC4210'
       - 'SE 🇸🇪 | @Raydikalx | CD2072'
       - 'CO 🇨🇴 | @Raydikalx | 26F0D0'
       - 'CO 🇨🇴 | @Raydikalx | 838C2A'
-      - 'US 🇺🇸 | @Raydikalx | DD3FC6'
+      - 'US 🇺🇸 | @Raydikalx | E1C56F'
       - 'US 🇺🇸 | @Raydikalx | 202D34'
       - 'US 🇺🇸 | @Raydikalx | 237D3C'
       - 'DE 🇩🇪 | @Raydikalx | 2AA040'
@@ -16032,36 +17596,45 @@ proxy-groups:
       - 'FR 🇫🇷 | @Raydikalx | EA3DE5'
       - 'IL 🇮🇱 | @Raydikalx | D86BC3'
       - 'ES 🇪🇸 | @Raydikalx | 2BCDC9'
+      - 'ES 🇪🇸 | @Raydikalx | 864236'
       - 'FR 🇫🇷 | @Raydikalx | FED4F2'
       - 'IT 🇮🇹 | @Raydikalx | 194646'
       - 'IT 🇮🇹 | @Raydikalx | 4E4DA1'
-      - 'US 🇺🇸 | @Raydikalx | 586F83'
-      - 'US 🇺🇸 | @Raydikalx | AF4349'
-      - 'US 🇺🇸 | @Raydikalx | 980A77'
-      - 'GB 🇬🇧 | @Raydikalx | 488A98'
+      - 'US 🇺🇸 | @Raydikalx | 7BCBDE'
+      - 'US 🇺🇸 | @Raydikalx | 7B9B52'
+      - 'US 🇺🇸 | @Raydikalx | 1DC328'
+      - 'GB 🇬🇧 | @Raydikalx | CA7E1F'
+      - 'GB 🇬🇧 | @Raydikalx | EA1CB6'
       - 'GB 🇬🇧 | @Raydikalx | C94455'
       - 'GB 🇬🇧 | @Raydikalx | 11B223'
       - 'GB 🇬🇧 | @Raydikalx | 0F42E1'
       - 'GB 🇬🇧 | @Raydikalx | D1C253'
+      - 'GB 🇬🇧 | @Raydikalx | DA7E8D'
+      - 'GB 🇬🇧 | @Raydikalx | E8B3F7'
       - 'GB 🇬🇧 | @Raydikalx | 0BF589'
       - 'BE 🇧🇪 | @Raydikalx | 884123'
       - 'BE 🇧🇪 | @Raydikalx | 200BED'
       - 'BE 🇧🇪 | @Raydikalx | B2812E'
+      - 'BE 🇧🇪 | @Raydikalx | 2FD2B8'
       - 'BE 🇧🇪 | @Raydikalx | 89308E'
       - 'BE 🇧🇪 | @Raydikalx | 0A59AF'
       - 'BE 🇧🇪 | @Raydikalx | FD3050'
+      - 'BE 🇧🇪 | @Raydikalx | 53024D'
       - 'BE 🇧🇪 | @Raydikalx | 115363'
       - 'BE 🇧🇪 | @Raydikalx | 41896B'
       - 'BE 🇧🇪 | @Raydikalx | B1A5A7'
       - 'BE 🇧🇪 | @Raydikalx | E690B2'
+      - 'BE 🇧🇪 | @Raydikalx | E3AD9F'
+      - 'BE 🇧🇪 | @Raydikalx | 159C5A'
       - 'BE 🇧🇪 | @Raydikalx | AFC8C5'
       - 'BE 🇧🇪 | @Raydikalx | 5CD543'
+      - 'BE 🇧🇪 | @Raydikalx | 77913C'
       - 'BE 🇧🇪 | @Raydikalx | EA03AD'
       - 'BE 🇧🇪 | @Raydikalx | D18FA1'
       - 'BE 🇧🇪 | @Raydikalx | BB030D'
       - 'BE 🇧🇪 | @Raydikalx | 6AD386'
       - 'BE 🇧🇪 | @Raydikalx | 6D880F'
-      - 'BE 🇧🇪 | @Raydikalx | A839CC'
+      - 'BE 🇧🇪 | @Raydikalx | AB56FB'
       - 'BE 🇧🇪 | @Raydikalx | 68707A'
       - 'BE 🇧🇪 | @Raydikalx | CFDC9D'
       - 'BE 🇧🇪 | @Raydikalx | 241EC6'
@@ -16080,21 +17653,26 @@ proxy-groups:
       - 'GB 🇬🇧 | @Raydikalx | 0F78C8'
       - 'GB 🇬🇧 | @Raydikalx | 116664'
       - 'GB 🇬🇧 | @Raydikalx | 24FD97'
+      - 'GB 🇬🇧 | @Raydikalx | 146938'
       - 'GB 🇬🇧 | @Raydikalx | B6C54F'
       - 'GB 🇬🇧 | @Raydikalx | F1CFB4'
       - 'GB 🇬🇧 | @Raydikalx | F0E674'
-      - 'GB 🇬🇧 | @Raydikalx | FA1873'
+      - 'GB 🇬🇧 | @Raydikalx | 33F2A3'
       - 'GB 🇬🇧 | @Raydikalx | 9C5DDD'
       - 'GB 🇬🇧 | @Raydikalx | D56D71'
       - 'GB 🇬🇧 | @Raydikalx | 1C01E4'
-      - 'GB 🇬🇧 | @Raydikalx | C3C29D'
+      - 'GB 🇬🇧 | @Raydikalx | 980C03'
       - 'GB 🇬🇧 | @Raydikalx | 4B26D1'
+      - 'GB 🇬🇧 | @Raydikalx | 5C3339'
+      - 'GB 🇬🇧 | @Raydikalx | D7CA35'
       - 'GB 🇬🇧 | @Raydikalx | CB02A5'
       - 'GB 🇬🇧 | @Raydikalx | 7F4AEB'
+      - 'GB 🇬🇧 | @Raydikalx | A4DDDD'
       - 'GB 🇬🇧 | @Raydikalx | 08C4BD'
       - 'GB 🇬🇧 | @Raydikalx | 4A8CCD'
       - 'GB 🇬🇧 | @Raydikalx | B61B55'
       - 'GB 🇬🇧 | @Raydikalx | 2C75B3'
+      - 'GB 🇬🇧 | @Raydikalx | 18DA90'
       - 'GB 🇬🇧 | @Raydikalx | 9B90FF'
       - 'GB 🇬🇧 | @Raydikalx | 114DB8'
       - 'GB 🇬🇧 | @Raydikalx | 263E4C'
@@ -16112,7 +17690,9 @@ proxy-groups:
       - 'BG 🇧🇬 | @Raydikalx | 200CEA'
       - 'BG 🇧🇬 | @Raydikalx | 8B07C2'
       - 'BG 🇧🇬 | @Raydikalx | 4A1175'
+      - 'BG 🇧🇬 | @Raydikalx | BFD21F'
       - 'NL 🇳🇱 | @Raydikalx | 1394ED'
+      - 'NL 🇳🇱 | @Raydikalx | DD73CD'
       - 'NL 🇳🇱 | @Raydikalx | 8B6603'
       - 'NL 🇳🇱 | @Raydikalx | 32D5B8'
       - 'NL 🇳🇱 | @Raydikalx | 6FDC39'
@@ -16124,7 +17704,9 @@ proxy-groups:
       - 'NO 🇳🇴 | @Raydikalx | 28AEF7'
       - 'PE 🇵🇪 | @Raydikalx | DCF176'
       - 'PE 🇵🇪 | @Raydikalx | 9AFD98'
+      - 'HR 🇭🇷 | @Raydikalx | 4B7272'
       - 'HR 🇭🇷 | @Raydikalx | 90A282'
+      - 'HR 🇭🇷 | @Raydikalx | 143C5E'
       - 'JP 🇯🇵 | @Raydikalx | 4F96DD'
       - 'JP 🇯🇵 | @Raydikalx | 44F403'
       - 'JP 🇯🇵 | @Raydikalx | CAB23B'
@@ -16133,10 +17715,12 @@ proxy-groups:
       - 'JP 🇯🇵 | @Raydikalx | 97C064'
       - 'JP 🇯🇵 | @Raydikalx | 242EDF'
       - 'JP 🇯🇵 | @Raydikalx | 4323FD'
+      - 'GR 🇬🇷 | @Raydikalx | D64928'
       - 'GR 🇬🇷 | @Raydikalx | 0A3D68'
       - 'US 🇺🇸 | @Raydikalx | 9AFEF1'
       - 'PL 🇵🇱 | @Raydikalx | F03DD8'
-      - 'NO 🇳🇴 | @Raydikalx | AD770C'
+      - 'NO 🇳🇴 | @Raydikalx | F47551'
+      - 'NO 🇳🇴 | @Raydikalx | DF0536'
       - 'NO 🇳🇴 | @Raydikalx | D10B7E'
       - 'NL 🇳🇱 | @Raydikalx | FE5DBB'
       - 'DE 🇩🇪 | @Raydikalx | 97CA8C'
@@ -16147,22 +17731,26 @@ proxy-groups:
       - 'TR 🇹🇷 | @Raydikalx | B06001'
       - 'TR 🇹🇷 | @Raydikalx | D44C25'
       - 'TR 🇹🇷 | @Raydikalx | 21490D'
-      - 'HU 🇭🇺 | @Raydikalx | 9F15C8'
+      - 'HU 🇭🇺 | @Raydikalx | 080490'
+      - 'HU 🇭🇺 | @Raydikalx | DDE38B'
       - 'ID 🇮🇩 | @Raydikalx | CF36D4'
       - 'ID 🇮🇩 | @Raydikalx | 1A676E'
+      - 'US 🇺🇸 | @Raydikalx | A6FBEB'
       - 'US 🇺🇸 | @Raydikalx | D8C0DB'
       - 'LV 🇱🇻 | @Raydikalx | 033AFD'
       - 'LV 🇱🇻 | @Raydikalx | D5BD11'
+      - 'LV 🇱🇻 | @Raydikalx | 1B3D07'
       - 'LV 🇱🇻 | @Raydikalx | 8C0AE1'
       - 'GB 🇬🇧 | @Raydikalx | 5AD8D6'
       - 'GB 🇬🇧 | @Raydikalx | 30C02F'
       - 'GB 🇬🇧 | @Raydikalx | AF4A32'
       - 'GB 🇬🇧 | @Raydikalx | A8D79E'
-      - 'GB 🇬🇧 | @Raydikalx | 9C1DA9'
+      - 'GB 🇬🇧 | @Raydikalx | ED13AE'
       - 'GB 🇬🇧 | @Raydikalx | 725779'
       - 'GB 🇬🇧 | @Raydikalx | AA3A4A'
-      - 'GB 🇬🇧 | @Raydikalx | 70B6C9'
+      - 'GB 🇬🇧 | @Raydikalx | 3331B6'
       - 'GB 🇬🇧 | @Raydikalx | A6B09E'
+      - 'GB 🇬🇧 | @Raydikalx | E395E5'
       - 'GB 🇬🇧 | @Raydikalx | 06C93F'
       - 'GB 🇬🇧 | @Raydikalx | BB898E'
       - 'GB 🇬🇧 | @Raydikalx | 7E97BD'
@@ -16170,12 +17758,16 @@ proxy-groups:
       - 'GB 🇬🇧 | @Raydikalx | 0D64C7'
       - 'GB 🇬🇧 | @Raydikalx | D40893'
       - 'HK 🇭🇰 | @Raydikalx | 01F06C'
+      - 'EG 🇪🇬 | @Raydikalx | A802BE'
+      - 'EG 🇪🇬 | @Raydikalx | 6F301F'
       - 'EG 🇪🇬 | @Raydikalx | 8012D2'
       - 'EG 🇪🇬 | @Raydikalx | 06CBE8'
       - 'FR 🇫🇷 | @Raydikalx | BD1E4C'
+      - 'FR 🇫🇷 | @Raydikalx | 64FEE7'
       - 'LT 🇱🇹 | @Raydikalx | 67B439'
       - 'LT 🇱🇹 | @Raydikalx | 86D682'
       - 'RS 🇷🇸 | @Raydikalx | E94120'
+      - 'RS 🇷🇸 | @Raydikalx | FFCE1D'
       - 'RS 🇷🇸 | @Raydikalx | 6A06D1'
       - 'NL 🇳🇱 | @Raydikalx | 76A9DC'
       - 'NL 🇳🇱 | @Raydikalx | 0283D1'
@@ -16194,6 +17786,7 @@ proxy-groups:
       - 'CZ 🇨🇿 | @Raydikalx | 43EEC0'
       - 'TR 🇹🇷 | @Raydikalx | B9BF01'
       - 'US 🇺🇸 | @Raydikalx | 165BCF'
+      - 'US 🇺🇸 | @Raydikalx | E4BF64'
       - 'TR 🇹🇷 | @Raydikalx | 21A83E'
       - 'TR 🇹🇷 | @Raydikalx | 850E96'
       - 'TR 🇹🇷 | @Raydikalx | 8C5AA3'
@@ -16218,10 +17811,13 @@ proxy-groups:
       - 'JP 🇯🇵 | @Raydikalx | 1BC704'
       - 'IR 🇮🇷 | @Raydikalx | A3C311'
       - 'LK 🇱🇰 | @Raydikalx | 48E6ED'
+      - 'LK 🇱🇰 | @Raydikalx | DD676A'
+      - 'LK 🇱🇰 | @Raydikalx | 11AF72'
       - 'NL 🇳🇱 | @Raydikalx | 33B6FD'
       - 'NL 🇳🇱 | @Raydikalx | 44135A'
       - 'NL 🇳🇱 | @Raydikalx | 4C7930'
       - 'NL 🇳🇱 | @Raydikalx | 8830CA'
+      - 'NL 🇳🇱 | @Raydikalx | 6981D1'
       - 'NL 🇳🇱 | @Raydikalx | 6427BD'
       - 'NL 🇳🇱 | @Raydikalx | AF3014'
       - 'NL 🇳🇱 | @Raydikalx | CFAA36'
@@ -16252,6 +17848,7 @@ proxy-groups:
       - 'DE 🇩🇪 | @Raydikalx | 07528F'
       - 'FR 🇫🇷 | @Raydikalx | FC3EC2'
       - 'TR 🇹🇷 | @Raydikalx | 3314AF'
+      - 'TR 🇹🇷 | @Raydikalx | 393AF9'
       - 'JP 🇯🇵 | @Raydikalx | 34233A'
       - 'DE 🇩🇪 | @Raydikalx | 8886C7'
       - 'JP 🇯🇵 | @Raydikalx | 983E0F'
@@ -16307,10 +17904,12 @@ proxy-groups:
       - 'SE 🇸🇪 | @Raydikalx | A4FE74'
       - 'SK 🇸🇰 | @Raydikalx | E5EEFF'
       - 'SK 🇸🇰 | @Raydikalx | 27C303'
+      - 'TJ 🇹🇯 | @Raydikalx | 14A546'
       - 'TM 🇹🇲 | @Raydikalx | 966C54'
       - 'US 🇺🇸 | @Raydikalx | 3A02B2'
       - 'TR 🇹🇷 | @Raydikalx | E34155'
       - 'JP 🇯🇵 | @Raydikalx | 281A21'
+      - 'DE 🇩🇪 | @Raydikalx | A5E934'
       - 'PL 🇵🇱 | @Raydikalx | B10A60'
       - 'JP 🇯🇵 | @Raydikalx | AE658E'
       - 'JP 🇯🇵 | @Raydikalx | E711F8'
