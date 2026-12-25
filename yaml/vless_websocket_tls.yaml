@@ -1,58 +1,4 @@
 proxies:
-  - name: 'RU 🇷🇺 | @Raydikalx | 9E787B'
-    type: vless
-    server: '91.215.42.128'
-    port: 443
-    uuid: '00000000-0000-0001-0000-000000000000'
-    network: ws
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    alpn:
-      - 'http/1.1'
-    client-fingerprint: 'chrome'
-    ws-opts:
-      path: '/session-ws'
-      headers:
-        Host: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'RU 🇷🇺 | @Raydikalx | 8028FB'
-    type: vless
-    server: 'cdn.dobrotogether.fun'
-    port: 443
-    uuid: '00000000-0000-0001-0000-000000000000'
-    network: ws
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    alpn:
-      - 'http/1.1'
-    client-fingerprint: 'chrome'
-    ws-opts:
-      path: '/session-ws'
-      headers:
-        Host: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
-  - name: 'RU 🇷🇺 | @Raydikalx | D01626'
-    type: vless
-    server: 'cdn.playremote.stream'
-    port: 443
-    uuid: '00000000-0000-0001-0000-000000000000'
-    network: ws
-    udp: true
-    tls: true
-    skip-cert-verify: true
-    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-    alpn:
-      - 'http/1.1'
-    client-fingerprint: 'chrome'
-    ws-opts:
-      path: '/session-ws'
-      headers:
-        Host: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
-
   - name: 'JP 🇯🇵 | @Raydikalx | 2CA418'
     type: vless
     server: '107.191.53.86'
@@ -9370,7 +9316,7 @@ proxies:
       headers:
         Host: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | 3C91BA'
+  - name: 'CA 🇨🇦 | @Raydikalx | 3C91BA'
     type: vless
     server: 'cdn.jsdelivr.net'
     port: 443
@@ -13266,6 +13212,24 @@ proxies:
       headers:
         Host: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
+  - name: 'US 🇺🇸 | @Raydikalx | F162EF'
+    type: vless
+    server: 'news.zoom.us'
+    port: 2096
+    uuid: '76fbf097-5e11-4d39-9cb5-838960308c98'
+    network: ws
+    udp: true
+    tls: true
+    skip-cert-verify: true
+    servername: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+    alpn:
+      - 'h2'
+    client-fingerprint: 'chrome'
+    ws-opts:
+      path: '/'
+      headers:
+        Host: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
+
   - name: 'US 🇺🇸 | @Raydikalx | 3073F6'
     type: vless
     server: 'news.zoom.us'
@@ -14391,9 +14355,9 @@ proxies:
       headers:
         Host: 'instagram.com,cloudflare.com,google.com,appsflyer.com'
 
-  - name: 'US 🇺🇸 | @Raydikalx | B5280B'
+  - name: 'US 🇺🇸 | @Raydikalx | C62C03'
     type: vless
-    server: 'zgo.dehumidifier.top'
+    server: '216.167.93.22'
     port: 8886
     uuid: '7c09dc41-6cd8-49fb-9caa-243c1a3a1cc8'
     network: ws
@@ -25046,9 +25010,6 @@ proxy-groups:
     interval: 60
     tolerance: 50
     proxies:
-      - 'RU 🇷🇺 | @Raydikalx | 9E787B'
-      - 'RU 🇷🇺 | @Raydikalx | 8028FB'
-      - 'RU 🇷🇺 | @Raydikalx | D01626'
       - 'JP 🇯🇵 | @Raydikalx | 2CA418'
       - 'US 🇺🇸 | @Raydikalx | A86A35'
       - 'US 🇺🇸 | @Raydikalx | 74EE0D'
@@ -25612,7 +25573,7 @@ proxy-groups:
       - 'NL 🇳🇱 | @Raydikalx | 465078'
       - 'US 🇺🇸 | @Raydikalx | 1BF95F'
       - 'US 🇺🇸 | @Raydikalx | 4C39BB'
-      - 'US 🇺🇸 | @Raydikalx | 3C91BA'
+      - 'CA 🇨🇦 | @Raydikalx | 3C91BA'
       - 'US 🇺🇸 | @Raydikalx | D0F5E7'
       - 'US 🇺🇸 | @Raydikalx | 889CA4'
       - 'US 🇺🇸 | @Raydikalx | 3F32DC'
@@ -25848,6 +25809,7 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | B4D396'
       - 'US 🇺🇸 | @Raydikalx | E8CE73'
       - 'US 🇺🇸 | @Raydikalx | 6CBEB2'
+      - 'US 🇺🇸 | @Raydikalx | F162EF'
       - 'US 🇺🇸 | @Raydikalx | 3073F6'
       - 'SG 🇸🇬 | @Raydikalx | AD80F5'
       - 'US 🇺🇸 | @Raydikalx | 01EC9F'
@@ -25918,7 +25880,7 @@ proxy-groups:
       - 'US 🇺🇸 | @Raydikalx | A71BC1'
       - 'US 🇺🇸 | @Raydikalx | 5E8CC0'
       - 'US 🇺🇸 | @Raydikalx | F024A9'
-      - 'US 🇺🇸 | @Raydikalx | B5280B'
+      - 'US 🇺🇸 | @Raydikalx | C62C03'
       - 'Global 🌐 | @Raydikalx | 0047EE'
       - 'IR 🇮🇷 | @Raydikalx | DD20CA'
       - 'IR 🇮🇷 | @Raydikalx | C066C3'
